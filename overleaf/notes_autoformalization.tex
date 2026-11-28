@@ -1,35 +1,33 @@
 \begingroup\sloppy
 \paragraph{E5. Autoformalization of the 500-case benchmark.}
-The evaluation converts the recorded model answers into mathematical intermediate representations (IRs) using the question and supporting financial evidence. The original answers are retained, and reference answers and programs are excluded from the generation inputs. The configuration uses \texttt{gpt-6.2-sol}, eight in-context examples and strict JSON-schema output through the Responses API. The prepared inputs, prompt, examples and schema are preserved across synchronous and Batch requests.
+The evaluation converts recorded model answers into mathematical intermediate representations (IRs) using the question and supporting financial evidence. Reference answers and programs are excluded from the generation inputs. The configuration uses \texttt{gpt-6.2-sol}, eight in-context examples and strict JSON-schema output through the Responses API. The prepared inputs, prompt, examples and schema are preserved across synchronous and Batch requests.
 
-Generation and local evaluation are complete for 36 of the 500 cases, with no recorded generation or evaluation errors. Table~\ref{tab:autof-500-progress} summarizes the checkpoint. The completed subset is intended to assess feasibility, not to estimate performance across the benchmark. These figures describe local schema, arithmetic and numerical traceability checks, not Z3 verdicts or reference-answer accuracy.
+Generation and local evaluation were completed for all 500 cases. The first 36 cases used synchronous requests and the remaining 464 used four sequential batches of 25, 150, 150 and 139. The experimental configuration was unchanged, and each case contributed one completed response.
 
 \begin{table}[htbp]
 \centering
 \small
-\caption{Autoformalization progress and local validation outcomes (36 completed cases).}
+\caption{Local validation outcomes for the 500-case benchmark.}
 \label{tab:autof-500-progress}
-\begin{tabular}{lr}
+\begin{tabular}{lrr}
 \hline
-Measure & Cases \\
+Measure & Cases & Share (\%) \\
 \hline
-Completed & 36/500 \\
-Pending & 464/500 \\
-Schema valid & 36/36 \\
-Executable equations & 34/36 \\
-Cases with numerically traceable inputs & 33/36 \\
+Schema valid & 500 & 100.0 \\
+Executable equations & 442 & 88.4 \\
+Cases with traceable inputs & 437 & 87.4 \\
 \hline
-\texttt{STRUCTURALLY\_VALID} & 25/36 \\
-\texttt{ARITHMETIC\_MISMATCH} & 8/36 \\
-\texttt{ABSTAIN} & 2/36 \\
-\texttt{INVALID} & 1/36 \\
+\texttt{STRUCTURALLY\_VALID} & 294 & 58.8 \\
+\texttt{ARITHMETIC\_MISMATCH} & 138 & 27.6 \\
+\texttt{ABSTAIN} & 53 & 10.6 \\
+\texttt{INVALID} & 15 & 3.0 \\
 \hline
 \end{tabular}
 \end{table}
 
-The remaining 464 requests passed preflight checks for case identifiers, duplicate requests, prompt and schema consistency, and exclusion of completed cases. At the reported checkpoint, an initial batch of 25 cases had been submitted for validation, with 439 cases awaiting submission. Final scoring will apply the agreed reference adjudication policy while preserving the original model claims for IR verification. These partial results are reported separately from the earlier 16-case pilot, whose 36 requests included reruns.
+All 500 outputs satisfied the schema, including the 53 abstentions, but only 294 met all local structural validation criteria. The numerical traceability check matched the inputs in 437 of the 447 cases for which it was applicable; ten failed the check and 53 were not assessed. Numerical traceability establishes whether input values can be matched to the supplied evidence, not whether those values are semantically relevant. The successful Batch requests consumed 1,902,872 input tokens and 131,762 output tokens. These counts exclude the first 36 synchronous requests.
 
-The archived evaluation checkpoint records SHA-256 hashes for the prepared inputs, runner, examples and schema in \texttt{experiment\_manifest.json}. Within that archive, the case-level results and summary are stored in \texttt{results/\allowbreak gpt-6.2-sol\_8shot/\allowbreak }. The generation snapshot has no recorded Git revision, and output-token limits were not explicitly set in the original configuration.
+The archived generation checkpoint records hashes for the prepared inputs, runner, examples and schema in \texttt{experiment\_manifest.json}. The generation snapshot has no recorded Git revision, and output-token limits were not explicitly set in the original configuration. The 500-case evaluation is separate from the earlier 16-case pilot, whose 36 requests included reruns.
 
 \paragraph{E6. Z3 verification of IR constraint consistency.}
 The original IR verifier checked whether a target could differ from the claimed answer beyond a numerical tolerance. If the base constraints were inconsistent, this check was unsatisfiable regardless of the claim, which could produce a false \texttt{PASS}. The correction first checks satisfiability of the base constraints. In the merged implementation, inconsistent constraints return \texttt{FAIL}, and an inconclusive consistency check returns \texttt{UNKNOWN}; only satisfiable constraints proceed to claim verification.
@@ -44,5 +42,33 @@ The JSONL aggregation matched the individual verdicts, counts and case identifie
 
 For nonunique targets, a model value returned with \texttt{FAIL} need not be the unique expected value. For example, $y=y^2$ admits $y=0$ and $y=1$, neither of which supports a claim of 3. The verifier correctly returned \texttt{FAIL} but reported 0 as the expected value. Such a diagnostic is better interpreted as an example of a feasible value unless uniqueness has been established.
 
-The original consistency correction is documented in pull request \#2 (commit \texttt{c7c0570}). The subsequent evaluation used commit \texttt{cfe5051}, including \texttt{scripts/\allowbreak verify\_ir\_with\_z3 (Updated).py}, the baseline verifier, both saved pilot inputs and the gold-adjudication CSV. The regression notebook (\texttt{results/\allowbreak z3\_regression\_evaluation.ipynb}) and its JSON report (\texttt{results/\allowbreak z3\_regression\_results.json}) record the input hashes and solver version. No full-benchmark Z3 results are reported here.
+The original consistency correction is documented in pull request \#2 (commit \texttt{c7c0570}). The subsequent evaluation used commit \texttt{cfe5051}, including \texttt{scripts/\allowbreak verify\_ir\_with\_z3 (Updated).py}, the baseline verifier, both saved pilot inputs and the gold-adjudication CSV. The regression notebook (\texttt{results/\allowbreak z3\_regression\_evaluation.ipynb}) and its JSON report (\texttt{results/\allowbreak z3\_regression\_results.json}) record the input hashes and solver version.
+
+\paragraph{E7. Full-benchmark arithmetic verification and answer accuracy.}
+The updated verifier was applied to all 500 generated IR records, including abstentions, without reference overrides or exclusions, using Z3 4.15.4 and repository commit \texttt{cfe5051}. It returned 302 \texttt{PASS}, 140 \texttt{FAIL} and 58 \texttt{NOT\_APPLICABLE} verdicts. No case received \texttt{UNDERDETERMINED}, \texttt{INCONSISTENT\_IR} or \texttt{UNKNOWN}. The proportion of cases receiving a conclusive arithmetic verdict increased from 150/500 (30.0\%) in the historical pipeline to 442/500 (88.4\%), a difference of 58.4 percentage points. Among the 350 cases previously marked \texttt{NOT\_APPLICABLE}, 299 received a conclusive verdict; seven previously conclusive cases became non-applicable. The comparison pairs case identifiers across different extraction and verification pipelines and does not isolate the effect of the solver changes.
+
+All 294 locally structurally valid IRs received \texttt{PASS}, and all 138 local arithmetic mismatches received \texttt{FAIL}. Of the 15 locally invalid IRs, eight passed Z3, two failed and five were non-applicable. All eight locally invalid IRs that passed Z3 had at least one input value that the numerical traceability checker could not match to its source. This distinction matters because arithmetic consistency alone does not establish evidence grounding.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Accuracy of recorded model answers by updated Z3 verdict, using adjudicated references.}
+\label{tab:autof-z3-answer-accuracy}
+\begin{tabular}{lrrrr}
+\hline
+Verdict & Total & Scored & Strict (\%) & Lenient (\%) \\
+\hline
+\texttt{PASS} & 302 & 289 & 203/289 (70.2) & 234/289 (81.0) \\
+\texttt{FAIL} & 140 & 133 & 63/133 (47.4) & 105/133 (78.9) \\
+\texttt{NOT\_APPLICABLE} & 58 & 54 & 14/54 (25.9) & 16/54 (29.6) \\
+\hline
+Total & 500 & 476 & 280/476 (58.8) & 355/476 (74.6) \\
+\hline
+\end{tabular}
+\end{table}
+
+Answer accuracy was measured on the recorded model answers rather than on values inferred from the IR. The adjudication policy excludes six cases with unreliable references and selects the adjudicated reference for 24 cases. A further 18 cases are not evaluable by the existing answer evaluator, leaving 476 scored cases. Strict scoring requires agreement at the reference precision for numerical answers; lenient scoring additionally accepts rounding differences within 1\% relative error and sign conventions supported by the wording. The resulting strict and lenient accuracies are 58.8\% and 74.6\%, respectively.
+
+Strict accuracy among scored \texttt{PASS} cases was 22.9 percentage points higher than among scored \texttt{FAIL} cases; under lenient scoring, the difference was 2.0 percentage points. These are descriptive associations, not evidence of improved answer accuracy. A passing verdict establishes that the claim follows from the supplied IR within tolerance, not that the answer to the original question is correct. The case-level verdicts, accuracy scores, input hashes and solver configuration are recorded in \texttt{results/\allowbreak finqa500\_z3\_results.zip}.
+
 \par\endgroup
