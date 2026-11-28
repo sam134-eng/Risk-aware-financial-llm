@@ -124,10 +124,13 @@ def build_solver(ir_obj, track=False):
     return solver, z3_vars
 
 
-def extract_unsat_core_feedback(ir_obj, target, claimed_val):
-    """Unsat core (not guaranteed minimal) of the IR constraints plus the claimed answer."""
+def extract_unsat_core_feedback(ir_obj, target, claimed_val, tolerance="0.01"):
+    """Unsat core of the IR constraints and the closed claim tolerance interval."""
     solver, z3_vars = build_solver(ir_obj, track=True)
-    solver.assert_and_track(z3_vars[target] == to_z3_real(claimed_val), "claimed_answer")
+    claim = to_z3_real(claimed_val)
+    tol = to_z3_real(tolerance)
+    var = z3_vars[target]
+    solver.assert_and_track(Not(Or(var > claim + tol, var < claim - tol)), "claimed_answer")
     return sorted(str(c) for c in solver.unsat_core()) if solver.check() == unsat else []
 
 
@@ -188,9 +191,15 @@ def verify_ir_entry(ir_obj, default_tol="0.01", override_claimed_val=None):
         if res_in == sat:
             return _res("UNDERDETERMINED", "Claim consistent with the IR but not forced.",
                         z3_example_value=example, **info)
-        return _res("FAIL", f"Z3 mismatch: equations yield {example}, but claimed {claimed_val}.",
-                    z3_expected_value=example, **info,
-                    unsat_core=extract_unsat_core_feedback(ir_obj, target, claimed_val))
+        uniqueness = _check(solver, var != value)
+        diagnostics = {"z3_example_value": example,
+                       "target_uniqueness": ("unique" if uniqueness == unsat else
+                                             "nonunique" if uniqueness == sat else "unknown")}
+        if uniqueness == unsat:
+            diagnostics["z3_expected_value"] = example
+        return _res("FAIL", f"No feasible target value lies within tolerance of claim {claimed_val}.",
+                    **diagnostics, **info,
+                    unsat_core=extract_unsat_core_feedback(ir_obj, target, claimed_val, raw_tol))
     except EXPECTED_ERRORS as error:
         return _res("NOT_APPLICABLE", f"Parse/validation error: {error}")
 
