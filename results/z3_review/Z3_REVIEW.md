@@ -13,7 +13,7 @@ Inputs: `results/finqa500_ir_inputs.jsonl` (500 IRs, gpt-6.2-sol, PR #3); verifi
 | NOT_APPLICABLE | OK | 4 |
 | NOT_APPLICABLE | ERROR | 1 |
 
-Agreement: **471/500**. All 442 cases where both tools compute a value agree on the arithmetic (exact rationals in Z3 vs floats in Python), so the disagreements come from policy and IR structure, not numerics.
+Agreement: **471/500** (417 matching verdicts + 54 where neither tool gives a verdict). All 442 cases where both tools compute a value agree on the arithmetic (exact rationals in Z3 vs Decimal arithmetic in Python, with floats only for non-integer powers), so the disagreements come from policy and IR structure, not numerics.
 
 ## The 29 disagreements
 
@@ -67,7 +67,7 @@ Sound: the encoding uses exact rational arithmetic, guards every denominator, ch
 
 Issues found (none change the 442 agreeing verdicts):
 
-1. **Tolerance comes from the IR.** The model sets `claimed_answer.tolerance` itself (11 distinct values from 0 to 0.5, absolute). Z3 therefore checks the claim against a tolerance the model chose: 25 FAILs are truncated or correctly rounded claims, and 4 PASSes accept a claim more than 0.5% from the IR value: F_260 (3.1 vs 3.135, tol 0.05), F_425 (0.33 vs 0.326056, tol 0.005), F_437 (0.39 vs 0.385366, tol 0.005), F_442 (0.69 vs 0.685714, tol 0.005). Recommendation: set the tolerance from the claim's displayed precision (one unit of the last digit if truncation is accepted, half a unit otherwise), not from the model.
+1. **Tolerance comes from the IR.** The model sets `claimed_answer.tolerance` itself (11 distinct values from 0 to 0.5, absolute). Z3 therefore checks the claim against a tolerance the model chose: 25 FAILs are truncated or correctly rounded claims. Recommendation: set the tolerance from the claim's displayed precision (half a unit of the last digit; one unit if truncation is accepted), not from the model. This fixes the 6 cases whose tolerance is tighter than their own rounding. Four PASS cases differ from the IR value by more than 0.5% (F_260: 3.1 vs 3.135, F_425: 0.33 vs 0.326056, F_437: 0.39 vs 0.385366, F_442: 0.69 vs 0.685714), but each claim is correctly rounded at its displayed precision and still passes under this rule: the large relative error comes from the model stating few decimals, not from the verifier (checked independently by Chaewon).
 2. **No-equation IRs abstain.** A target that is an input variable (direct lookup) is checkable but returns NOT_APPLICABLE (F_167, F_224, F_333, F_336). Three of these are degenerate formalizations, so abstaining is the safer verdict; the executor should flag them as 'no computation' rather than OK.
 3. **Adjudicated-reference mode needs scale handling.** With `use_adjudicated_refs=True`, 13 of 20 overridden cases FAIL, but 11 of these are artefacts: 7 compare a percent string (e.g. `13.0%` -> 0.13) with an IR computed in percent units (13.0156): F_049, F_183, F_379, F_394, F_415, F_442, F_488. And 4 compare a reference rounded to 1 d.p. under a tighter IR tolerance: F_155, F_316, F_332, F_410. Only F_021 and F_151 are genuine IR errors. Recommendation: try the reference at x1, x100 and /100 and use the reference's precision as the tolerance.
 4. **Percent strings in claims are converted to fractions** (`15%` -> 0.15), which FAILs against an IR in percent units.
@@ -77,15 +77,3 @@ Issues found (none change the 442 agreeing verdicts):
 ## What a Z3 verdict means for correctness
 
 Against the adjudicated reference, the IR value is correct for 239/300 (79.7%) PASS cases and 114/138 (82.6%) FAIL cases; the model's claim is correct in 107/138 FAIL cases. So FAIL mainly measures how precisely the claim was stated, and PASS does not imply a correct answer: the 61 PASS cases with a wrong value are mostly wrong-metric or wrong-denominator formalizations, which neither Z3 nor grounding can detect. Evidence grounding flags 10 PASS cases whose inputs are not found in the cited source (mostly the right value cited to the wrong sentence): F_051, F_105, F_124, F_142, F_195, F_275, F_296, F_378, F_381, F_012.
-## Reproduce
-
-```bash
-# 1. executor + grounding on the same IRs (manual cases grounded against their prepared evidence lines)
-python -m src.experiments.run_ir_grounding --input results/finqa500_ir_inputs.jsonl --label same500 \
-    --id-field case_id --ir-field ir --evidence-from results/z3_review/manual_case_inputs.jsonl
-# 2. Z3 vs executor per case, controlled verifier variants
-python -m src.experiments.compare_z3_executor --z3 "scripts/verify_ir_with_z3 (Updated).py" \
-    --irs results/finqa500_ir_inputs.jsonl --cases results/ir_grounding/same500_cases.csv --out results/z3_review
-# 3. tables, figures, this report
-python -m src.reporting.z3_comparison_report
-```

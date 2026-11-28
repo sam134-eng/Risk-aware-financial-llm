@@ -113,8 +113,9 @@ def main():
     pc, pn = corr("PASS", "computed_correct"); fc, fn = corr("FAIL", "computed_correct")
     fcc, fcn = corr("FAIL", "claim_correct")
     table("z3_executor_agreement",
-          "Z3 verifier vs Python IR executor on the same 500 IRs (gpt-6.2-sol, 3-shot). "
-          f"The tools agree on {agree}/500 cases; Table~\\ref{{tab:z3-disagreements}} lists the 29 disagreements.",
+          "Z3 verifier vs Python IR executor on the same 500 IRs (gpt-6.2-sol, 8-shot). "
+          f"The tools agree on {agree}/500 cases: {agree - 54} with matching verdicts and 54 where neither gives a verdict; "
+          "Table~\\ref{tab:z3-disagreements} lists the 29 disagreements.",
           "tab:z3-agreement", ["Z3 verdict", "Executor verdict", "Cases"],
           [["PASS", "OK", str(zx[("PASS", "OK")])],
            ["FAIL", "MISMATCH", str(zx[("FAIL", "MISMATCH")])],
@@ -196,8 +197,8 @@ def main():
           "## Agreement", "", "| Z3 | Executor | Cases |", "|---|---|---|"]
     for k, v in sorted(zx.items(), key=lambda kv: -kv[1]):
         md.append(f"| {k[0]} | {k[1]} | {v} |")
-    md += ["", f"Agreement: **{agree}/500**. All 442 cases where both tools compute a value agree on the arithmetic "
-           "(exact rationals in Z3 vs floats in Python), so the disagreements come from policy and IR structure, not numerics.", "",
+    md += ["", f"Agreement: **{agree}/500** ({zx[('PASS', 'OK')] + zx[('FAIL', 'MISMATCH')]} matching verdicts + 54 where neither tool gives a verdict). All 442 cases where both tools compute a value agree on the arithmetic "
+           "(exact rationals in Z3 vs Decimal arithmetic in Python, with floats only for non-integer powers), so the disagreements come from policy and IR structure, not numerics.", "",
            "## The 29 disagreements", ""]
     for g in sorted(groups):
         md += [f"### {g} ({groups[g]})", "", "| Case | Claim | IR value | IR tol. | Source | Claim correct vs gold | Explanation |",
@@ -214,10 +215,12 @@ def main():
            "Issues found (none change the 442 agreeing verdicts):", "",
            f"1. **Tolerance comes from the IR.** The model sets `claimed_answer.tolerance` itself ({len(s['ir_tolerance_values'])} distinct "
            "values from 0 to 0.5, absolute). Z3 therefore checks the claim against a tolerance the model chose: 25 FAILs are "
-           "truncated or correctly rounded claims, and 4 PASSes accept a claim more than 0.5% from the IR value: "
-           + ", ".join(f"{c} ({cl} vs {v}, tol {t})" for c, cl, v, t in s["pass_loose_tolerance_gt_0.5pct"]) + ". "
-           "Recommendation: set the tolerance from the claim's displayed precision (one unit of the last digit if truncation is "
-           "accepted, half a unit otherwise), not from the model.",
+           "truncated or correctly rounded claims. Recommendation: set the tolerance from the claim's displayed precision (half a "
+           "unit of the last digit; one unit if truncation is accepted), not from the model. This fixes the 6 cases whose tolerance "
+           "is tighter than their own rounding. Four PASS cases differ from the IR value by more than 0.5% ("
+           + ", ".join(f"{c}: {cl} vs {v}" for c, cl, v, t in s["pass_loose_tolerance_gt_0.5pct"]) + "), but each claim is "
+           "correctly rounded at its displayed precision and still passes under this rule: the large relative error comes from "
+           "the model stating few decimals, not from the verifier (checked independently by Chaewon).",
            "2. **No-equation IRs abstain.** A target that is an input variable (direct lookup) is checkable but returns "
            "NOT_APPLICABLE (F_167, F_224, F_333, F_336). Three of these are degenerate formalizations, so abstaining is the safer "
            "verdict; the executor should flag them as 'no computation' rather than OK.",
