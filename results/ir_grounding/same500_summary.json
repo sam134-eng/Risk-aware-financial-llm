@@ -1,0 +1,34 @@
+{
+  "label": "same500",
+  "irs": 500,
+  "primary_class": {
+    "CORRECT": 248,
+    "ANSWER_ERROR": 51,
+    "CLAIM_MISMATCH": 113,
+    "ABSTAIN": 53,
+    "GOLD_DISPUTED": 12,
+    "GROUNDING_ERROR": 12,
+    "LOGIC_ERROR": 1,
+    "NOT_SCORED": 10
+  },
+  "grounding": {
+    "PASS": 435,
+    "NOT_APPLICABLE": 53,
+    "FAIL": 12
+  },
+  "execution": {
+    "OK": 306,
+    "MISMATCH": 115,
+    "NO_TARGET": 53,
+    "OK_ROUNDED_CLAIM": 25,
+    "ERROR": 1
+  },
+  "grounding_error_codes": {
+    "NOTHING_TO_GROUND": 53,
+    "VALUE_MISMATCH": 8,
+    "NO_NUMBER_IN_SOURCE": 3,
+    "INVALID_EQUATION": 1,
+    "SIGN_MISMATCH": 1,
+    "INVALID_SOURCE": 1
+  }
+}

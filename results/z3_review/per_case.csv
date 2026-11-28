@@ -1,0 +1,501 @@
+case_id,z3_status,z3_reason,executor,grounding,grounding_errors,claimed,computed,ir_tolerance,claim_decimals,abs_diff,rel_diff,z3_precision_aware,reference,excluded_by_adjudication,computed_correct,claim_correct,n_equations
+F_017,PASS,Z3 proved the claim within tolerance.,OK,PASS,,57.66,57.6560,0.005,2,0.0040,0.0000693770,,57.65%,False,True,True,1
+F_018,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1,1,0,0,0,0,,1,False,True,True,1
+F_019,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1073,1073,0.01,0,0,0,,1073,False,True,True,1
+F_020,PASS,Z3 proved the claim within tolerance.,OK,PASS,,99.86,99.86,0.01,2,0.00,0,,110.49,False,False,False,3
+F_021,FAIL,No feasible target value lies within tolerance of claim 33.6.,MISMATCH,PASS,,33.6,38.392,0.05,1,4.792,0.124818,FAIL,33458,False,False,False,2
+F_022,FAIL,No feasible target value lies within tolerance of claim 0.0217.,MISMATCH,PASS,,0.0217,0.0216314,5e-05,4,0.0000686,0.00317132,FAIL,2.2%,False,True,True,1
+F_023,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.056,1.056,0.0005,3,0.000,0,,1056,False,False,False,2
+F_024,PASS,Z3 proved the claim within tolerance.,OK,PASS,,26.43,26.4286,0.005,2,0.0014,0.0000529729,,26.4,False,True,True,1
+F_025,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-9.03,-9.02778,0.005,2,0.00222,0.000245908,,-5%,False,False,False,1
+F_026,PASS,Z3 proved the claim within tolerance.,OK,PASS,,14.24,14.2429,0.005,2,0.0029,0.000203610,,14.2%,False,True,True,2
+F_027,FAIL,No feasible target value lies within tolerance of claim 251375.,MISMATCH,PASS,,251375,251600,0.5,0,225,0.000894277,FAIL,251599.67,False,True,True,1
+F_028,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.5804,0.5804,5e-05,4,0.0000,0,,58.0%,False,True,True,1
+F_029,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.7808,0.780822,5e-05,4,0.000022,0.0000281754,,78.1%,False,True,True,3
+F_030,FAIL,No feasible target value lies within tolerance of claim 70.1.,MISMATCH,PASS,,70.1,70.2034,0.05,1,0.1034,0.00147286,FAIL,70%,False,True,True,2
+F_031,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-364,-364,0.01,0,0,0,,-364,False,True,True,1
+F_032,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,50%,False,,,0
+F_033,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-18.5,-18.5185,0.05,1,0.0185,0.000999001,,-19%,False,True,True,1
+F_034,FAIL,No feasible target value lies within tolerance of claim 87.8.,MISMATCH,PASS,,87.8,31.7,0.05,1,56.1,1.76972,FAIL,10.2%,False,False,False,3
+F_035,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0607,0.0607029,5e-05,4,0.0000029,0.0000477737,,6%,False,True,True,1
+F_036,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-0.3043,-0.304348,5e-05,4,0.000048,0.000157714,,-30.4%,False,True,True,1
+F_037,FAIL,No feasible target value lies within tolerance of claim -56743.,MISMATCH,PASS,,-56743,-57255,0.01,0,512,0.00894245,FAIL,the interest decreased 25.7% from year 1 to years 3-5,False,,,1
+F_038,PASS,Z3 proved the claim within tolerance.,OK,PASS,,46.4,46.4,0.01,1,0.0,0,,46.4,False,True,True,1
+F_039,FAIL,No feasible target value lies within tolerance of claim 13.77.,MISMATCH,PASS,,13.77,13.7847,0.005,2,0.0147,0.00106640,FAIL,13.8%,False,True,True,2
+F_040,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.46,3.46037,0.005,2,0.00037,0.000106925,,3.5%,False,True,True,2
+F_041,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.62,0.62,0.0001,2,0.00,0,,62%,False,True,True,1
+F_042,PASS,Z3 proved the claim within tolerance.,OK,PASS,,25920,25920,0.01,0,0,0,,42500,False,False,False,1
+F_043,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,27.8,False,,,0
+F_044,FAIL,No feasible target value lies within tolerance of claim 0.407.,OK_ROUNDED_CLAIM,PASS,,0.407,0.407960,0.0005,3,0.000960,0.00235317,FAIL,41%,False,True,True,2
+F_045,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0864,0.0863910,5e-05,4,0.0000090,0.000104178,,8.6%,False,True,True,2
+F_046,PASS,Z3 proved the claim within tolerance.,OK,PASS,,494,494,0.01,0,0,0,,494,False,True,True,1
+F_047,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.7,2.7,0.01,1,0.0,0,,2.7,False,True,True,1
+F_048,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,21.9,False,,,0
+F_049,FAIL,No feasible target value lies within tolerance of claim 13.0.,OK_ROUNDED_CLAIM,PASS,,13.0,13.0156,0.005,1,0.0156,0.00119856,PASS,13.0%,False,True,True,2
+F_050,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.05,0.05,0.0001,2,0.00,0,,5%,False,True,True,1
+F_051,PASS,Z3 proved the claim within tolerance.,OK,FAIL,VALUE_MISMATCH,17556522,1.75565e+7,0,0,22,0.00000125310,,12255264,False,False,False,2
+F_052,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-27048,-27048,0.01,0,0,0,,-27048,False,True,True,2
+F_053,FAIL,No feasible target value lies within tolerance of claim 13.71.,MISMATCH,PASS,,13.71,13.7041,0.005,2,0.0059,0.000430528,FAIL,13.7%,False,True,True,2
+F_054,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.86,0.86,0.0001,2,0.00,0,,86%,False,True,True,1
+F_055,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-6.79,-6.79262,0.005,2,0.00262,0.000385713,,-7%,False,True,True,2
+F_056,FAIL,No feasible target value lies within tolerance of claim 0.093.,MISMATCH,PASS,,0.093,-0.0851001,5e-05,3,0.178100,2.09283,FAIL,9.3%,False,False,True,1
+F_057,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,20%,False,,,0
+F_058,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-1.34,-1.33511,0.005,2,0.00489,0.00366262,,-1.3%,False,True,True,1
+F_059,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.256,0.255938,0.0005,3,0.000062,0.000242246,,26%,False,True,True,2
+F_060,PASS,Z3 proved the claim within tolerance.,OK,PASS,,16.9,16.9381,0.05,1,0.0381,0.00224937,,16.93%,False,True,True,1
+F_061,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,150,False,,,0
+F_062,FAIL,No feasible target value lies within tolerance of claim 0.028.,MISMATCH,PASS,,0.028,0.0293333,0.0005,3,0.0013333,0.0454535,FAIL,2.93,False,False,False,1
+F_063,PASS,Z3 proved the claim within tolerance.,OK,PASS,,353582,353582,0,0,0,0,,353582,False,True,True,1
+F_064,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2,0.199735,0.005,1,0.000265,0.00132676,,20%,False,True,True,1
+F_065,FAIL,No feasible target value lies within tolerance of claim 0.8676.,MISMATCH,PASS,,0.8676,0.867841,5e-05,4,0.000241,0.000277701,FAIL,86.78%,False,True,True,2
+F_066,PASS,Z3 proved the claim within tolerance.,OK,PASS,,90.67,90.6667,0.01,2,0.0033,0.0000363970,,90.67,False,True,True,2
+F_067,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.22,0.22,0.0001,2,0.00,0,,-22%,False,False,False,3
+F_068,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0225,0.0225404,5e-05,4,0.0000404,0.00179234,,2.25%,False,True,True,2
+F_069,FAIL,No feasible target value lies within tolerance of claim 0.1073.,MISMATCH,PASS,,0.1073,0.107167,5e-05,4,0.000133,0.00124105,FAIL,150%,False,False,False,2
+F_070,PASS,Z3 proved the claim within tolerance.,OK,PASS,,83333,83333.3,0.5,0,0.3,0.00000360000,,83333,False,True,True,1
+F_071,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-7.51,-7.5100,0.01,2,0.0000,0,,-7.51%,False,True,True,1
+F_072,FAIL,No feasible target value lies within tolerance of claim 17.33.,MISMATCH,PASS,,17.33,17.3230,0.005,2,0.0070,0.000404087,FAIL,17.32%,False,True,True,2
+F_073,PASS,Z3 proved the claim within tolerance.,OK,PASS,,35,35,0.01,0,0,0,,35000000,False,False,False,1
+F_074,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,yes,False,,,0
+F_075,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.56,2.56410,0.005,2,0.00410,0.00159900,,2.6%,False,True,True,1
+F_076,FAIL,No feasible target value lies within tolerance of claim 65539892.8.,MISMATCH,PASS,,65539892.8,6.54644e+7,0.01,1,75492.8,0.00115319,FAIL,65464368.80,False,False,True,1
+F_077,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,21.2%,False,,,0
+F_078,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2202,0.220238,5e-05,4,0.000038,0.000172541,,22%,False,True,True,2
+F_079,FAIL,No feasible target value lies within tolerance of claim 19.93.,MISMATCH,PASS,,19.93,19.9037,0.005,2,0.0263,0.00132136,FAIL,16.6%,False,False,False,1
+F_080,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.5,2.500,0.0001,1,0.000,0,,2.5%,False,True,True,1
+F_081,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.67,1.66667,0.005,2,0.00333,0.00199800,,2%,False,True,True,2
+F_082,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.806,0.805825,0.0005,3,0.000175,0.000217169,,80.6%,False,True,True,1
+F_083,FAIL,No feasible target value lies within tolerance of claim 81.5.,OK_ROUNDED_CLAIM,PASS,,81.5,81.5717,0.05,1,0.0717,0.000878981,FAIL,81.6%,False,True,True,1
+F_084,FAIL,No feasible target value lies within tolerance of claim 8.63.,OK_ROUNDED_CLAIM,PASS,,8.63,8.63910,0.005,2,0.00910,0.00105335,FAIL,8.6%,False,True,True,2
+F_085,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,33.1%,False,,,0
+F_086,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,39,False,,,0
+F_087,FAIL,No feasible target value lies within tolerance of claim 9016631.44.,MISMATCH,PASS,,9016631.44,9.01543e+6,0.01,2,1201.44,0.000133265,FAIL,$ 9015431,False,False,True,2
+F_088,FAIL,No feasible target value lies within tolerance of claim 101.0.,MISMATCH,PASS,,101.0,100.9,0.05,1,0.1,0.000991080,FAIL,100.9,False,True,True,1
+F_089,FAIL,No feasible target value lies within tolerance of claim 0.72.,MISMATCH,PASS,,0.72,0.263415,0.005,2,0.456585,1.73333,FAIL,26.3%,False,True,False,2
+F_090,FAIL,No feasible target value lies within tolerance of claim 0.6768.,MISMATCH,FAIL,VALUE_MISMATCH,0.6768,0.675357,5e-05,4,0.001443,0.00213665,FAIL,67.5%,False,True,True,2
+F_091,FAIL,No feasible target value lies within tolerance of claim 46.17.,MISMATCH,PASS,,46.17,46.1841,0.005,2,0.0141,0.000305300,FAIL,46184055450.1,False,False,False,2
+F_092,FAIL,No feasible target value lies within tolerance of claim 6303.67.,MISMATCH,PASS,,6303.67,5970.33,0.01,2,333.34,0.0558328,FAIL,5970,False,True,False,2
+F_093,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-10.6,-10.6,0.01,1,0.0,0,,10.6,False,False,False,1
+F_094,FAIL,No feasible target value lies within tolerance of claim -16.24.,MISMATCH,PASS,,-16.24,-16.2265,0.005,2,0.0135,0.000831972,FAIL,-16%,False,True,True,2
+F_095,FAIL,No feasible target value lies within tolerance of claim 28.22.,MISMATCH,PASS,,28.22,28.2383,0.005,2,0.0183,0.000648056,FAIL,28%,False,True,True,1
+F_096,FAIL,No feasible target value lies within tolerance of claim 93.67.,MISMATCH,PASS,,93.67,93.5713,0.005,2,0.0987,0.00105481,FAIL,93.6%,False,True,True,1
+F_097,PASS,Z3 proved the claim within tolerance.,OK,PASS,,10000,10000,0.01,0,0,0,,33.3%,False,False,False,1
+F_098,PASS,Z3 proved the claim within tolerance.,OK,PASS,,792.5,792.495,0.05,1,0.005,0.00000630919,,792.5,False,True,True,1
+F_099,FAIL,No feasible target value lies within tolerance of claim 0.22.,OK_ROUNDED_CLAIM,PASS,,0.22,0.219813,5e-05,2,0.000187,0.000850723,PASS,22%,False,True,True,1
+F_100,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3297.67,3297.67,0.01,2,0.00,0,,3298,False,True,True,2
+F_101,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,no,False,,,0
+F_102,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.0,2.0,0.05,1,0.0,0,,13.4%,False,False,False,1
+F_103,FAIL,No feasible target value lies within tolerance of claim 0.1.,MISMATCH,PASS,,0.1,-0.1,0.0001,1,0.2,2,FAIL,10,False,False,False,1
+F_104,PASS,Z3 proved the claim within tolerance.,OK,PASS,,9.1,9.1,0.01,1,0.0,0,,9.1,False,True,True,1
+F_105,PASS,Z3 proved the claim within tolerance.,OK,FAIL,NO_NUMBER_IN_SOURCE,0.0171,0.0171447,5e-05,4,0.0000447,0.00260722,,1.7%,False,True,True,2
+F_106,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.038,0.0380435,0.0005,3,0.0000435,0.00114343,,-3.8%,False,True,True,2
+F_107,FAIL,No feasible target value lies within tolerance of claim 0.45.,OK_ROUNDED_CLAIM,PASS,,0.45,0.450820,0.0005,2,0.000820,0.00181891,PASS,45.1%,False,True,True,1
+F_108,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.6496,0.649606,5e-05,4,0.000006,0.00000923637,,64.9%,False,True,True,2
+F_109,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.37,1.37074,0.005,2,0.00074,0.000539854,,1.371:1,False,True,True,1
+F_110,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,56680800,False,,,0
+F_111,FAIL,No feasible target value lies within tolerance of claim 0.492.,MISMATCH,PASS,,0.492,0.493130,0.0005,3,0.001130,0.00229149,FAIL,2.7%,False,False,False,2
+F_112,FAIL,No feasible target value lies within tolerance of claim 0.0586.,MISMATCH,PASS,,0.0586,0.0585035,5e-05,4,0.0000965,0.00164947,FAIL,5.85%,False,True,True,2
+F_113,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0,0,0.01,0,0,,,0,False,True,True,1
+F_114,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-1574000,-1.57400e+6,0.01,0,0,0.0,,-1574,False,False,False,2
+F_115,FAIL,No feasible target value lies within tolerance of claim 51.8.,OK_ROUNDED_CLAIM,PASS,,51.8,51.8900,0.05,1,0.0900,0.00173444,FAIL,52%,False,True,True,1
+F_116,FAIL,No feasible target value lies within tolerance of claim 926531.,MISMATCH,PASS,,926531,925031,0.01,0,1500,0.00162157,FAIL,925031,False,True,True,1
+F_117,PASS,Z3 proved the claim within tolerance.,OK,PASS,,24000,24000,0,0,0,0,,24000,False,True,True,1
+F_118,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.541,0.541079,0.0005,3,0.000079,0.000146005,,54.1%,False,True,True,1
+F_119,PASS,Z3 proved the claim within tolerance.,OK,PASS,,9.58,9.58296,0.005,2,0.00296,0.000308882,,9.6%,False,True,True,1
+F_120,FAIL,No feasible target value lies within tolerance of claim 25.38.,MISMATCH,PASS,,25.38,25.3488,0.005,2,0.0312,0.00123083,FAIL,25.3%,False,True,True,2
+F_121,PASS,Z3 proved the claim within tolerance.,OK,PASS,,704.25,704.25,0.01,2,0.00,0,,704.25,False,True,True,2
+F_122,PASS,Z3 proved the claim within tolerance.,OK,PASS,,16609,16609,0.01,0,0,0,,16609,False,True,True,1
+F_123,PASS,Z3 proved the claim within tolerance.,OK,PASS,,99.51,99.5088,0.005,2,0.0012,0.0000120592,,99.5%,False,True,True,2
+F_124,PASS,Z3 proved the claim within tolerance.,OK,FAIL,VALUE_MISMATCH,0.1154,0.115385,5e-05,4,0.000015,0.000130000,,12%,False,True,True,1
+F_125,FAIL,No feasible target value lies within tolerance of claim 9.75.,MISMATCH,PASS,,9.75,9.77178,0.005,2,0.02178,0.00222887,FAIL,10%,False,True,True,1
+F_126,FAIL,No feasible target value lies within tolerance of claim 0.627.,MISMATCH,PASS,,0.627,0.625478,0.0005,3,0.001522,0.00243334,FAIL,-62.5%,False,True,True,2
+F_127,FAIL,No feasible target value lies within tolerance of claim 0.2068.,OK_ROUNDED_CLAIM,PASS,,0.2068,0.206866,5e-05,4,0.000066,0.000319047,FAIL,20.7%,False,True,True,1
+F_128,PASS,Z3 proved the claim within tolerance.,OK,PASS,,66,66,0.01,0,0,0,,22,False,False,False,1
+F_129,FAIL,No feasible target value lies within tolerance of claim 0.872.,OK_ROUNDED_CLAIM,PASS,,0.872,0.872693,0.0005,3,0.000693,0.000794094,FAIL,87%,False,True,True,1
+F_130,PASS,Z3 proved the claim within tolerance.,OK,PASS,,300,300,0.01,0,0,0,,300,False,True,True,1
+F_131,FAIL,No feasible target value lies within tolerance of claim 0.765.,OK_ROUNDED_CLAIM,PASS,,0.765,0.765957,0.0005,3,0.000957,0.00124942,FAIL,0.76,False,True,True,1
+F_132,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.805,0.804728,0.0005,3,0.000272,0.000338002,,80.5%,False,True,True,2
+F_133,FAIL,No feasible target value lies within tolerance of claim 0.658.,MISMATCH,PASS,,0.658,0.657439,0.0005,3,0.000561,0.000853311,FAIL,65.7%,False,True,True,1
+F_134,FAIL,No feasible target value lies within tolerance of claim 0.,MISMATCH,PASS,,0,192,0.01,0,192,1,FAIL,192,False,True,False,1
+F_135,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2184,0.218384,5e-05,4,0.000016,0.0000732654,,21.8%,False,True,True,1
+F_136,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.9,2.89890,0.05,1,0.00110,0.000379454,,2.9%,False,True,True,1
+F_137,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.344,0.343936,0.0005,3,0.000064,0.000186081,,34.4%,False,True,True,2
+F_138,PASS,Z3 proved the claim within tolerance.,OK,PASS,,448.5,448.5,0.05,1,0.0,0,,448.5,False,True,True,1
+F_139,PASS,Z3 proved the claim within tolerance.,OK,PASS,,5.99,5.98792,0.005,2,0.00208,0.000347366,,6%,False,True,True,2
+F_140,FAIL,No feasible target value lies within tolerance of claim 0.1651.,MISMATCH,PASS,,0.1651,0.165232,5e-05,4,0.000132,0.000798877,FAIL,16.5%,False,True,True,1
+F_141,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,,True,,,0
+F_142,PASS,Z3 proved the claim within tolerance.,OK,FAIL,VALUE_MISMATCH,1.14,1.136,0.005,2,0.004,0.00352113,,1.1,False,True,True,1
+F_143,PASS,Z3 proved the claim within tolerance.,OK,PASS,,92,92,0.01,0,0,0,,92,False,True,True,2
+F_144,PASS,Z3 proved the claim within tolerance.,OK,PASS,,5.8,5.8,0.01,1,0.0,0,,5.8,False,True,True,1
+F_145,PASS,Z3 proved the claim within tolerance.,OK,PASS,,110.49,110.49,0.01,2,0.00,0,,213.8%,False,False,False,3
+F_146,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-7.95,-7.95069,0.005,2,0.00069,0.0000867849,,-8%,False,True,True,2
+F_147,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-0.0571,-0.0571429,5e-05,4,0.0000429,0.000750749,,,True,,,2
+F_148,PASS,Z3 proved the claim within tolerance.,OK,PASS,,21.3,21.3,0.05,1,0.0,0,,21.3%,False,True,True,1
+F_149,FAIL,No feasible target value lies within tolerance of claim -250.86.,MISMATCH,PASS,,-250.86,-250.515,0.01,2,0.345,0.00137716,FAIL,251%,False,False,False,2
+F_150,PASS,Z3 proved the claim within tolerance.,OK,PASS,,16.4,16.4168,0.05,1,0.0168,0.00102334,,16.4%,False,True,True,1
+F_151,PASS,Z3 proved the claim within tolerance.,OK,PASS,,138290,138290,0.01,0,0,0,,38290,False,False,False,3
+F_152,PASS,Z3 proved the claim within tolerance.,OK,PASS,,6,6,0.01,0,0,0,,6,False,True,True,1
+F_153,FAIL,No feasible target value lies within tolerance of claim 12.86.,MISMATCH,PASS,,12.86,12.8525,0.005,2,0.0075,0.000583544,FAIL,12.9%,False,True,True,1
+F_154,PASS,Z3 proved the claim within tolerance.,OK,PASS,,5.73,5.73,0.005,2,0.00,0,,5.73,False,True,True,1
+F_155,FAIL,No feasible target value lies within tolerance of claim 0.1725.,MISMATCH,PASS,,0.1725,0.172665,0.0001,4,0.000165,0.000955608,FAIL,17.3%,False,True,True,2
+F_156,FAIL,No feasible target value lies within tolerance of claim 70.7.,MISMATCH,PASS,,70.7,65.1,0.05,1,5.6,0.0860215,FAIL,,True,,,1
+F_157,PASS,Z3 proved the claim within tolerance.,OK,PASS,,283,283,0.01,0,0,0,,283,False,True,True,1
+F_158,PASS,Z3 proved the claim within tolerance.,OK,PASS,,56.4,56.3741,0.05,1,0.0259,0.000459431,,56.4%,False,True,True,1
+F_159,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2663,0.266281,5e-05,4,0.000019,0.0000713532,,-21.0%,False,False,False,2
+F_160,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.96,3.95683,0.005,2,0.00317,0.000801146,,3.95%,False,True,True,1
+F_161,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2413,2413,0.01,0,0,0,,2413,False,True,True,1
+F_162,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.187,0.187,5e-05,3,0.000,0,,17.6%,False,False,False,1
+F_163,PASS,Z3 proved the claim within tolerance.,OK,PASS,,9.48,9.48,0.01,2,0.00,0,,19.1%,False,False,False,1
+F_164,FAIL,No feasible target value lies within tolerance of claim 10.38.,OK_ROUNDED_CLAIM,PASS,,10.38,10.3858,0.005,2,0.0058,0.000558455,FAIL,10.4%,False,True,True,2
+F_165,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,-6.1%,False,,,0
+F_166,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-2.92,-2.91845,0.005,2,0.00155,0.000531104,,-3%,False,True,True,1
+F_167,NOT_APPLICABLE,Parse/validation error: No equations in IR,OK,PASS,,750,750,0.01,0,0,0,,1450,False,False,False,0
+F_168,PASS,Z3 proved the claim within tolerance.,OK,PASS,,11.7,11.7426,0.05,1,0.0426,0.00362782,,11.7%,False,True,True,1
+F_169,PASS,Z3 proved the claim within tolerance.,OK,PASS,,27.4,27.4030,0.05,1,0.0030,0.000109477,,27.4%,False,True,True,2
+F_170,FAIL,No feasible target value lies within tolerance of claim 0.7192.,MISMATCH,PASS,,0.7192,0.719029,5e-05,4,0.000171,0.000237821,FAIL,72%,False,True,True,2
+F_171,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-7.39,-7.39437,0.01,2,0.00437,0.000590990,,-7.4%,False,True,True,2
+F_172,PASS,Z3 proved the claim within tolerance.,OK,PASS,,70,70,0.01,0,0,0,,70,False,True,True,1
+F_173,PASS,Z3 proved the claim within tolerance.,OK,PASS,,22.0,22.0065,0.05,1,0.0065,0.000295367,,22%,False,True,True,1
+F_174,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,27885,False,,,0
+F_175,FAIL,No feasible target value lies within tolerance of claim 18.91.,MISMATCH,PASS,,18.91,18.9227,0.005,2,0.0127,0.000671152,FAIL,18.9%,False,True,True,1
+F_176,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.81,0.806452,0.005,2,0.003548,0.00439952,,0.81,False,True,True,1
+F_177,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-24,-24,0.01,0,0,0,,24,False,False,False,1
+F_178,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,32.0%,False,,,0
+F_179,PASS,Z3 proved the claim within tolerance.,OK,PASS,,33,33,0.01,0,0,0,,33,False,True,True,1
+F_180,FAIL,No feasible target value lies within tolerance of claim 36.19.,MISMATCH,PASS,,36.19,36.1612,0.005,2,0.0288,0.000796434,FAIL,36%,False,True,True,1
+F_181,PASS,Z3 proved the claim within tolerance.,OK,PASS,,70,70,0.01,0,0,0,,70000000,False,False,False,1
+F_182,PASS,Z3 proved the claim within tolerance.,OK,PASS,,13,13,0.01,0,0,0,,yes,False,False,False,1
+F_183,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.78,2.77778,0.005,2,0.00222,0.000799199,,2.7%,False,False,False,1
+F_184,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1565,0.156527,5e-05,4,0.000027,0.000172494,,15.7%,False,True,True,1
+F_185,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.42,2.42077,0.005,2,0.00077,0.000318081,,2.4%,False,True,True,2
+F_186,PASS,Z3 proved the claim within tolerance.,OK,PASS,,13.26,13.2597,0.005,2,0.0003,0.0000226249,,13.3%,False,True,True,2
+F_187,PASS,Z3 proved the claim within tolerance.,OK,PASS,,10.6,10.6,0.05,1,0.0,0,,10.6%,False,True,True,1
+F_188,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.62,3.625,0.005,2,0.005,0.00137931,,3.625,False,True,True,1
+F_189,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.65,2.65152,0.005,2,0.00152,0.000573256,,3%,False,True,True,1
+F_190,PASS,Z3 proved the claim within tolerance.,OK,PASS,,41.67,41.6667,0.005,2,0.0033,0.0000791999,,41.7%,False,True,True,2
+F_191,PASS,Z3 proved the claim within tolerance.,OK,PASS,,148.36,148.360,0.005,2,0.000,0,,148.36,False,True,True,1
+F_192,FAIL,No feasible target value lies within tolerance of claim 0.454.,MISMATCH,PASS,,0.454,0.452979,0.0005,3,0.001021,0.00225397,FAIL,45.3%,False,True,True,1
+F_193,FAIL,No feasible target value lies within tolerance of claim 27.37.,MISMATCH,FAIL,VALUE_MISMATCH,27.37,27.3175,0.01,2,0.0525,0.00192184,FAIL,28910000,False,False,False,1
+F_194,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.64,1.63906,0.005,2,0.00094,0.000573499,,1.6%,False,True,True,3
+F_195,PASS,Z3 proved the claim within tolerance.,OK,FAIL,VALUE_MISMATCH,6.5,6.5,0.01,1,0.0,0,,6.5,False,True,True,1
+F_196,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-3833000,-3.83300e+6,0,0,0,0.0,,-3833,False,False,False,5
+F_197,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.459,0.458764,0.0005,3,0.000236,0.000514426,,46%,False,True,True,1
+F_198,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,1.26,False,,,0
+F_199,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3,3,0.01,0,0,0,,6,False,False,False,3
+F_200,PASS,Z3 proved the claim within tolerance.,OK,PASS,,218.46,218.460,0.01,2,0.000,0,,218.46%,False,True,True,1
+F_201,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,-18.7%,False,,,0
+F_202,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,11.08,False,,,0
+F_203,FAIL,No feasible target value lies within tolerance of claim 21.85.,MISMATCH,PASS,,21.85,21.8641,0.005,2,0.0141,0.000644893,FAIL,22%,False,True,True,2
+F_204,PASS,Z3 proved the claim within tolerance.,OK,PASS,,940,940.0,0.01,0,0.0,0,,940%,False,True,True,2
+F_205,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.34,0.338491,0.005,2,0.001509,0.00445802,,0.3%,False,True,True,2
+F_206,PASS,Z3 proved the claim within tolerance.,OK,PASS,,52.0,52.0374,0.05,1,0.0374,0.000718714,,52.04%,False,True,True,1
+F_207,FAIL,No feasible target value lies within tolerance of claim 29.83.,MISMATCH,PASS,,29.83,29.8405,0.005,2,0.0105,0.000351871,FAIL,29.8%,False,True,True,3
+F_208,FAIL,No feasible target value lies within tolerance of claim 2795661.,MISMATCH,PASS,,2795661,2.79212e+6,0.5,0,3541,0.00126821,FAIL,2792124,False,False,True,1
+F_209,FAIL,No feasible target value lies within tolerance of claim 0.1934.,MISMATCH,PASS,,0.1934,0.193514,5e-05,4,0.000114,0.000589105,FAIL,19%,False,True,True,1
+F_210,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-42.4,-42.4,0.01,1,0.0,0,,-42.4,False,True,True,1
+F_211,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.74,1.74137,0.005,2,0.00137,0.000786737,,2%,False,True,True,1
+F_212,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,38.6%,False,,,0
+F_213,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,yes,False,,,0
+F_214,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.13,1.12840,0.005,2,0.00160,0.00141794,,1.13,False,True,True,1
+F_215,PASS,Z3 proved the claim within tolerance.,OK,PASS,,18.75,18.7500,0.01,2,0.0000,0,,18.8%,False,True,True,1
+F_216,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.2,1.2,0.01,1,0.0,0,,1.2,False,True,True,1
+F_217,FAIL,No feasible target value lies within tolerance of claim 0.2685.,OK_ROUNDED_CLAIM,PASS,,0.2685,0.268559,5e-05,4,0.000059,0.000219691,FAIL,26.9%,False,True,True,2
+F_218,PASS,Z3 proved the claim within tolerance.,OK,PASS,,674,674,0.01,0,0,0,,674,False,True,True,3
+F_219,PASS,Z3 proved the claim within tolerance.,OK,PASS,,65.2,65.2,0.05,1,0.0,0,,65.2%,False,True,True,1
+F_220,FAIL,No feasible target value lies within tolerance of claim 40.54.,MISMATCH,PASS,,40.54,40.5581,0.005,2,0.0181,0.000446273,FAIL,40.6%,False,True,True,2
+F_221,FAIL,No feasible target value lies within tolerance of claim 5.58.,MISMATCH,PASS,,5.58,5.59115,0.005,2,0.01115,0.00199422,FAIL,5.6%,False,True,True,1
+F_222,FAIL,No feasible target value lies within tolerance of claim 34546.,MISMATCH,PASS,,34546,34551.1,0.5,0,5.1,0.000147607,FAIL,34551,False,True,True,3
+F_223,PASS,Z3 proved the claim within tolerance.,OK,PASS,,5.61,5.6100,0.005,2,0.0000,0,,-5.61%,False,False,False,3
+F_224,NOT_APPLICABLE,Parse/validation error: No equations in IR,OK,PASS,,332,332,0.01,0,0,0,,3.1%,False,False,False,0
+F_225,FAIL,No feasible target value lies within tolerance of claim 1.1902.,MISMATCH,PASS,,1.1902,1.18997,5e-05,4,0.00023,0.000193282,FAIL,119%,False,True,True,1
+F_226,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.315,0.315,0.0001,3,0.000,0,,31.5%,False,True,True,1
+F_227,FAIL,No feasible target value lies within tolerance of claim 0.0136.,MISMATCH,PASS,,0.0136,0.0134045,5e-05,4,0.0001955,0.0145847,FAIL,1%,False,True,True,3
+F_228,PASS,Z3 proved the claim within tolerance.,OK,PASS,,42.9,42.8892,0.05,1,0.0108,0.000251812,,42.9%,False,True,True,2
+F_229,FAIL,No feasible target value lies within tolerance of claim 15.67.,MISMATCH,PASS,,15.67,15.6950,0.005,2,0.0250,0.00159286,FAIL,16%,False,True,True,1
+F_230,PASS,Z3 proved the claim within tolerance.,OK,PASS,,12.1,12.1,0.05,1,0.0,0,,12.1,False,True,True,1
+F_231,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.411,0.410845,0.0005,3,0.000155,0.000377271,,41.1%,False,True,True,1
+F_232,FAIL,No feasible target value lies within tolerance of claim 367.,MISMATCH,PASS,,367,445,0.01,0,78,0.175281,FAIL,445,False,True,False,1
+F_233,PASS,Z3 proved the claim within tolerance.,OK,PASS,,40264,40264,0.01,0,0,0,,40264,False,True,True,1
+F_234,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-29.91,-29.9065,0.005,2,0.0035,0.000117031,,-29.9%,False,True,True,1
+F_235,PASS,Z3 proved the claim within tolerance.,OK,PASS,,11.17,11.1667,0.005,2,0.0033,0.000295522,,11.2,False,True,True,2
+F_236,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.7435,0.7435,5e-05,4,0.0000,0,,77.7,False,False,False,2
+F_237,FAIL,No feasible target value lies within tolerance of claim 9.3.,OK_ROUNDED_CLAIM,PASS,,9.3,9.29457,0.005,1,0.00543,0.000584212,PASS,9294571.92,False,False,False,2
+F_238,FAIL,No feasible target value lies within tolerance of claim 2975.,MISMATCH,PASS,,2975,2061,0.01,0,914,0.443474,FAIL,2061,False,True,False,1
+F_239,FAIL,No feasible target value lies within tolerance of claim 0.2158.,MISMATCH,PASS,,0.2158,0.215935,5e-05,4,0.000135,0.000625188,FAIL,21.6%,False,True,True,1
+F_240,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.9951,0.995088,5e-05,4,0.000012,0.0000120592,,99.5%,False,True,True,1
+F_241,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.465,0.465134,0.0005,3,0.000134,0.000288089,,46.5%,False,True,True,1
+F_242,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-17,-17,0.01,0,0,0,,-17,False,True,True,1
+F_243,FAIL,No feasible target value lies within tolerance of claim 0.6805.,MISMATCH,PASS,,0.6805,0.679879,5e-05,4,0.000621,0.000913398,FAIL,68.0%,False,True,True,2
+F_244,PASS,Z3 proved the claim within tolerance.,OK,PASS,,8.35,8.35294,0.005,2,0.00294,0.000351972,,-8.4%,False,True,True,2
+F_245,PASS,Z3 proved the claim within tolerance.,OK,PASS,,160035,160035,0.01,0,0,0,,160032,False,True,True,1
+F_246,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7.34,7.33890,0.005,2,0.00110,0.000149886,,7%,False,True,True,1
+F_247,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.3503,0.350307,5e-05,4,0.000007,0.0000199825,,35.5%,False,False,False,1
+F_248,PASS,Z3 proved the claim within tolerance.,OK,PASS,,190,190,0.01,0,0,0,,190,False,True,True,3
+F_249,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.88,0.880152,0.0005,2,0.000152,0.000172697,,88.0%,False,True,True,2
+F_250,PASS,Z3 proved the claim within tolerance.,OK,PASS,,6.2,6.2,0.01,1,0.0,0,,6.20,False,True,True,1
+F_251,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7657.1,7657.1,0.05,1,0.0,0,,7657.1,False,True,True,2
+F_252,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4.4,4.4,0.01,1,0.0,0,,4.4,False,True,True,1
+F_253,PASS,Z3 proved the claim within tolerance.,OK,PASS,,34.4,34.3629,0.05,1,0.0371,0.00107965,,34.4%,False,True,True,2
+F_254,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-10.8,-10.8190,0.05,1,0.0190,0.00175617,,-11%,False,True,True,2
+F_255,PASS,Z3 proved the claim within tolerance.,OK,PASS,,77.14,77.1429,0.005,2,0.0029,0.0000375926,,77.1,False,True,True,1
+F_256,FAIL,No feasible target value lies within tolerance of claim 51.25.,MISMATCH,PASS,,51.25,51.1719,0.005,2,0.0781,0.00152623,FAIL,51.2%,False,True,True,1
+F_257,FAIL,No feasible target value lies within tolerance of claim 57.6.,MISMATCH,PASS,,57.6,57.5344,0.05,1,0.0656,0.00114019,FAIL,57.5%,False,True,True,1
+F_258,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1224,1224,0.01,0,0,0,,1224,False,True,True,1
+F_259,PASS,Z3 proved the claim within tolerance.,OK,PASS,,218.5,218.5,0.05,1,0.0,0,,218.5,False,True,True,1
+F_260,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.1,3.135,0.05,1,0.035,0.0111643,,3.1,False,True,True,1
+F_261,FAIL,No feasible target value lies within tolerance of claim 0.2531.,MISMATCH,PASS,,0.2531,0.252793,5e-05,4,0.000307,0.00121443,FAIL,25%,False,True,True,1
+F_262,PASS,Z3 proved the claim within tolerance.,OK,PASS,,75,75,0.01,0,0,0,,75.00,False,True,True,3
+F_263,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.7,1.7,0.01,1,0.0,0,,5.8,False,False,False,1
+F_264,PASS,Z3 proved the claim within tolerance.,OK,PASS,,5590,5590,0.01,0,0,0,,5590,False,True,True,1
+F_265,PASS,Z3 proved the claim within tolerance.,OK,PASS,,87.8,87.8,0.05,1,0.0,0,,87.8,False,True,True,1
+F_266,FAIL,No feasible target value lies within tolerance of claim 3447499.66.,MISMATCH,PASS,,3447499.66,3.46269e+6,0.01,2,15190.3,0.00438686,FAIL,3462694,False,False,True,3
+F_267,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.45,1.44754,0.005,2,0.00246,0.00169943,,1.44,False,True,True,1
+F_268,FAIL,No feasible target value lies within tolerance of claim 44.83.,MISMATCH,PASS,,44.83,44.8409,0.005,2,0.0109,0.000243082,FAIL,45%,False,True,True,1
+F_269,FAIL,No feasible target value lies within tolerance of claim -0.3083.,MISMATCH,PASS,,-0.3083,-0.308506,5e-05,4,0.000206,0.000667734,FAIL,-30.9%,False,True,True,2
+F_270,NOT_APPLICABLE,"Parse/validation error: invalid decimal literal (<unknown>, line 1)",ERROR,PASS,INVALID_EQUATION,329.5,,0.01,1,,,,,True,,,1
+F_271,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.64,1.63906,0.005,2,0.00094,0.000573499,,1.6%,False,True,True,2
+F_272,PASS,Z3 proved the claim within tolerance.,OK,PASS,,10.1,10.1010,0.05,1,0.0010,0.0000990001,,10%,False,True,True,2
+F_273,PASS,Z3 proved the claim within tolerance.,OK,PASS,,27.81,27.8064,0.01,2,0.0036,0.000129467,,$ 27.8 per share,False,True,True,1
+F_274,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-10,-10.0,0.01,0,0.0,0,,-10%,False,True,True,2
+F_275,PASS,Z3 proved the claim within tolerance.,OK,FAIL,NO_NUMBER_IN_SOURCE,464400,464400,0,0,0,0,,364400,False,False,False,1
+F_276,FAIL,No feasible target value lies within tolerance of claim 13.14.,MISMATCH,PASS,,13.14,13.1180,0.005,2,0.0220,0.00167708,FAIL,13.1%,False,True,True,1
+F_277,PASS,Z3 proved the claim within tolerance.,OK,PASS,,18.75,18.75,0.01,2,0.00,0,,18.8,False,True,True,1
+F_278,FAIL,No feasible target value lies within tolerance of claim 0.18.,OK_ROUNDED_CLAIM,PASS,,0.18,0.180312,5e-05,2,0.000312,0.00173033,PASS,18%,False,True,True,2
+F_279,PASS,Z3 proved the claim within tolerance.,OK,PASS,,17.75,17.7515,0.005,2,0.0015,0.0000844999,,18%,False,True,True,1
+F_280,PASS,Z3 proved the claim within tolerance.,OK,PASS,,50685,50685,0.01,0,0,0,,61545,False,False,False,1
+F_281,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.44,1.43836,0.005,2,0.00164,0.00114019,,1.44,False,True,True,1
+F_282,PASS,Z3 proved the claim within tolerance.,OK,PASS,,296,296,0.01,0,0,0,,296,False,True,True,1
+F_283,FAIL,No feasible target value lies within tolerance of claim 1.875.,MISMATCH,PASS,,1.875,1.87805,0.0005,3,0.00305,0.00162402,FAIL,1.88,False,True,True,1
+F_284,FAIL,No feasible target value lies within tolerance of claim 88.83.,MISMATCH,PASS,,88.83,88.9278,0.005,2,0.0978,0.00109977,FAIL,89%,False,True,True,1
+F_285,FAIL,No feasible target value lies within tolerance of claim -20.65.,MISMATCH,PASS,,-20.65,-20.6685,0.005,2,0.0185,0.000895082,FAIL,-21%,False,True,True,2
+F_286,PASS,Z3 proved the claim within tolerance.,OK,PASS,,32.08,32.0755,0.005,2,0.0045,0.000140294,,32.07%,False,True,True,2
+F_287,FAIL,No feasible target value lies within tolerance of claim -0.0339.,MISMATCH,PASS,,-0.0339,-0.0338335,5e-05,4,0.0000665,0.00196551,FAIL,-3.4%,False,True,True,1
+F_288,PASS,Z3 proved the claim within tolerance.,OK,PASS,,92.8,92.8398,0.05,1,0.0398,0.000428695,,92.8%,False,True,True,1
+F_289,FAIL,No feasible target value lies within tolerance of claim 57.3.,MISMATCH,PASS,,57.3,57.2280,0.05,1,0.0720,0.00125813,FAIL,57%,False,True,True,1
+F_290,FAIL,No feasible target value lies within tolerance of claim 35.7.,OK_ROUNDED_CLAIM,PASS,,35.7,35.7793,0.05,1,0.0793,0.00221637,FAIL,36%,False,True,True,1
+F_291,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,0.7,False,,,0
+F_292,FAIL,No feasible target value lies within tolerance of claim 0.3076.,MISMATCH,PASS,,0.3076,-0.3076,5e-05,4,0.6152,2,FAIL,-30.76%,False,True,False,3
+F_293,FAIL,No feasible target value lies within tolerance of claim 318063.,MISMATCH,PASS,,318063,257839,0.01,0,60224,0.233572,FAIL,257839,False,True,False,1
+F_294,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,290395,False,,,0
+F_295,FAIL,No feasible target value lies within tolerance of claim 0.7233.,MISMATCH,PASS,,0.7233,0.722603,5e-05,4,0.000697,0.000964568,FAIL,43.8%,False,False,False,3
+F_296,PASS,Z3 proved the claim within tolerance.,OK,FAIL,SIGN_MISMATCH,3516,3516.00,0.01,0,0.00,0,,$ 3516,False,True,True,1
+F_297,FAIL,No feasible target value lies within tolerance of claim 78.5.,MISMATCH,PASS,,78.5,78.4094,0.05,1,0.0906,0.00115547,FAIL,78.41%,False,True,True,1
+F_298,FAIL,No feasible target value lies within tolerance of claim 0.4906.,MISMATCH,PASS,,0.4906,0.490775,5e-05,4,0.000175,0.000356579,FAIL,49%,False,True,True,1
+F_299,FAIL,No feasible target value lies within tolerance of claim 0.1003.,OK_ROUNDED_CLAIM,PASS,,0.1003,0.100390,5e-05,4,0.000090,0.000896504,FAIL,10%,False,True,True,1
+F_300,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1661,0.166144,5e-05,4,0.000044,0.000264831,,16.6%,False,True,True,2
+F_301,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0625,0.0625,5e-05,4,0.0000,0,,2.3%,False,False,False,1
+F_302,FAIL,No feasible target value lies within tolerance of claim 5.67.,OK_ROUNDED_CLAIM,PASS,,5.67,5.67707,0.005,2,0.00707,0.00124536,FAIL,6%,False,True,True,2
+F_303,PASS,Z3 proved the claim within tolerance.,OK,PASS,,80.08,80.0847,0.01,2,0.0047,0.0000586879,,80.1%,False,True,True,2
+F_304,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2821,2821,0.01,0,0,0,,-92.3%,False,False,False,1
+F_305,PASS,Z3 proved the claim within tolerance.,OK,PASS,,90.62,90.6200,0.01,2,0.0000,0,,90.62%,False,True,True,3
+F_306,FAIL,No feasible target value lies within tolerance of claim 0.3718.,MISMATCH,PASS,,0.3718,0.478873,0.0001,4,0.107073,0.223594,FAIL,47.9%,False,True,False,3
+F_307,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.415,0.414666,0.0005,3,0.000334,0.000805468,,41%,False,True,False,1
+F_308,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.64,2.63855,0.005,2,0.00145,0.000549544,,2.64,False,True,True,1
+F_309,FAIL,No feasible target value lies within tolerance of claim 34.05.,MISMATCH,PASS,,34.05,34.0236,0.005,2,0.0264,0.000775932,FAIL,34%,False,True,True,1
+F_310,FAIL,No feasible target value lies within tolerance of claim 384102.,MISMATCH,PASS,,384102,305261,0.01,0,78841,0.258274,FAIL,305261,False,True,False,1
+F_311,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-2.91,-2.91031,0.005,2,0.00031,0.000106518,,-2.9%,False,True,True,2
+F_312,PASS,Z3 proved the claim within tolerance.,OK,PASS,,72075000,7.20750e+7,0.01,0,0,0.00,,72075000,False,False,True,1
+F_313,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0924,0.0924176,5e-05,4,0.0000176,0.000190440,,32%,False,False,False,1
+F_314,PASS,Z3 proved the claim within tolerance.,OK,PASS,,17290,17290,0.01,0,0,0,,17447,False,True,True,1
+F_315,FAIL,No feasible target value lies within tolerance of claim -0.5301.,OK_ROUNDED_CLAIM,PASS,,-0.5301,-0.530180,5e-05,4,0.000080,0.000150892,FAIL,-53.0%,False,True,True,2
+F_316,PASS,Z3 proved the claim within tolerance.,OK,PASS,,79.33,79.3333,0.005,2,0.0033,0.0000415967,,79.3,False,True,True,2
+F_317,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4781374000,4.78137e+9,0,0,4000,8.36580e-7,,4781374,False,False,False,2
+F_318,PASS,Z3 proved the claim within tolerance.,OK,PASS,,100.5,100.5,0.01,1,0.0,0,,100.5,False,True,True,1
+F_319,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,yes,False,,,0
+F_320,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.59,2.59292,0.005,2,0.00292,0.00112614,,2.55,False,False,False,1
+F_321,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-191,-191,0.01,0,0,0,,-191,False,True,True,1
+F_322,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.441,0.441038,0.0005,3,0.000038,0.0000861604,,44.1%,False,True,True,2
+F_323,PASS,Z3 proved the claim within tolerance.,OK,PASS,,11.03,11.0294,0.005,2,0.0006,0.0000544001,,11%,False,True,True,1
+F_324,PASS,Z3 proved the claim within tolerance.,OK,PASS,,139.8,139.801,0.005,1,0.001,0.00000715302,,139801,False,False,False,3
+F_325,PASS,Z3 proved the claim within tolerance.,OK,PASS,,45.1,45.1034,0.05,1,0.0034,0.0000753823,,45.10%,False,True,True,1
+F_326,FAIL,No feasible target value lies within tolerance of claim 1689.,MISMATCH,PASS,,1689,1687.92,0.5,0,1.08,0.000639841,FAIL,1687.92,False,True,True,1
+F_327,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,2.4%,False,,,0
+F_328,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0729,0.0728777,5e-05,4,0.0000223,0.000305992,,7.3%,False,True,True,1
+F_329,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4.81,4.81463,0.005,2,0.00463,0.000961652,,4.8,False,True,True,1
+F_330,FAIL,No feasible target value lies within tolerance of claim 1.2465.,MISMATCH,PASS,,1.2465,1.3386,5e-05,4,0.0921,0.0688032,FAIL,133.86%,False,True,False,1
+F_331,PASS,Z3 proved the claim within tolerance.,OK,PASS,,9000,9000,0.01,0,0,0,,yes,False,False,False,1
+F_332,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1071,0.107143,5e-05,4,0.000043,0.000401333,,10.7%,False,True,True,2
+F_333,NOT_APPLICABLE,Parse/validation error: No equations in IR,OK,PASS,,-61.1,-61.1,0.05,1,0.0,0,,-84,False,False,False,0
+F_334,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.132,0.132020,0.0005,3,0.000020,0.000151492,,13.2%,False,True,True,1
+F_335,PASS,Z3 proved the claim within tolerance.,OK,PASS,,10.4,10.4,0.0001,1,0.0,0,,10.4,False,True,True,1
+F_336,NOT_APPLICABLE,Parse/validation error: No equations in IR,OK,PASS,,7.66,7.66,0.005,2,0.00,0,,7.7,False,True,True,0
+F_337,PASS,Z3 proved the claim within tolerance.,OK,PASS,,32.14,32.1429,0.01,2,0.0029,0.0000902221,,32%,False,True,True,1
+F_338,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2272727.27,2.27273e+6,0.01,2,2.73,0.00000120120,,2270000,False,False,True,2
+F_339,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.0157,1.01571,5e-05,4,0.00001,0.00000984533,,102%,False,True,True,2
+F_340,PASS,Z3 proved the claim within tolerance.,OK,PASS,,101,101,0.01,0,0,0,,101,False,True,True,1
+F_341,PASS,Z3 proved the claim within tolerance.,OK,PASS,,448,448,0.01,0,0,0,,448,False,True,True,1
+F_342,FAIL,No feasible target value lies within tolerance of claim -5.95.,OK_ROUNDED_CLAIM,PASS,,-5.95,-5.95853,0.005,2,0.00853,0.00143156,FAIL,-6.0%,False,True,True,1
+F_343,PASS,Z3 proved the claim within tolerance.,OK,PASS,,58.2,58.2,0.05,1,0.0,0,,58.2,False,True,True,1
+F_344,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.115,0.114965,0.0005,3,0.000035,0.000304440,,11%,False,True,False,1
+F_345,FAIL,No feasible target value lies within tolerance of claim 81.22.,MISMATCH,PASS,,81.22,81.2379,0.005,2,0.0179,0.000220341,FAIL,81.2%,False,True,True,1
+F_346,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,68.9,False,,,0
+F_347,PASS,Z3 proved the claim within tolerance.,OK,PASS,,69.0,69.0025,0.05,1,0.0025,0.0000362306,,69.0%,False,True,True,2
+F_348,FAIL,No feasible target value lies within tolerance of claim 64.03.,MISMATCH,PASS,,64.03,64.0919,0.005,2,0.0619,0.000965801,FAIL,64.1%,False,True,True,2
+F_349,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,7.7%,False,,,0
+F_350,PASS,Z3 proved the claim within tolerance.,OK,PASS,,24.7,24.7440,0.05,1,0.0440,0.00177821,,24.7%,False,True,True,1
+F_351,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.65,2.65152,0.005,2,0.00152,0.000573256,,2.7%,False,True,True,2
+F_352,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1781,0.178125,5e-05,4,0.000025,0.000140351,,17.8%,False,True,True,1
+F_353,FAIL,No feasible target value lies within tolerance of claim 10.49.,MISMATCH,PASS,,10.49,10.4822,0.005,2,0.0078,0.000744119,FAIL,10.5%,False,True,True,2
+F_354,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0828,0.0828402,5e-05,4,0.0000402,0.000485272,,8%,False,True,True,1
+F_355,FAIL,No feasible target value lies within tolerance of claim 23.34.,MISMATCH,PASS,,23.34,23.3523,0.005,2,0.0123,0.000526715,FAIL,23.4,False,True,True,1
+F_356,PASS,Z3 proved the claim within tolerance.,OK,PASS,,940,940.0,0.01,0,0.0,0,,940%,False,True,True,2
+F_357,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-43.33,-43.3333,0.005,2,0.0033,0.0000761539,,-43%,False,True,True,1
+F_358,PASS,Z3 proved the claim within tolerance.,OK,PASS,,20.9,20.9044,0.05,1,0.0044,0.000210482,,20.9%,False,True,True,1
+F_359,FAIL,No feasible target value lies within tolerance of claim 16.12.,OK_ROUNDED_CLAIM,PASS,,16.12,16.1268,0.005,2,0.0068,0.000421658,FAIL,16.1%,False,True,True,1
+F_360,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-9.79,-9.78520,0.005,2,0.00480,0.000490537,,-9.7%,False,True,True,2
+F_361,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.74,0.74,0.0001,2,0.00,0,,74,False,False,False,2
+F_362,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.118,0.117971,5e-05,3,0.000029,0.000245823,,11.8%,False,True,True,1
+F_363,FAIL,No feasible target value lies within tolerance of claim 299987942.4.,MISMATCH,PASS,,299987942.4,3.00000e+8,0.01,1,12057.6,0.000040192,FAIL,299999990,False,False,True,1
+F_364,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,365.4,False,,,0
+F_365,FAIL,No feasible target value lies within tolerance of claim 0.6302.,MISMATCH,PASS,,0.6302,0.630548,5e-05,4,0.000348,0.000551901,FAIL,63.1%,False,True,True,1
+F_366,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7231,7231,0.01,0,0,0,,7231,False,True,True,2
+F_367,PASS,Z3 proved the claim within tolerance.,OK,PASS,,51.2,51.2210,0.05,1,0.0210,0.000409988,,51%,False,True,True,1
+F_368,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,37079.75,False,,,0
+F_369,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,-530,False,,,0
+F_370,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,405,False,,,0
+F_371,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-26,-26,0.01,0,0,0,,-26,False,True,True,1
+F_372,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4.17,4.17053,0.01,2,0.00053,0.000127082,,4%,False,True,True,1
+F_373,PASS,Z3 proved the claim within tolerance.,OK,PASS,,528.4,528.4,0.05,1,0.0,0,,528.4,False,True,True,1
+F_374,FAIL,No feasible target value lies within tolerance of claim 0.1924.,MISMATCH,PASS,,0.1924,0.192308,5e-05,4,0.000092,0.000478399,FAIL,19.23%,False,True,True,2
+F_375,FAIL,No feasible target value lies within tolerance of claim 62.23.,MISMATCH,PASS,,62.23,62.3288,0.005,2,0.0988,0.00158514,FAIL,62.3%,False,True,True,2
+F_376,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-88.64,-88.6364,0.005,2,0.0036,0.0000406154,,780%,False,False,False,1
+F_377,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,28,False,,,0
+F_378,PASS,Z3 proved the claim within tolerance.,OK,FAIL,NO_NUMBER_IN_SOURCE,0.0382,0.0381576,5e-05,4,0.0000424,0.00111118,,3.8%,False,True,True,2
+F_379,FAIL,No feasible target value lies within tolerance of claim 50.0.,OK_ROUNDED_CLAIM,PASS,,50.0,50.0341,0.005,1,0.0341,0.000681535,PASS,50.0%,False,True,True,2
+F_380,FAIL,No feasible target value lies within tolerance of claim 10626.,MISMATCH,PASS,,10626,10.626,0.001,0,10615.4,999,FAIL,10626,False,False,True,2
+F_381,PASS,Z3 proved the claim within tolerance.,OK,FAIL,VALUE_MISMATCH,797.67,797.667,0.01,2,0.003,0.00000376097,,797.7,False,True,True,2
+F_382,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0455,0.0454545,5e-05,4,0.0000455,0.00100100,,0.05,False,True,True,1
+F_383,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.983,2.983,0.0005,3,0.000,0,,2983,False,False,False,2
+F_384,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.273,0.273012,0.0005,3,0.000012,0.0000439541,,27%,False,True,True,1
+F_385,PASS,Z3 proved the claim within tolerance.,OK,PASS,,292214.29,292214,0.01,2,0.29,9.92423e-7,,292.2,False,False,False,2
+F_386,FAIL,No feasible target value lies within tolerance of claim 28621825.3.,MISMATCH,PASS,,28621825.3,2.85949e+7,0.01,1,26925.3,0.000941612,FAIL,28597891.58,False,False,True,3
+F_387,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,0.491%,False,,,0
+F_388,PASS,Z3 proved the claim within tolerance.,OK,PASS,,91300,91300,0.01,0,0,0,,91300,False,True,True,1
+F_389,FAIL,No feasible target value lies within tolerance of claim 9.87.,MISMATCH,PASS,,9.87,9.86419,0.005,2,0.00581,0.000588999,FAIL,9.9%,False,True,True,1
+F_390,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1000,1000.0,0.01,0,0.0,0,,1.4,False,False,False,1
+F_391,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.31,1.30769,0.005,2,0.00231,0.00176647,,1.31,False,True,True,1
+F_392,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-8.45,-8.45118,0.005,2,0.00118,0.000139625,,-8.5%,False,True,True,2
+F_393,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-0.0513,-0.0513,0.0001,4,0.0000,0,,no,False,False,False,3
+F_394,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2.73,2.72644,0.005,2,0.00356,0.00130573,,2.73%,False,True,True,1
+F_395,PASS,Z3 proved the claim within tolerance.,OK,PASS,,20,20,0.01,0,0,0,,20,False,True,True,1
+F_396,FAIL,No feasible target value lies within tolerance of claim 27.96.,MISMATCH,PASS,,27.96,27.9822,0.005,2,0.0222,0.000793361,FAIL,21.9%,False,False,False,2
+F_397,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.97,0.970874,0.005,2,0.000874,0.000900220,,1.0%,False,True,True,2
+F_398,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.0641,0.0641026,5e-05,4,0.0000026,0.0000405600,,6.4%,False,True,True,1
+F_399,FAIL,No feasible target value lies within tolerance of claim 0.2437.,MISMATCH,PASS,,0.2437,0.243350,5e-05,4,0.000350,0.00143826,FAIL,24.3%,False,True,True,1
+F_400,FAIL,No feasible target value lies within tolerance of claim 0.403.,MISMATCH,PASS,,0.403,0.402476,0.0005,3,0.000524,0.00130194,FAIL,40.2%,False,True,True,1
+F_401,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-8095,-8095,0.01,0,0,0,,-8095,False,True,True,1
+F_402,FAIL,No feasible target value lies within tolerance of claim 53.75.,MISMATCH,PASS,,53.75,53.8246,0.005,2,0.0746,0.00138598,FAIL,54%,False,True,True,1
+F_403,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4079,4079,0.01,0,0,0,,-4079,False,False,False,1
+F_404,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.529,0.529460,0.0005,3,0.000460,0.000868810,,53%,False,True,True,1
+F_405,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.081,0.0811786,0.0005,3,0.0001786,0.00220009,,7.7%,False,False,False,2
+F_406,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,2689,False,,,0
+F_407,FAIL,No feasible target value lies within tolerance of claim 47.06.,MISMATCH,PASS,,47.06,47.1042,0.005,2,0.0442,0.000938345,FAIL,47.1%,False,True,True,2
+F_408,FAIL,No feasible target value lies within tolerance of claim 57.19.,MISMATCH,PASS,,57.19,57.2070,0.005,2,0.0170,0.000297166,FAIL,57.2,False,True,True,2
+F_409,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,719.7,False,,,0
+F_410,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.00149,0.00148936,5e-06,5,6.4e-7,0.000429715,,0.15%,False,True,True,2
+F_411,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,yes,False,,,0
+F_412,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1728,0.172775,5e-05,4,0.000025,0.000144697,,17.3%,False,True,True,2
+F_413,PASS,Z3 proved the claim within tolerance.,OK,PASS,,765.2,765.2,0.01,1,0.0,0,,765.2,False,True,True,1
+F_414,FAIL,No feasible target value lies within tolerance of claim 0.344.,OK_ROUNDED_CLAIM,PASS,,0.344,0.344612,0.0005,3,0.000612,0.00177591,FAIL,34%,False,True,True,1
+F_415,PASS,Z3 proved the claim within tolerance.,OK,PASS,,4.73,4.72973,0.005,2,0.00027,0.0000570857,,4.73%,False,True,True,1
+F_416,PASS,Z3 proved the claim within tolerance.,OK,PASS,,21.46,21.4600,0.005,2,0.0000,0,,21.46%,False,True,True,1
+F_417,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-34.8,-34.8066,0.05,1,0.0066,0.000189619,,34.8%,False,False,False,1
+F_418,PASS,Z3 proved the claim within tolerance.,OK,PASS,,218.53,218.533,0.01,2,0.003,0.0000137279,,,True,,,2
+F_419,PASS,Z3 proved the claim within tolerance.,OK,PASS,,25.33,25.3333,0.005,2,0.0033,0.000130263,,55.3,False,False,False,2
+F_420,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,2%,False,,,0
+F_421,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.27,0.27,0.0001,2,0.00,0,,27%,False,True,True,3
+F_422,FAIL,No feasible target value lies within tolerance of claim 56.6.,MISMATCH,PASS,,56.6,56.5486,0.05,1,0.0514,0.000908953,FAIL,56.5%,False,True,True,1
+F_423,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,18.4%,False,,,0
+F_424,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1167,1167,0.01,0,0,0,,1167,False,True,True,1
+F_425,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.33,0.326056,0.005,2,0.003944,0.0120961,,.33%,False,True,True,2
+F_426,FAIL,No feasible target value lies within tolerance of claim 11.09.,MISMATCH,PASS,,11.09,11.1140,0.005,2,0.0240,0.00215944,FAIL,10.1%,False,False,False,1
+F_427,PASS,Z3 proved the claim within tolerance.,OK,PASS,,82353,82352.9,0.5,0,0.1,0.00000121429,,82352.94,False,True,True,1
+F_428,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,no,False,,,0
+F_429,FAIL,No feasible target value lies within tolerance of claim 0.749.,MISMATCH,PASS,,0.749,1.33488,0.0005,3,0.58588,0.438901,FAIL,1.33,False,True,False,1
+F_430,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,,True,,,0
+F_431,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-305,-305,0.01,0,0,0,,-305,False,True,True,1
+F_432,PASS,Z3 proved the claim within tolerance.,OK,PASS,,22415,22415,0.01,0,0,0,,53.0%,False,False,False,1
+F_433,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7.2,7.2,0.01,1,0.0,0,,9.8,False,False,False,1
+F_434,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,18178,False,,,0
+F_435,FAIL,No feasible target value lies within tolerance of claim 7.75.,OK_ROUNDED_CLAIM,PASS,,7.75,7.75561,0.005,2,0.00561,0.000723347,FAIL,7.8%,False,True,True,2
+F_436,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7.76,7.7600,0.005,2,0.0000,0,,7.8%,False,True,True,2
+F_437,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.39,0.385366,0.005,2,0.004634,0.0120249,,.385,False,True,True,1
+F_438,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.4386,0.438596,5e-05,4,0.000004,0.00000912001,,43.9%,False,True,True,2
+F_439,PASS,Z3 proved the claim within tolerance.,OK,PASS,,75.8,75.7991,0.05,1,0.0009,0.0000118735,,75.8%,False,True,True,2
+F_440,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2816,0.2816,5e-05,4,0.0000,0,,28.16%,False,True,True,1
+F_441,FAIL,No feasible target value lies within tolerance of claim -3.64.,MISMATCH,PASS,,-3.64,-3.63203,0.005,2,0.00797,0.00219437,FAIL,-3.6%,False,True,True,2
+F_442,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.69,0.685714,0.005,2,0.004286,0.00625042,,0.69%,False,True,True,2
+F_443,FAIL,No feasible target value lies within tolerance of claim 0.8536.,MISMATCH,PASS,,0.8536,0.855357,5e-05,4,0.001757,0.00205411,FAIL,86%,False,True,True,1
+F_444,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-0.0777,-0.0777046,5e-05,4,0.0000046,0.0000591986,,-7.8%,False,True,True,1
+F_445,FAIL,No feasible target value lies within tolerance of claim 0.815.,OK_ROUNDED_CLAIM,PASS,,0.815,0.815717,0.0005,3,0.000717,0.000878981,FAIL,81.6%,False,True,True,1
+F_446,FAIL,No feasible target value lies within tolerance of claim 0.794.,OK_ROUNDED_CLAIM,PASS,,0.794,0.794575,0.0005,3,0.000575,0.000723657,FAIL,79.5%,False,True,True,1
+F_447,FAIL,No feasible target value lies within tolerance of claim 25.11.,MISMATCH,PASS,,25.11,25.0895,0.005,2,0.0205,0.000817075,FAIL,25%,False,True,True,1
+F_448,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,29.4%,False,,,0
+F_449,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-2.39,-2.39291,0.005,2,0.00291,0.00121609,,-2.4%,False,True,True,1
+F_450,FAIL,No feasible target value lies within tolerance of claim 0.667.,MISMATCH,PASS,,0.667,0.666479,0.0005,3,0.000521,0.000781720,FAIL,66.6%,False,True,True,1
+F_451,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.816,0.815717,0.0005,3,0.000283,0.000346934,,81.6%,False,True,True,1
+F_452,PASS,Z3 proved the claim within tolerance.,OK,PASS,,85929,85929,0.01,0,0,0,,85929,False,True,True,2
+F_453,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,1.4,False,,,0
+F_454,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.32,3.32370,0.005,2,0.00370,0.00111322,,0.99,False,False,False,1
+F_455,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-55.32,-55.3191,0.005,2,0.0009,0.0000162692,,-55.3%,False,True,True,1
+F_456,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,11,False,,,0
+F_457,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,no,False,,,0
+F_458,FAIL,No feasible target value lies within tolerance of claim 0.3484.,MISMATCH,PASS,,0.3484,0.349462,5e-05,4,0.001062,0.00303896,FAIL,34.9%,False,True,True,2
+F_459,PASS,Z3 proved the claim within tolerance.,OK,PASS,,253907000,2.53907e+8,0,0,0,0.000,,7.2%,False,False,False,1
+F_460,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-312,-312,0.01,0,0,0,,-312,False,True,True,1
+F_461,PASS,Z3 proved the claim within tolerance.,OK,PASS,,7.2,7.2,0.01,1,0.0,0,,7.2,False,True,True,1
+F_462,PASS,Z3 proved the claim within tolerance.,OK,PASS,,53.55,53.5500,0.005,2,0.0000,0,,53.55%,False,True,True,1
+F_463,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,121321,False,,,0
+F_464,PASS,Z3 proved the claim within tolerance.,OK,PASS,,12.2,12.2041,0.05,1,0.0041,0.000335953,,12.2%,False,True,True,2
+F_465,PASS,Z3 proved the claim within tolerance.,OK,PASS,,166,166,0.01,0,0,0,,166,False,True,True,1
+F_466,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-62259,-62259,0,0,0,0,,-62259,False,True,True,1
+F_467,FAIL,No feasible target value lies within tolerance of claim 0.6293.,MISMATCH,PASS,,0.6293,0.629459,0.0001,4,0.000159,0.000252598,FAIL,63.0%,False,True,True,2
+F_468,PASS,Z3 proved the claim within tolerance.,OK,PASS,,382.67,382.667,0.01,2,0.003,0.00000783971,,383,False,True,True,2
+F_469,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.597,0.597015,0.0005,3,0.000015,0.0000251250,,0.91,False,False,False,1
+F_470,FAIL,No feasible target value lies within tolerance of claim 7135.,MISMATCH,PASS,,7135,7.13500e+6,0.01,0,7.12786e+6,0.999,FAIL,6820,False,False,False,6
+F_471,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.409,0.408789,0.0005,3,0.000211,0.000516159,,40.9%,False,True,True,1
+F_472,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,300,False,,,0
+F_473,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,yes,False,,,0
+F_474,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,29.63%,False,,,0
+F_475,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,2.41%,False,,,0
+F_476,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,3.06,False,,,0
+F_477,PASS,Z3 proved the claim within tolerance.,OK,PASS,,32.1,32.1,0.01,1,0.0,0,,-32.1,False,False,False,1
+F_478,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.2323,0.232323,5e-05,4,0.000023,0.0000990001,,25.5%,False,False,False,3
+F_479,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,10 .,False,,,0
+F_480,FAIL,No feasible target value lies within tolerance of claim 0.1425.,MISMATCH,PASS,,0.1425,0.142729,5e-05,4,0.000229,0.00160444,FAIL,14.3%,False,True,True,2
+F_481,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.4,0.4,0.01,1,0.0,0,,0.4,False,True,True,1
+F_482,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.39,3.39489,0.005,2,0.00489,0.00144040,,3.39,False,True,True,1
+F_483,FAIL,No feasible target value lies within tolerance of claim -79.2.,MISMATCH,PASS,,-79.2,-79.1223,0.05,1,0.0777,0.000982024,FAIL,-79%,False,True,True,2
+F_484,PASS,Z3 proved the claim within tolerance.,OK,PASS,,223990,223990,0.01,0,0,0,,223990,False,True,True,2
+F_485,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,229,False,,,0
+F_486,FAIL,No feasible target value lies within tolerance of claim 7.41.,MISMATCH,PASS,,7.41,7.42663,0.005,2,0.01663,0.00223924,FAIL,7.42%,False,True,True,2
+F_487,PASS,Z3 proved the claim within tolerance.,OK,PASS,,829,829,0.01,0,0,0,,829,False,True,True,1
+F_488,PASS,Z3 proved the claim within tolerance.,OK,PASS,,27.27,27.2727,0.005,2,0.0027,0.0000990001,,27.27%,False,True,True,2
+F_489,PASS,Z3 proved the claim within tolerance.,OK,PASS,,3.01,3.00752,0.005,2,0.00248,0.000824600,,3.0%,False,True,True,1
+F_490,PASS,Z3 proved the claim within tolerance.,OK,PASS,,88.82,88.8158,0.005,2,0.0042,0.0000472889,,88.81%,False,True,True,2
+F_491,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1096,0.109639,5e-05,4,0.000039,0.000355713,,11.0%,False,True,True,2
+F_492,PASS,Z3 proved the claim within tolerance.,OK,PASS,,94.05,94.05,0.01,2,0.00,0,,yes,False,False,False,1
+F_493,PASS,Z3 proved the claim within tolerance.,OK,PASS,,33.33,33.3333,0.005,2,0.0033,0.0000990001,,33.3%,False,True,True,1
+F_494,PASS,Z3 proved the claim within tolerance.,OK,PASS,,102.43,102.432,0.005,2,0.002,0.0000195251,,102%,False,True,True,2
+F_495,PASS,Z3 proved the claim within tolerance.,OK,PASS,,2,2,0.01,0,0,0,,2,False,True,True,1
+F_496,NOT_APPLICABLE,Parse/validation error: No equations in IR,NO_TARGET,NOT_APPLICABLE,NOTHING_TO_GROUND,,,,,,,,9.7%,False,,,0
+F_497,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1726,0.172606,5e-05,4,0.000006,0.0000347612,,17%,False,True,True,1
+F_498,FAIL,No feasible target value lies within tolerance of claim 0.4503.,MISMATCH,PASS,,0.4503,0.450485,5e-05,4,0.000185,0.000410669,FAIL,45%,False,True,True,1
+F_499,PASS,Z3 proved the claim within tolerance.,OK,PASS,,19.4,19.3909,0.05,1,0.0091,0.000469292,,19%,False,True,True,1
+F_500,PASS,Z3 proved the claim within tolerance.,OK,PASS,,-3.44,-3.43750,0.005,2,0.00250,0.000727273,,-3.4%,False,True,True,1
+F_001,PASS,Z3 proved the claim within tolerance.,OK,PASS,,50000,50000,0.01,0,0,0,,"Total assets = $1,800,000. Total liabilities plus equity = $1,750,000. The discrepancy is $50,000.",False,True,True,5
+F_002,PASS,Z3 proved the claim within tolerance.,OK,PASS,,206060.2,206060,0.01,1,0.2,9.70591e-7,,"$206,060.20 approximately.",False,False,True,6
+F_003,PASS,Z3 proved the claim within tolerance.,OK,PASS,,9,9,0.0001,0,0,0,,"Average accounts receivable = $40,000. Accounts receivable turnover = 9 times.",False,True,True,2
+F_004,PASS,Z3 proved the claim within tolerance.,OK,PASS,,1.68,1.68,0.0001,2,0.00,0,,Current ratio = 2.40. Quick ratio = 1.68.,False,True,True,3
+F_005,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.5778,0.577778,5e-05,4,0.000022,0.0000380769,,"Equity = $380,000. Debt-to-assets = 57.78%. Debt-to-equity = approximately 1.37.",False,False,False,3
+F_006,PASS,Z3 proved the claim within tolerance.,OK,PASS,,15,15,0.01,0,0,0,,EPS = $3.00. P/E ratio = 15.,False,True,True,3
+F_007,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.32,0.32,0.0001,2,0.00,0,,Net profit margin = 32%. ROA = 32%. ROE = approximately 71.11%.,False,False,False,5
+F_008,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.24,0.240,0.0001,2,0.000,0,,Profit margin = 8%; asset turnover = 1.5 times; equity multiplier = 2; ROE = 24%.,False,False,False,4
+F_009,FAIL,No feasible target value lies within tolerance of claim 8787.52.,MISMATCH,PASS,,8787.52,8930.68,0.01,2,143.16,0.0160301,FAIL,"$8,930.68 approximately.",False,True,False,3
+F_010,FAIL,No feasible target value lies within tolerance of claim 11185.78.,MISMATCH,PASS,,11185.78,11208.9,0.01,2,23.12,0.00206265,FAIL,"$11,208.90 approximately.",False,True,False,2
+F_011,FAIL,No feasible target value lies within tolerance of claim 9469.51.,MISMATCH,PASS,,9469.51,9458.51,0.01,2,11.00,0.00116297,FAIL,"Annual: $9,450.00. Quarterly: $9,458.51 approximately. Monthly: $9,460.46 approximately. Monthly compounding produces the highest value.",False,True,False,5
+F_012,PASS,Z3 proved the claim within tolerance.,OK,FAIL,INVALID_SOURCE;VALUE_MISMATCH,12,12,0.01,0,0,0,,At 6%: approximately 12 years. At 12%: approximately 6 years.,False,True,True,2
+F_013,PASS,Z3 proved the claim within tolerance.,OK,PASS,,400000,4.000e+5,0.01,0,0,0.00,,"£400,000, assuming the first payment occurs one year from now and the 5% return is sustainable.",False,True,True,1
+F_014,FAIL,No feasible target value lies within tolerance of claim 473.23.,MISMATCH,PASS,,473.23,-250.261,0.01,2,723.491,2.89095,FAIL,"Eight end-of-year contributions of £6,555 accumulate to approximately £66,244.09. Under the alternative arrangement, with £6,000 invested immediately and £6,555 deposited at the end of each of the next seven years, the ending balance is approximately £65,993.83.",False,False,False,5
+F_015,FAIL,No feasible target value lies within tolerance of claim 916.35.,MISMATCH,PASS,,916.35,933.393,0.01,2,17.043,0.0182592,FAIL,"The monthly repayment is approximately £933.39, subject to the lender's rounding and payment conventions.",False,True,False,9
+F_016,PASS,Z3 proved the claim within tolerance.,OK,PASS,,0.1608,0.160755,5e-05,4,0.000045,0.000279929,,Lender A's effective annual rate is approximately 16.08%. Lender B's effective annual rate of 15.4% is lower.,False,False,False,4

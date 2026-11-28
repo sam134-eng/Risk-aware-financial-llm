@@ -1,0 +1,215 @@
+{
+  "n": 500,
+  "z3": {
+    "PASS": 302,
+    "FAIL": 140,
+    "NOT_APPLICABLE": 58
+  },
+  "executor": {
+    "OK": 306,
+    "MISMATCH": 115,
+    "NO_TARGET": 53,
+    "OK_ROUNDED_CLAIM": 25,
+    "ERROR": 1
+  },
+  "grounding": {
+    "PASS": 435,
+    "NOT_APPLICABLE": 53,
+    "FAIL": 12
+  },
+  "z3_x_executor": {
+    "PASS | OK": 302,
+    "FAIL | MISMATCH": 115,
+    "NOT_APPLICABLE | NO_TARGET": 53,
+    "FAIL | OK_ROUNDED_CLAIM": 25,
+    "NOT_APPLICABLE | OK": 4,
+    "NOT_APPLICABLE | ERROR": 1
+  },
+  "fail_precision_aware": {
+    "FAIL": 134,
+    "PASS": 6
+  },
+  "fail_by_reldiff": {
+    "rounding_only (executor OK_ROUNDED_CLAIM)": 25,
+    "<1% other": 92,
+    ">=1%": 23
+  },
+  "correct_by_z3": {
+    "PASS": {
+      "scored": 300,
+      "ir_value_correct": 239,
+      "claim_correct": 240
+    },
+    "FAIL": {
+      "scored": 138,
+      "ir_value_correct": 114,
+      "claim_correct": 107
+    }
+  },
+  "pass_grounding_fail": [
+    "F_051",
+    "F_105",
+    "F_124",
+    "F_142",
+    "F_195",
+    "F_275",
+    "F_296",
+    "F_378",
+    "F_381",
+    "F_012"
+  ],
+  "pass_loose_tolerance_gt_0.5pct": [
+    [
+      "F_260",
+      3.1,
+      "3.135",
+      0.05
+    ],
+    [
+      "F_425",
+      0.33,
+      "0.326056",
+      0.005
+    ],
+    [
+      "F_437",
+      0.39,
+      "0.385366",
+      0.005
+    ],
+    [
+      "F_442",
+      0.69,
+      "0.685714",
+      0.005
+    ]
+  ],
+  "adjudicated_mode": {
+    "n": 20,
+    "status": {
+      "FAIL": 13,
+      "PASS": 7
+    },
+    "cases": {
+      "F_021": {
+        "override": "33458",
+        "status": "FAIL",
+        "computed": "38.392"
+      },
+      "F_036": {
+        "override": "-0.304348",
+        "status": "PASS",
+        "computed": "-0.304348"
+      },
+      "F_049": {
+        "override": "13.0%",
+        "status": "FAIL",
+        "computed": "13.0156"
+      },
+      "F_068": {
+        "override": "2.25%",
+        "status": "PASS",
+        "computed": "0.0225404"
+      },
+      "F_112": {
+        "override": "0.0585035",
+        "status": "PASS",
+        "computed": "0.0585035"
+      },
+      "F_151": {
+        "override": "38290",
+        "status": "FAIL",
+        "computed": "138290"
+      },
+      "F_155": {
+        "override": "17.3%",
+        "status": "FAIL",
+        "computed": "0.172665"
+      },
+      "F_183": {
+        "override": "2.7%",
+        "status": "FAIL",
+        "computed": "2.77778"
+      },
+      "F_195": {
+        "override": "6.5",
+        "status": "PASS",
+        "computed": "6.5"
+      },
+      "F_222": {
+        "override": "34551",
+        "status": "PASS",
+        "computed": "34551.1"
+      },
+      "F_241": {
+        "override": "0.465134",
+        "status": "PASS",
+        "computed": "0.465134"
+      },
+      "F_316": {
+        "override": "79.3",
+        "status": "FAIL",
+        "computed": "79.3333"
+      },
+      "F_332": {
+        "override": "10.7%",
+        "status": "FAIL",
+        "computed": "0.107143"
+      },
+      "F_379": {
+        "override": "50.0%",
+        "status": "FAIL",
+        "computed": "50.0341"
+      },
+      "F_394": {
+        "override": "0.0272644",
+        "status": "FAIL",
+        "computed": "2.72644"
+      },
+      "F_410": {
+        "override": "0.15%",
+        "status": "FAIL",
+        "computed": "0.00148936"
+      },
+      "F_415": {
+        "override": "0.0472973",
+        "status": "FAIL",
+        "computed": "4.72973"
+      },
+      "F_440": {
+        "override": "28.16%",
+        "status": "PASS",
+        "computed": "0.2816"
+      },
+      "F_442": {
+        "override": "0.69%",
+        "status": "FAIL",
+        "computed": "0.685714"
+      },
+      "F_488": {
+        "override": "0.272727",
+        "status": "FAIL",
+        "computed": "27.2727"
+      }
+    }
+  },
+  "no_equation_irs": [
+    "F_167",
+    "F_224",
+    "F_333",
+    "F_336"
+  ],
+  "ir_tolerance_values": {
+    "0.005": 124,
+    "0": 9,
+    "0.01": 128,
+    "0.05": 50,
+    "5e-05": 72,
+    "0.0005": 38,
+    "0.5": 6,
+    "None": 53,
+    "0.0001": 18,
+    "0.001": 1,
+    "5e-06": 1
+  }
+}
