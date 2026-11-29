@@ -1,0 +1,448 @@
+case_id,status,target,question_needs_calculation,review,n_equations,ir_value_correct,z3_status,question
+F_017,DERIVED,devon_debt_maturity_percent_2018_and_thereafter,True,,1,True,PASS,what percentage of total debt maturity occurred in 2018 and thereafter?
+F_018,DERIVED,occ_tons_hedged_ratio_2017_to_2018,True,,1,True,PASS,what was the ratio of the tons hedged in 2017 to 2018
+F_019,DERIVED,ppg_cumulative_dividends_paid_2010_2012,False,,1,True,PASS,what are cumulative three year dividends in millions?
+F_020,DERIVED,ball_minus_index_five_year_total_return_usd_2012,True,,3,False,PASS,the five year total return for the period ending 12/31/2012 on ball corporation stock was how much greater than the same return on the dj us containers & packag
+F_021,DERIVED,ending_contingent_consideration_excluding_fx_2014_million,True,,2,False,FAIL,"what would 2014 contingent consideration be without the foreign currency translation adjustment , in millions?"
+F_022,DERIVED,notes_625_redemption_accrued_interest_share_feb_2004,True,,1,True,FAIL,what portion of the redemption amount of 6.25% ( 6.25 % ) notes was in accrued interest?
+F_023,DERIVED,map_distillates_sales_rate_sum_2001_2003_million_bpd,True,,2,False,PASS,what were total distillates sales in millions for the three year period ? 365 346 345
+F_024,DERIVED,restricted_stock_compensation_recognized_over_one_year_from_2007,False,,1,True,PASS,"as of december 31 , 2007 , how much unrecognized compensation cost related to restricted stock awards is expected to be recognized in 1 year , in millions?"
+F_025,DERIVED,volatility_factor_percent_change_2014_to_2015,True,,1,False,PASS,what was the percent of the change in the volatility factor
+F_026,DERIVED,ge_cash_share_2017_percent,True,,2,True,PASS,what is the cash held on behalf of ge as a percentage of cash and equivalents in 2017?
+F_027,DERIVED,unearned_incentive_share_value_fy2017_end_thousand_usd,True,,1,True,FAIL,at the average grant date fair value per share what is the value in thousands of the shares outstanding but not yet earned under incentive shares at the end of 
+F_028,DERIVED,crude_oil_trunk_line_share_2007,True,,1,True,PASS,what percentage of pipeline barrels handled consisted of crude oil trunk lines in 2007?
+F_029,DERIVED,debt_extinguishment_loss_change_rate_2017_to_2018,True,,3,True,PASS,what was the percentage change in the losses on debt extinguishment from 2017 to 2018
+F_030,DERIVED,operating_cash_flow_change_percent_2015_to_2016,True,,2,True,FAIL,what was the percentage change in cash flows from operations from 2015 to 2016?
+F_031,DERIVED,employee_separations_liability_net_change_2005_thousand_usd,True,,1,True,PASS,what is the net change in the balance of employee separations liability during 2005?
+F_033,DERIVED,employee_shares_purchased_percent_change_2010_to_2011,True,,1,True,PASS,what was the percent change in number of shares purchased by employees between 2010 and 2011
+F_034,DERIVED,balance_growth_difference_2008_vs_2007,True,,3,False,FAIL,"what is the difference between the growth of the balance throughout the fiscal year , during 2007 and 2008?"
+F_035,DERIVED,aeg_developed_technology_and_know_how_share,True,,1,True,PASS,what percentage of the estimated purchase price is developed technology and know how?
+F_036,DERIVED,plan_2005_compensation_expense_change_fraction_2009_to_2010,True,,1,True,PASS,what was the percent of the change in the compensation expense in connection with connection with the 2005 outperformance plan.during from 2009 to 2010
+F_037,DERIVED,interest_libor_change_year_1_to_years_3_to_5,True,,1,,FAIL,how much did interest with libor change from year 1 to years 3-5?
+F_038,DERIVED,entergy_mississippi_net_revenue_change_2003,True,,1,True,PASS,"what is the net change in net revenue entergy mississippi , inc . during 2003?"
+F_039,DERIVED,operating_cash_flow_growth_percent_2006_to_2007,True,,2,True,FAIL,what was the percentage increase in the cash provided by operating activities from 2006 to 2007
+F_040,DERIVED,unrecognized_tax_benefits_percent_change_2011_to_2012,True,,2,True,PASS,based on the reconciliation what was the percent of the change in the unrecognized tax benefits from 2011 to 2012
+F_041,DERIVED,remaining_repurchase_capacity_fraction_2008_12_31,True,,1,True,PASS,"as of december 31 , 2008 , what percentage of authorized repurchase capacity remained under the current stock repurchase program ?:"
+F_042,DERIVED,derivative_receivables_net_of_all_collateral_excluding_foreign_exchange_2015,True,,1,False,PASS,"without the foreign exchange hedges , what would the total net derivatives be , in millions?"
+F_044,DERIVED,long_term_debt_maturities_share_due_2011,True,,2,True,FAIL,"what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2009 due in 2"
+F_045,DERIVED,balance_change_fraction_2006_to_2007,True,,2,True,PASS,what is the percentage change in the the balance of cash and u.s . government securities from 2006 to 2007?
+F_046,DERIVED,compensation_and_benefits_liability_change_2013_to_2014,True,,1,True,PASS,"in millions for 2014 and 2013 , what was the change in compensation and benefits liability?"
+F_047,DERIVED,net_change_asset_retirement_liability_2002_to_2004,True,,1,True,PASS,"what was the net change in asset retirement liability between 2002 and september 25 2004 , in millions?"
+F_049,DERIVED,fair_value_per_option_increase_percent_2013_to_2014,True,,2,True,FAIL,what is the percentage increase in the fair value of option granted from 2013 to 2014?
+F_050,DERIVED,annual_land_improvements_depreciation_rate,True,,1,True,PASS,what is the yearly depreciation rate for land improvements?
+F_051,DERIVED,equal_quarter_total_shares_purchased_2010,True,,2,False,PASS,"had all four quarters of 2010 had the same number of total shares purchased , how many total shares were purchased in 2010?"
+F_052,DERIVED,total_assets_change_2012_to_2013,True,,2,True,PASS,what was the change in millions of total assets from 2012 to 2013?
+F_053,DERIVED,net_sales_growth_percent_2009_to_2010,True,,2,True,FAIL,what is the growth rate in net sales from 2009 to 2010?
+F_054,DERIVED,repurchase_authorization_used_fraction_as_of_2015_12_31,True,,1,True,PASS,what was the percent of the share under this new share repurchase program as of december 312015
+F_055,DERIVED,total_managed_consumer_loans_percent_change_2007_to_2008,True,,2,True,PASS,what was the percentage change in total managed consumer loans from 2007 to 2008?
+F_056,DERIVED,common_share_price_high_to_low_change_2015_q1,True,,1,False,FAIL,for the quarter ended march 312015 what was the percentage change in the share price from the highest to the lowest
+F_058,DERIVED,operating_expense_growth_2014_percent,True,,1,True,PASS,what is the growth rate in operating expenses in 2014?
+F_059,DERIVED,operating_lease_rental_expense_growth_rate_2015_to_2016,True,,2,True,PASS,what was the percentage change in rental expense for operating leases from 2015 to 2016?
+F_060,DERIVED,held_to_maturity_carrying_share_percent_2012,True,,1,True,PASS,what percentage of the total carrying amount of investment securities is the securities held to maturity?
+F_062,DERIVED,average_net_state_effective_tax_rate_2015_2017,True,,1,False,FAIL,what is the 3 year average net state effective tax rate?
+F_063,DERIVED,total_employee_shares_awarded_2001,True,,1,True,PASS,"in 2001 , the company awarded how many total shares to employees?"
+F_064,DERIVED,intermodal_share_of_freight_revenue_2015,True,,1,True,PASS,what percentage of total freight revenues was the intermodal commodity group in 2015?
+F_065,DERIVED,unrealized_loss_offset_fraction_2006,True,,2,True,FAIL,"in 2006 , what percent of unrealized loss did foreign currency translation offset?"
+F_066,DERIVED,average_net_other_income_2016_2018,True,,2,True,PASS,"what is the average of total other income from 2016-2018 , in millions?"
+F_067,DERIVED,five_year_return_gap_2013,True,,3,False,PASS,what was the difference in percentage five-year cumulative return for intel versus the s&p 500 index for the five years ended 2013?
+F_068,DERIVED,net_revenue_growth_2017_vs_2016_without_volume_weather_loss,True,,2,True,PASS,"without the loss of in volume/weather , what percent increase would net revenue have experienced between 2016 and 2017?"
+F_069,DERIVED,devon_debt_maturity_share_2016_through_2017,True,,2,False,FAIL,what percentage of debt matured between 2016 and 2017?
+F_070,DERIVED,average_leased_data_center_area_2017,False,,1,True,PASS,what is the approximate size of each data center leased in square feet
+F_071,DERIVED,masco_cumulative_return_2007_to_2012_percent,True,,1,True,PASS,what was the percentage cumulative return of masco for the five year period ending 2012?
+F_072,DERIVED,repurchase_cost_per_share_percent_change_2015_to_2016,True,,2,True,FAIL,what was the percent of the change in the weighted average cost per share from 2015 to 2016
+F_073,DERIVED,average_dva_impact_1bp_2008_2007,True,,1,False,PASS,what was the average impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?
+F_075,DERIVED,danvers_base_rent_increase_percent,True,,1,True,PASS,"what is the percentage increase in base rent for danvers , massachusetts facility from the period 2010-2014 to 2014-2016?"
+F_076,DERIVED,cash_inflow_from_full_exercise_fy2006_usd,False,,1,False,FAIL,what would the cash impact be if all outstanding options warrants and rights were exercised?
+F_078,DERIVED,rent_expense_growth_rate_2007_to_2008,True,,2,True,PASS,what was the percentage rent increase between 2007 and 2008?
+F_079,DERIVED,lease_to_purchase_obligations_percent_2012,True,,1,False,FAIL,"at december 31 , 2009 , total future minimum commitments under existing non-cancelable leases and purchase obligations what was the percent of the lease obligat"
+F_080,DERIVED,land_improvements_min_annual_depreciation_rate_percent,True,,1,True,PASS,what is the minimum yearly depreciation rate that can be used for land improvements?
+F_081,DERIVED,pro_forma_net_earnings_continuing_operations_percentage_change_2014_to_2015,True,,2,True,PASS,what was the percentage change in net earnings from continuing operations from 2014 to 2015?
+F_082,DERIVED,npm_share_of_smokeable_income_increase_2013_vs_2012,True,,1,True,PASS,what are the npm adjustment items as a percentage of the operating companies income increase?
+F_083,DERIVED,goodwill_percent_of_net_assets_acquired_fy2008,True,,1,True,FAIL,what percentage of net assets acquired was considered goodwill?
+F_084,DERIVED,collateral_change_percent_2006_to_2007,True,,2,True,FAIL,what is the percent change of the amount of collateral held for indemnified securities between 2006 and 2007?
+F_087,DERIVED,estimated_usd_paid_outside_announced_plans_qtr_ended_2019_11_02,False,,2,False,FAIL,how much money did the company pay for the repurchase of shares on non-announced plans or programs?
+F_088,DERIVED,total_expected_bond_principal_payments_2017_2021,True,,1,True,FAIL,what is the total expected payments on the bonds for the next 5 years for entergy louisiana investment recovery funding?
+F_089,DERIVED,amortization_share_due_2019,True,,2,True,FAIL,in 2017 what was the percent of the total amortization expense that was due in 2019
+F_090,DERIVED,revolving_share_of_senior_credit_facility_2010,True,,2,True,FAIL,what is the estimated percentage of revolving credit facility in relation with the total senior credit facility in millions?
+F_091,DERIVED,market_cap_billion_usd_2017_02_17,False,,2,False,FAIL,"on february 17 , 2017 , what was the company's market capitalization as reported on the nyse.\\n\\n"
+F_092,DERIVED,average_discounted_cash_flow_ending_balance_2002_2004,True,,2,True,FAIL,what was the average ending balance in the discounted ending cash flow balance?
+F_093,DERIVED,gross_otti_change_2011_to_2012,True,,1,False,PASS,"what was the change in otti between 2011 and 2012 , in millions?"
+F_094,DERIVED,collateral_posted_percent_change_2011_to_2012,True,,2,True,FAIL,what was the percentage change in collateral posted between 2011 and 2012?
+F_095,DERIVED,sap_operating_expenses_percent_of_net_interest_revenue_2009,True,,1,True,FAIL,what percent of net interest revenue where total operating expenses in 2009?
+F_096,DERIVED,marathon_open_market_repurchase_percentage_q4_2004,True,,1,True,FAIL,what percentage of total number of shares purchased were repurchased in open-market transactions?
+F_097,DERIVED,boston_area_offered_for_release_or_sublease,True,,1,False,PASS,what portion of the boston property will be offered for sub-lease?
+F_098,DERIVED,international_net_sales_2017_million_usd,False,,1,True,PASS,what was the amount of sales in that went to international markets in millions
+F_099,DERIVED,operating_lease_share_2009_12_31,True,,1,True,FAIL,"what percent of total material obligations and commitments as of december 31 , 2009 are operating leases?"
+F_100,DERIVED,average_net_annual_change_2009_to_2011,True,,2,True,PASS,"what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?"
+F_102,DERIVED,net_impairment_change_2011_to_2012,True,,1,False,PASS,what was the change in the net impairment from 2011 to 2012
+F_103,DERIVED,natural_gas_hedge_share_change_2004_q1_to_q2,True,,1,False,FAIL,"for natural gas options in place to manage the price risk , what is the change in the percentage of the anticipated natural gas purchases hedged between the fir"
+F_104,DERIVED,net_revenue_change_2016_million_usd,True,,1,True,PASS,"what is the net change in net revenue during 20016 for entergy mississippi , inc.?"
+F_105,DERIVED,asset_adjustment_change_fraction_2013_to_2014,True,,2,True,PASS,what was the percentage change in deferred tax assets and regulatory assets from 2013 to 2014
+F_106,DERIVED,decline_rate_2009_to_2010,True,,2,True,PASS,"what was the percentage decline in recorded international slot and route authorities to $ 708 million from $ 736 million as of december 31 , 2010 and 2009 , res"
+F_107,DERIVED,deferred_acquisition_payment_share,True,,1,True,FAIL,what portion of the total contingent acquisition payments is related to deferred acquisition payments?
+F_108,DERIVED,alpharetta_not_leased_share_dec_2012,True,,2,True,PASS,"as of december 2012 what is the percent of the square footage not leased to the total square footage in alpharetta , georgia"
+F_109,DERIVED,headquarters_to_other_operating_leases_ratio_2016,True,,1,True,PASS,what is the proportion of total global headquarters leases to total other operating leases?
+F_111,DERIVED,other_commitments_share_due_within_first_three_years,True,,2,False,FAIL,"what percentage of future commitments for service , maintenance and other business enhancement capital expenditure contracts are paid in the first year to the t"
+F_112,DERIVED,projected_abiomed_risk_free_rate_2006_fraction,True,,2,True,FAIL,"assuming the same rate of growth as in 2005 , what would the projected risk free interest rate be in 2006?"
+F_113,DERIVED,unrecognized_tax_benefits_change_2017_to_2018,True,,1,True,PASS,what was the change in million of the unrecognized tax benefits between 2017 and 2018?
+F_114,DERIVED,employee_separations_liability_net_change_2004_usd,True,,2,False,PASS,what is the net change in the balance of employee separations liability during 2004?
+F_115,DERIVED,ppg_new_jersey_chrome_share_percent_2018,True,,1,True,FAIL,what percent of total reserves for environmental contingencies are related to new jersey chrome in 2018?
+F_116,DERIVED,average_total_assets_2012_2013,True,,1,True,FAIL,"in millions for 2013 and 2012 , what was average total assets?"
+F_117,DERIVED,total_denault_restricted_units_expected_to_vest_2011_2013,True,,1,True,PASS,what is the total number of restricted units expected to vest in the upcoming years?
+F_118,DERIVED,copenhagen_share_of_smokeless_shipments_2013,True,,1,True,PASS,what portion of total smokeless products shipments are related to copenhagen segment during 2013?
+F_119,DERIVED,stock_issue_costs_pct_of_net_proceeds_nov_2005,True,,1,True,PASS,in november 2005 what was the percent of the stock issue costs to the company proceeds
+F_120,DERIVED,interest_rate_risk_principal_transactions_revenue_percent_change_2016_to_2017,True,,2,True,FAIL,what was the percent change of the principal transactions revenue associated with interest rate risks from 2016 to 2017
+F_121,DERIVED,average_net_revenue_2016_2017,True,,2,True,PASS,what was the average net revenue between 2016 and 2017 in millions
+F_122,DERIVED,off_balance_sheet_exposure_change_2016_to_2017,True,,1,True,PASS,what was the change in millions in off-balance-sheet exposures between 2016 and 2017?
+F_123,DERIVED,approved_plan_percentage_of_outstanding_options,True,,2,True,PASS,what percentage of the outstanding options were from plans approved by security holders?
+F_124,DERIVED,dividends_per_common_share_change_rate_2016_to_2017,True,,1,True,PASS,what was the percentage change in dividends declared per common share between 2016 and 2017?
+F_125,DERIVED,minimum_lease_payment_share_2015_percent,True,,1,True,FAIL,what percentage of total minimum lease payments are due in 2015?
+F_126,DERIVED,money_pool_receivables_decrease_fraction_2010_to_2011,True,,2,True,FAIL,what is the percentage decrease in receivables from the money pool from 2010 to 2011?
+F_127,DERIVED,operating_lease_commitment_share_due_fiscal_2020,True,,1,True,FAIL,what was the percent of the total noncancelable future lease commitments for operating leases that was due in 2020
+F_128,DERIVED,ppg_acquisition_capital_spending_change_2011_to_2012,True,,1,False,PASS,what was the difference in millions of capital spending related to business acquisitions from 2011 to 2012?
+F_129,DERIVED,operating_lease_obligation_share_fy2008,True,,1,True,FAIL,what percentage of total obligations are operating lease obligations in 2008?
+F_130,DERIVED,net_gains_afs_sales_increase_2009_vs_2008,True,,1,True,PASS,by how much more is the net gains from sales of available-for-sale securities in 2009 compare to 2008?
+F_131,DERIVED,asset_specific_liquidity_commitment_ratio_2003_to_2002,True,,1,True,FAIL,"what was the ratio of the firm commitments to provide liquidity on asset- specific basis in 2003 compared to 2002 $ 18.0 billion at december 31 , 2003 , and $ 2"
+F_132,DERIVED,consumer_loan_loss_allowance_increase_rate_2007_to_2008,True,,2,True,PASS,what was the percentage increase in citigroup 2019s allowance for loan losses attributable to the consumer portfolio from 2007 to 2008
+F_133,DERIVED,employee_related_restructuring_cost_share_2010_2011,True,,1,True,FAIL,what percentage of restructuring cost comes from employee-related costs?
+F_134,DERIVED,credit_lines_drawn_year_end_2016,False,,1,True,FAIL,what is the amount of credit lines that has been drawn in millions as of year-end 2016?
+F_135,DERIVED,long_term_debt_principal_share_due_2008,True,,1,True,PASS,"as of december 31 , 2004 what was the percent of the the company 2019s aggregate principal payments of long- term debt due in 2008"
+F_136,DERIVED,metavante_stock_awards_share_2009_percent,True,,1,True,PASS,what portion of total purchase price is related to stock awards?
+F_137,DERIVED,anticipated_global_cruise_berth_growth_fraction_2017_to_2021,True,,2,True,PASS,what was the anticipated percentage increase in the global cruise fleet berths from 2017 to 2021
+F_138,DERIVED,fixed_price_contracted_backlog_2011_12_31,False,,1,True,PASS,"the contracted backlog at december 31 , 2011 contained how much in million dollars for fixed price contracts?"
+F_139,DERIVED,wholesale_credit_related_assets_pct_change_2013_to_2014,True,,2,True,PASS,what was the percentage change in total wholesale credit-related assets from 2013 to 2014?
+F_140,DERIVED,consumer_banking_share_of_mastercard_pretax_gain_2007,True,,1,True,FAIL,what was the percentage of the consumer banking gain as part of the 2007 pretax total gain
+F_142,DERIVED,investment_management_pretax_earnings_2016,False,,1,True,PASS,"what are the pre-tax earnings in 2016 , in billions?"
+F_143,DERIVED,average_home_equity_unresolved_claims_balance_2011_2012,True,,2,True,PASS,"for home equity unresolved asserted indemnification and repurchase claims in millions , what was average balance for december 31 2012 and december 31 2011?"
+F_144,DERIVED,conduit_commercial_paper_decline_2003,True,,1,True,PASS,"what was the decline in commercial paper issued by conduits during 2003 , in b?"
+F_145,DERIVED,ball_minus_sp500_five_year_total_return_usd_ending_2012,True,,3,False,PASS,the five year total return for the period ending 12/31/2012 on ball corporation stock was how much greater than the same return on the s&p 500?
+F_146,DERIVED,operating_cash_flow_including_discontinued_percent_change_2009_to_2010,True,,2,True,PASS,what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2009 and 2010?
+F_147,DERIVED,minority_interest_change_rate_2005_to_2006,True,,2,,PASS,what was the percentage change in the minority interest from 2005 to 2006
+F_148,DERIVED,tax_rate_difference_2017_percentage_points,True,,1,True,PASS,what is the difference between the statutory u.s . rate and the effective income tax rate in 2017?
+F_149,DERIVED,non_interest_revenue_percentage_change_2007_to_2008,True,,2,False,FAIL,what was the percentage change in non-interest revenue from 2007 to 2008?
+F_150,DERIVED,agricultural_products_share_of_operating_revenues_2015_percent,True,,1,True,PASS,in 2015 what was the percent of the total operating revenues associated with agriculture products
+F_151,DERIVED,sp500_ending_investment_value_2011,True,,3,False,PASS,what is the total return if 100000 are invested in s&p500 in 2008 and sold in 2011?
+F_152,DERIVED,ppg_product_warranty_reserve_change_2005_to_2006,True,,1,True,PASS,what was the change in millions in the reserve for product warranties from 2005 to 2006?
+F_153,DERIVED,debt_maturities_percent_change_2018_to_2019,True,,1,True,FAIL,what is the percent change in annual long-term debt maturities from 2018 to 2019?
+F_154,DERIVED,total_managed_fund_investment_commitments_2015_2014,True,,1,True,PASS,"in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?"
+F_155,DERIVED,peer_group_2018_return_index_growth_2016_to_2017,True,,2,True,FAIL,what was the percentage growth of the 5 year- cumulative total return for the 2018 peer group from 2016 to 2017
+F_156,DERIVED,expected_operating_ratio_2011_percent,True,,1,,FAIL,"with a similar improvement as in 2010 , what would expected operating ratio be in 2011?"
+F_157,DERIVED,total_rd_expense_2014_through_2016,True,,1,True,PASS,what is the total research and development for the year 2014 through 2016 in millions
+F_158,DERIVED,citi_long_term_debt_share_percent_2010,True,,1,True,PASS,in 2010 what was the percent of the contractual obligations by year long-term debt obligations to the total
+F_159,DERIVED,grant_date_fair_value_growth_rate_fy2006_to_fy2007,True,,2,False,PASS,what is the growth rate in the weighted average fair value for options granted between 2006 to 2007?
+F_160,DERIVED,expected_volatility_change_percent_2012_to_2013,True,,1,True,PASS,what was the percentage change in the expected volatility from 2012 to 2013
+F_161,DERIVED,total_government_otc_derivative_exposure_2013,True,,1,True,PASS,"what is the total exposure to government related derivatives , in millions?"
+F_162,DERIVED,nasdaq_return_2010_01_02_to_2011_12_31,True,,1,False,PASS,what is the rate of return in nasdaq of an investment from 2010 to 2011?
+F_163,DERIVED,mktx_low_increase_2011_to_q1_2012,True,,1,False,PASS,by how much did the low of mktx stock increase from 2011 to march 2012?
+F_164,DERIVED,unrecognized_tax_benefits_percentage_increase_2008,True,,2,True,FAIL,what is the percentage increase from beginning to end of 2008 in unrecognized tax benefits?
+F_166,DERIVED,operating_cash_flow_percentage_change_2014_to_2015,True,,1,True,PASS,what was the percentage change in cash flows from operations from 2014 to 2015?
+F_167,DIRECT_INPUT,authorized_other_long_term_securities,True,needs calculation,0,False,NOT_APPLICABLE,"what is the total value , in millions of dollars , of issuable long-term securities?"
+F_168,DERIVED,automobile_assets_as_percent_of_credit_card_assets_2008_12_31,True,,1,True,PASS,"for national city-sponsored securitization qspes at december 31 , 2008 , automobile was what percent of credit card assets?"
+F_169,DERIVED,ishares_equity_aum_percent_change_2011_to_2012,True,,2,True,PASS,what is the percent change in equity component changes from 12/31/2011 to 12/31/2012?
+F_170,DERIVED,pension_benefits_fractional_change_2006_to_2010,True,,2,True,FAIL,what is the percentage change in pension benefits to be paid between 2006 and 2010?
+F_171,DERIVED,expense_percent_change_2004_to_2005,True,,2,True,PASS,what was the percent change in depreciation and amortization expense between 2004 and 2005?
+F_172,DERIVED,dominion_total_pipeline_and_storage_payments_2003_2005,True,,1,True,PASS,"estimated payments under natural gas pipeline and storage capacity commitments for the next three years total how much , in millions?"
+F_173,DERIVED,visa_incentives_due_fy2009_percent,True,,1,True,PASS,in september 2008 what was the percent of the total volume and support incentives that was due in 2009
+F_175,DERIVED,pnc_commercial_tdr_share_percent_2012,True,,1,True,FAIL,in 2012 what was the percent of the total tdrs that was associated with commercial loans
+F_176,DERIVED,repo_securities_increase_to_transfers_ratio,True,,1,True,PASS,what was the ratio of the net increase in the in securities sold under agreements to repurchase to the net transfers in
+F_177,DERIVED,lease_obligations_change_2011_to_2012,False,,1,False,PASS,"considering the years 2011-2012 , what is the variation observed in the lease obligations?"
+F_179,DERIVED,rd_expense_net_change_2015_vs_2014,True,,1,True,PASS,what is the net change in the amount spent for research and development in 2015 compare to 2014?
+F_180,DERIVED,pca_energy_purchase_commitments_2007_percent_of_total,True,,1,True,FAIL,what percentage of total purchase commitments for energy are currently in 2007?
+F_181,DERIVED,total_dva_impact_1bp_2008_and_2007,True,,1,False,PASS,what was the total impact on dva of a 1 basis point increase in jpmorgan chase credit spread for 2008 and 2007?
+F_182,DERIVED,us_sweet_crude_and_condensate_share_2013_minus_2012_percentage_points,True,,1,False,PASS,"in 2013 , was the percentage of our u.s . crude oil and condensate production that was sweet higher than 2012 ?"
+F_183,DERIVED,dividends_paid_per_common_share_change_percent_2006_to_2007,True,,1,False,PASS,what was the percentage change in the cash dividends paid per common share from 2006 to 2007
+F_184,DERIVED,american_labor_related_deemed_claim_share_dec_2013,True,,1,True,PASS,what is the percent of americans labor-related deemed claim as a part of the total claims and other bankruptcy settlement obligations as of december2013
+F_185,DERIVED,inventory_percent_of_working_capital_2005,True,,2,True,PASS,inventory was what percent of total working capital in 2005?
+F_186,DERIVED,space_systems_backlog_percent_increase_2012_to_2013,True,,2,True,PASS,what was the percent of the increase in the backlog from 2012 to 2013
+F_187,DERIVED,income_tax_rate_difference_2016_percentage_points,True,,1,True,PASS,what is the difference between the statutory u.s . rate and the effective income tax rate in 2016?
+F_188,DERIVED,interest_and_penalties_benefit_ratio_2013_to_2012,True,,1,True,PASS,what was the ratio of interest and penalties associated with uncertain tax positions in 2013 to 2012
+F_189,DERIVED,euro_earnings_impact_pct_change_2011_to_2012,True,,1,True,PASS,what was the percentage change in the impact of the euro on earnings from 2011 to 2012?
+F_190,DERIVED,pretax_fx_transaction_loss_percentage_change_2007,True,,2,True,PASS,what was the percentage change in the in pretax losses related to foreign exchange transactions in 2007
+F_191,DERIVED,goldman_sachs_five_year_total_return_percent,True,,1,True,PASS,what is the five year total return on the goldman sachs group inc.?
+F_192,DERIVED,maturities_2012_share_of_debt_carrying_value_2008_12_31,True,,1,True,FAIL,"as of december 31 , 2008 , what was the percent of the maturities in 2012 of the aggregate carrying value of long-term debt , including capital leases"
+F_193,DERIVED,march_2018_notes_annual_interest_expense_after_hedge,True,,1,False,FAIL,what is the annual interest expense on the fixed rate notes due march 2018 after the hedge transaction?
+F_194,DERIVED,entergy_utility_net_revenue_growth_percent_2015,True,,3,True,PASS,what is the growth rate in net revenue in 2015 for entergy corporation?
+F_195,DERIVED,abiomed_total_rent_expense_fy2010_to_fy2012,True,,1,True,PASS,"what was total rent expense for fiscal years 2010 to 2012 , in millions?"
+F_196,DERIVED,unrecognized_tax_benefits_net_change_2015_usd,True,,5,False,PASS,what is the net change in the balance of unrecognized tax benefits during 2015?
+F_197,DERIVED,net_interest_income_share_2014,True,,1,True,PASS,what percentage of total net revenue in 2014 was net interest income?
+F_199,DERIVED,net_outstanding_shares_increase_2016_to_2018,True,,3,False,PASS,"what is the net increase in outstanding shares during the period of 2016 to 2018 , in millions?"
+F_200,DERIVED,masco_cumulative_total_shareholder_return_percent_2012_to_2017,True,,1,True,PASS,what was the percentage cumulative total shareholder return on masco common stock for the five year period ended 2017?
+F_203,DERIVED,debt_repayment_percentage_2007,True,,2,True,FAIL,"what percentage of contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2006 due in 2"
+F_204,DERIVED,total_income_tax_expense_percentage_increase_2017_to_2018,True,,2,True,PASS,what is the percentage increase in total expense from 2017 to 2018?
+F_205,DERIVED,treasury_market_value_percentage_change_2010,True,,2,True,PASS,what is the percentage change in the balance of treasury in 2010?
+F_206,DERIVED,operating_lease_commitments_due_after_2019_percent,True,,1,True,PASS,what percent of the commitments are due after 2019?
+F_207,DERIVED,combined_hard_assets_percent_2006,True,,3,True,FAIL,hard assets are what percent of net assets acquired for the can and alcan acquisitions?
+F_208,DERIVED,average_common_shares_per_registered_holder_2017_02_17,True,,1,False,FAIL,"what is the average number of shares per registered holder as of february 17 , 2017?"
+F_209,DERIVED,containerboard_share_of_industrial_packaging_sales_2005,True,,1,True,FAIL,what percentage of 2005 industrial packaging sales are containerboard sales?
+F_210,DERIVED,entergy_louisiana_net_revenue_change_2004,True,,1,True,PASS,what is the net change in net revenue during 2004 for entergy louisiana?
+F_211,DERIVED,capital_lease_share_year_end_2018_percent,True,,1,True,PASS,of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to capital lease obligations?
+F_214,DERIVED,net_property_and_equipment_ratio_2006_to_2005,True,,1,True,PASS,what was the ratio of the total property and equipment net in 2006 to 2005
+F_215,DERIVED,home_equity_loans_above_90_pct_ltv_percentage_2007,True,,1,True,PASS,"at december 31 , 2007 , what percentage of the $ 14.4 billion of home equity loans ( included in 201cconsumer 201d in the table above ) had a loan-to-value rati"
+F_216,DERIVED,retirement_plan_contribution_change_2007_to_2008,True,,1,True,PASS,what was the change in millions of company contributions to the employee benefit plans retirement plan between 2007 and 2008?
+F_217,DERIVED,ishares_long_term_aum_fractional_change_2011_to_2012,True,,2,True,FAIL,what is the percent change in long-term component changes from 12/31/2011 to 12/31/2012?
+F_218,ALIAS_EQUATION,largest_provision_for_credit_losses_2016_to_2018,True,needs calculation,3,True,PASS,"in millions for the years 2018 , 2017 , 2016 , what was the largest provision for credit losses?"
+F_219,DERIVED,five_year_total_return_difference_pp_2010_12_31,True,,1,True,PASS,what was the difference in the cumulative total return for a o smith corp and the russell 1000 index for the five year period ended 12/31/10?
+F_220,DERIVED,securities_borrowed_at_fair_value_dec_2015_percent,True,,2,True,FAIL,what percentage of securities borrowed were at fair value for december 31 2015?
+F_221,DERIVED,net_income_margin_2014_q3_percent,False,,1,True,FAIL,what is the net income margin in the q3 of 2014?
+F_222,DERIVED,total_fair_value_thousand_usd_beginning_2012,True,,3,True,FAIL,"what is the total fair value of the non-vested performance awards at beginning of year , ( in thousands ) ?"
+F_223,DERIVED,djta_minus_ups_cumulative_return_percentage_points_2007_to_2012,True,,3,False,PASS,what was the difference in percentage total cumulative return on investment for united parcel service inc . versus the dow jones transportation average for the 
+F_224,DIRECT_INPUT,fis_long_term_debt_due_within_12_months_at_2016_year_end,True,needs calculation,0,False,NOT_APPLICABLE,what portion of the long-term debt is due in the next 12 months?
+F_225,DERIVED,jkhy_to_peer_five_year_return_ratio_as_reported,True,,1,True,FAIL,jkhy's total 5 year return was what percent of the peer group?
+F_226,DERIVED,average_expected_volatility_2010_to_2012,True,,1,True,PASS,what was the average expected volatility of the weighted-average estimated fair value of employee stock options from 2010 to 2012
+F_227,DERIVED,current_share_of_total_financing_2010,True,,3,True,FAIL,what percentage of outstanding amounts under the company 2019s long-term financing arrangements is current in 2010?
+F_228,DERIVED,non_us_currency_revenue_percentage_change_2015_to_2016,True,,2,True,PASS,what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?
+F_229,DERIVED,primary_obligor_operating_lease_share_percent_2018,True,,1,True,FAIL,of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to operating leases where we are the prim
+F_230,DERIVED,total_stock_options_cancelled_2015_to_2017,True,,1,True,PASS,"what is the total amount of stock options cancelled in millions during 2017 , 2016 and 2015?"
+F_231,DERIVED,other_long_term_share_of_gross_unrecognized_tax_benefit_liability_2012,True,,1,True,PASS,what percentage of the company's gross liabilities are classified as other long-term liabilities in the accompanying consolidated balance sheets in 2012?
+F_232,DERIVED,citigroup_mastercard_sale_total_after_tax_gain_2006_through_2007,True,,1,True,FAIL,what was the total after-tax gains in millions for the sale so mastercard shares from 2006 to 2007?
+F_233,DERIVED,change_in_unrecognized_tax_benefits_2011_million_usd,True,,1,True,PASS,what was total change in unrecognized tax benefits in millions from january 1 2011 to december 31 2011?
+F_234,DERIVED,dominion_om_rental_expense_growth_2001_vs_2000_percent,True,,1,True,PASS,what is the growth rate in rental expense included in other operations and maintenance expense in 2001 compare to 2000?
+F_235,DERIVED,total_fda_approval_contingent_payments_million_usd,True,,2,True,PASS,"what is the total expected contingent payments to impella 2019s former shareholders upon fda approval of impella devices , in millions?"
+F_236,DERIVED,projected_operating_ratio_2010,True,,2,False,PASS,what will 2010 operating ratio be if the average 2009 and 2008 increases occur in 2009?
+F_237,DERIVED,total_grant_date_fair_value_2017_million_usd,True,,2,False,FAIL,"as of december 31 , 2017 what was the value of the granted share awards"
+F_238,DERIVED,capital_lease_principal_2009,True,,1,True,FAIL,"what is the total cost in millions of capital lease obligation , principal only?"
+F_239,DERIVED,sp500_growth_rate_2016_to_2017,True,,1,True,FAIL,what was the percentage of the growth of the s&p 500 index from 2016 to 2017
+F_240,DERIVED,approved_plan_share_of_securities_issuable_on_option_exercise,True,,1,True,PASS,what was the percent of the total number of securities to be issued upon exercise of outstanding options that was securities to be issued upon exercise of outst
+F_241,DERIVED,net_interest_income_share_2015,True,,1,True,PASS,what percentage of total net revenue in 2015 was net interest income?
+F_242,DERIVED,capital_leased_buildings_value_change_2015_to_2016,True,,1,True,PASS,what was the change in millions of buildings from 2015 to 2016?
+F_243,DERIVED,approved_plan_future_issuance_share_2017,True,,2,True,FAIL,what portion of the total number of securities approved by security holders remains available for future issuance?
+F_244,DERIVED,awcc_average_short_term_borrowings_decrease_percent_2016_to_2017,True,,2,True,PASS,by what percentage did average borrowings decrease from 2016 to 2017?
+F_245,DERIVED,total_tier_1_capital_q4_2017_and_q4_2016,True,,1,True,PASS,"in millions for the fourth quarters of 2017 and 2016 , what was the total tier 1 capital?"
+F_246,DERIVED,goldfish_amortizable_intangibles_share_of_net_assets_2006_percent,True,,1,True,PASS,what percentage of net assets acquired is amortizable intangible assets?
+F_247,DERIVED,woburn_share_used_by_american_tower,True,,1,False,PASS,what portion of the woburn property is used by the american tower corporation?
+F_248,DERIVED,chemicals_freight_revenue_range_2014_2016,False,,3,True,PASS,"what is the mathematical range for chemical revenue from 2014-2016 , in millions?"
+F_249,DERIVED,approved_plan_share_of_issuable_securities_2007,True,,2,True,PASS,what portion of the issued securities is approved by security holders?
+F_250,DERIVED,aes_high_low_stock_price_difference_2001_q4,True,,1,True,PASS,what was the difference in the companies high compared to its low sales price for the fourth quarter of 2001?
+F_251,DERIVED,average_consolidated_net_sales_2009_2011,True,,2,True,PASS,what were average net sales in millions for the three years ending in 2011?
+F_252,DERIVED,european_papers_total_net_sales_2004_2006,True,,1,True,PASS,what was the sum of the european papers net sales from 2006 to 2004
+F_253,DERIVED,pennymac_interest_fair_value_percent_change_2016_to_2017,True,,2,True,PASS,what is the percentage change in the fair value of company's interest in pennymac from 2016 to 2017?
+F_254,DERIVED,operating_cash_flow_including_discontinued_ops_percent_change_2008_to_2009,True,,2,True,PASS,what was the percentage change in cash flows provided by ( used in ) operating activities including discontinued operations between 2008 and 2009?
+F_255,DERIVED,awk_average_common_stock_repurchase_price_usd_per_share_2017,True,,1,True,PASS,at what price per share did awk repurchase its shares of common stock in 2017?
+F_256,DERIVED,risk_free_rate_change_2004_to_2005_percent,True,,1,True,FAIL,what is the percentage change in the risk-free rate from 2004 to 2005?
+F_257,DERIVED,debt_maturities_after_five_years_percent,True,,1,True,FAIL,what percentage of scheduled maturities of total debt are due after 5 years?
+F_258,DERIVED,average_equity_change_2009_to_2010,True,,1,True,PASS,what was the change in millions of average equity from 2009 to 2010?
+F_259,DERIVED,midpoint_pretax_earnings_exposure_2005,True,,1,True,PASS,"for the year ended december 31 2005 , what was the midpoint earnings exposure between a 100bp and 200bp change in interest rates ( in us$ m ) ?"
+F_260,DERIVED,event_driven_loans_and_commitments_maturing_2014_billion_usd,False,,1,True,PASS,"how much of the december 31 , 2013 201cevent- driven 201d loans and commitments will mature in 2014 , in billions?"
+F_261,DERIVED,non_usd_share_of_average_gcla_2014,True,,1,True,FAIL,in 2014 what percentage of gcla is in non-u.s . dollar denominated assets?
+F_262,DERIVED,awk_average_repurchase_price_usd_per_share_2018,True,,3,True,PASS,at what price per share did awk repurchase its shares of common stock in 2018?
+F_263,DERIVED,total_impairment_costs_2003_to_2005,True,,1,False,PASS,what was the total impairment costs recorded from 2003 to 2005 in millions
+F_264,DERIVED,mfc_total_operating_expenses_2016,True,,1,True,PASS,what are the total operating expenses for 2016?
+F_265,DERIVED,unrecognized_tax_benefits_increase_2007_to_2008,True,,1,True,PASS,"what was the increase in the unrecognized tax benefits observed during 2007 and 2008 , in millions of dollars?"
+F_266,DERIVED,share_spending_nov_minus_dec_2010_usd,True,,3,False,FAIL,how much more was spent on shares in nov 2010 than dec 2010?
+F_267,DERIVED,priceline_to_nasdaq_ratio_2016,True,,1,True,PASS,at the measurement point december 312016 what was the ratio of the the priceline group inc . . to the nasdaqcomposite index
+F_268,DERIVED,net_interest_income_share_percent_2013,True,,1,True,FAIL,what percentage of total net revenue was due to net interest income in 2013?
+F_269,DERIVED,gross_liability_change_rate_2007_to_2008,True,,2,True,FAIL,what is the percentage change in the the gross liability for unrecognized tax benefits during 2008 compare to 2007?
+F_270,DERIVED,notes_minus_term_loan_par_value_at_2010_year_end,True,,1,,NOT_APPLICABLE,"as of december 31 , 2010 what was the par value of the debt outstanding for the fixed rate notes due february 2014 compared to term loan due 2011"
+F_271,DERIVED,utility_net_revenue_growth_percent_2014_to_2015,True,,2,True,PASS,what is the growth rate of net revenue from 2014 to 2015 ?
+F_272,DERIVED,percent_unrecognized_tax_benefits_not_impacting_effective_rate_2008,True,,2,True,PASS,"as of december 31 , 2008 , what percentage of unrecognized tax benefits would not impact the effective if recognized?"
+F_273,DERIVED,hologic_common_stock_value_per_share_cytyc_merger,True,,1,True,PASS,"during the purchase , what was the per share value of the hologic common stock"
+F_274,DERIVED,liability_net_change_percent_2007_to_2008,True,,2,True,PASS,what was the percentage net change in the accrued liability for unrecognized tax benefits from 2007 to 2008?
+F_275,DERIVED,levinson_total_shares_including_indirect,True,,1,False,PASS,"counting indirect shares , how many shares would arthur d . levinson own in total?"
+F_276,DERIVED,net_sales_growth_2010_to_2011_percent,True,,1,True,FAIL,what is the growth rate in net sales from 2010 to 2011?
+F_277,DERIVED,annual_fixed_swap_interest_received_million_usd,False,,1,True,PASS,what is the yearly interest payment related to the $ 375 million notional amount included in the swap terms?
+F_278,DERIVED,consumer_share_of_corporate_lending_exposure_2013,True,,2,True,FAIL,consumer related loans make up how much of the companies total corporate lending exposure?
+F_279,DERIVED,lease_commitments_due_2003_percent,True,,1,True,PASS,what percentage of total future minimum lease commitments is due in 2003?
+F_280,DERIVED,available_for_sale_fair_value_excluding_corporate_stocks_and_other_2012_12_31,True,,1,False,PASS,"what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012"
+F_281,DERIVED,benefit_payments_to_deferred_compensation_ratio_fy2018,True,,1,True,PASS,in 2018 what was the ratio of anticipated benefits payments from our unfunded postemployment benefit plans to the deferred compensation
+F_282,DERIVED,net_change_in_cash_2015,True,,1,True,PASS,what is the net change in cash during 2015?
+F_283,DERIVED,american_to_us_airways_personnel_ratio_2014_12_31,True,,1,True,FAIL,what is the ratio of the total american personnel to us airways personnel
+F_284,DERIVED,operating_lease_share_of_total_commitments_percent,True,,1,True,FAIL,operating lease commitments are what percent of total payment commitments?
+F_285,DERIVED,grant_date_fair_value_percent_change_2008_to_2009,True,,2,True,FAIL,what was the percent of the change of the weighted-average fair value at grant date from 2008 to 2009
+F_286,DERIVED,aon_unrecognized_tax_benefits_percent_increase_2007,True,,2,True,PASS,what is the percentual increase in the balance during the year 2007?
+F_287,DERIVED,diluted_share_change_rate_2011_to_2012,True,,1,True,FAIL,what was the percent of the change in weighted average common shares outstanding for diluted computations from 2011 to 2012
+F_288,DERIVED,higher_pricing_share_percent_2013_vs_2012,True,,1,True,PASS,what is the higher pricing as a percentage of the operating companies income increase?
+F_289,DERIVED,citi_interest_rate_risk_revenue_percentage_2018,True,,1,True,FAIL,what percentage of total principal transactions revenue in 2018 was do to interest rate risks?
+F_290,DERIVED,gfs_share_of_consolidated_revenues_2015_percent,True,,1,True,FAIL,what percent of total consolidated revenues in 2015 was the gfs segment?
+F_292,DERIVED,illumina_minus_nasdaq_pharma_return_dec_2003,True,,3,True,FAIL,what was the difference in cumulative total stockholder return percentage for illumina inc . common stock versus the nasdaq pharmaceutical index for the four ye
+F_293,DERIVED,average_net_trading_assets_excluding_derivatives_2009,True,,1,True,FAIL,"excluding derivatives , what are net 2009 trading assets , in millions?"
+F_295,DERIVED,us_leased_location_share,True,,3,False,FAIL,what portion of the total leased locations are located in united states?
+F_296,DERIVED,forfeited_rsu_total_grant_date_fair_value_fy2009_thousand_usd,False,,1,True,PASS,"based on the fair value of the grant , how much money did the company lose when some of their grants were forfeited ."
+F_297,DERIVED,costs_of_services_pct_of_total_costs_2018,True,,1,True,FAIL,what % (  % ) of total costs were the costs of services in 2018?
+F_298,DERIVED,compensation_and_benefits_share_2013,True,,1,True,FAIL,what percentage of total other liabilities and accrued expenses in 2013 are due to compensation and benefits?
+F_299,DERIVED,current_recourse_debt_share_2010,True,,1,True,FAIL,what percent of total recourse debt is current?
+F_300,DERIVED,accrued_interest_liability_growth_rate_2017_to_2018,True,,2,True,PASS,what is the percentage change in accred interest liability in 2018 compare to 2017?
+F_301,DERIVED,redeemed_notes_interest_rate_2004,True,,1,False,PASS,what was the interest rate on the redeemed 6.25 notes in 2004
+F_302,DERIVED,total_wholesale_credit_exposure_percentage_change_2009_to_2010,True,,2,True,FAIL,what was the percentage change in total wholesale credit exposure from 2009 to 2010?
+F_303,DERIVED,gfs_revenue_growth_2016_percent,True,,2,True,PASS,what is the growth rate for the gfs segment in 2016?
+F_304,DERIVED,worldwide_net_undeveloped_acres_expiring_decrease_2015_to_2016,True,,1,False,PASS,by how much did net undeveloped acres expiring decrease from 2015 to 2016?
+F_305,DERIVED,five_year_total_return_difference_percentage_points,True,,3,True,PASS,what was the difference in percentage cumulative 5-year total stockholder return for cadence design systems inc . and the nasdaq copmosite for the period ended 
+F_306,DERIVED,recorded_net_loss_change_fraction_2007_to_2008,True,,3,True,FAIL,as a result of the sales of certain non-core towers and other assets what was the percent of the change in the recorded net losses from 2007 to 2008
+F_307,DERIVED,long_term_debt_share_of_total_contractual_obligations,True,,1,True,PASS,what percent of total contractual obligations was long-term debt?
+F_308,DERIVED,alpharetta_to_charlotte_square_footage_ratio_dec_2007,True,,1,True,PASS,as of december 2007 what was the ratio of the square footage in alpharetta georgia to charlotte north carolina
+F_309,DERIVED,cytyc_purchase_cash_percent,True,,1,True,FAIL,what percent of the purchase was in cash?
+F_310,DERIVED,average_net_nonderivative_trading_assets_2008,True,,1,True,FAIL,"excluding derivatives , what are net 2008 trading assets , in millions?"
+F_311,DERIVED,entergy_utility_net_revenue_percent_change_2011,True,,2,True,PASS,what was the percent of the change in the entergy corporation and subsidiaries net revenue in 2011
+F_312,DERIVED,total_maximum_performance_pools_2006_2007,True,,1,False,PASS,what amount did the compensation committee put into the maximum performance pool between jan 1 2006 and dec 31 2007?
+F_313,DERIVED,computer_share_of_gross_property_and_equipment_2006,True,,1,False,PASS,what percent of the gross total property and equipment values in 2006 are related to computers?
+F_314,DERIVED,net_change_in_tax_positions_2014,True,,1,True,PASS,what was the net change in tax positions in 2014
+F_315,DERIVED,outstanding_debt_3pct_notes_change_fraction_2007_to_2008,True,,2,True,FAIL,what is the percentage change in the the outstanding debt under the 3.00% ( 3.00 % ) notes from 2007 to 2008?
+F_316,DERIVED,average_aggregate_intrinsic_value_2013_2015,True,,2,True,PASS,what was the average aggregate intrinsic value of stock options exercised from 2013 to 2015
+F_317,DERIVED,total_long_term_debt_maturities_2018_2022_usd,True,,2,False,PASS,"what was the sum of the annual long-term debt maturities outstanding as of december 31 , 2017 , for the next five years"
+F_318,DERIVED,average_other_loans_held_for_sale_2011_2012,True,,1,True,PASS,"what was the average for ""other"" loans held in 2012 and 2011?"
+F_320,DERIVED,consolidated_net_interest_income_2016_billion_usd,False,,1,False,PASS,what was net interest income in the consolidated statements of earnings in billions for 2016?
+F_321,DERIVED,entergy_wholesale_commodities_net_revenue_change_2012,True,,1,True,PASS,what is the net change in net revenue for entergy wholesale commodities during 2012?
+F_322,DERIVED,net_income_decrease_share_2003_to_2004,True,,2,True,PASS,what is the decrease in net income as a percentage of the the decrease in net revenue from 2003 to 2004?
+F_323,DERIVED,new_jersey_chrome_reserve_increase_2018_percent,True,,1,True,PASS,what was the percentage increase in the new jersey chrome environmental reserve in 2018?
+F_324,DERIVED,average_basic_net_income_2006_to_2008_million_usd,True,,3,False,PASS,what was the average basic net income available for common shareholders from 2006 to 2008 in millions
+F_325,DERIVED,long_term_debt_percent_of_contractual_obligations_2008,True,,1,True,PASS,what percent of total contractual obligations is categorized as long term debt?
+F_326,DERIVED,global_cruise_fleet_average_berths_per_ship_end_2016,True,,1,True,FAIL,"at the end of 2016 , what was the average number of berths per ship in the global cruise fleet?"
+F_328,DERIVED,long_term_debt_payment_share_due_fy2018_as_of_2017,True,,1,True,PASS,in 2017 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2
+F_329,DERIVED,us_to_international_pension_payments_ratio_2016,True,,1,True,PASS,in 2016 what was the ratio of the us to the international qualified and non-qualified pension benefits
+F_330,DERIVED,discb_five_year_total_shareholder_return_2014,True,,1,True,FAIL,"what was the percentage cumulative total shareholder return on discb common stock for the five year period ended december 31 , 2014?"
+F_331,DERIVED,employee_stock_purchase_plan_compensation_expense_change_fy2004_to_fy2005,False,,1,False,PASS,did compensation expense related to the company 2019s employee stock purchase plan grow from 2004 to 2005?
+F_332,DERIVED,royalty_fees_in_cogs_change_rate_2011_to_2012,True,,2,True,PASS,what was the percentage change in the royalty fees are reported in cost of goods sold from 2011 to 2012
+F_333,DIRECT_INPUT,cdw_accumulated_other_comprehensive_loss_2015,True,needs calculation,0,False,NOT_APPLICABLE,what was total in millions of accumulated other comprehensive loss?
+F_334,DERIVED,mainline_pilot_and_instructor_share_2016,True,,1,True,PASS,what portion of the total full-time employees of mainline operations are pilots and flight crew instructors?
+F_335,DERIVED,total_tax_expense_ratio_2018_to_2017,True,,1,True,PASS,what was the ratio in the total tax expense from 2018 to 2017
+F_336,DIRECT_INPUT,consolidated_market_making_revenues_2017,True,needs calculation,0,True,NOT_APPLICABLE,"what are the total market making revenues in the consolidated statements of earnings of 2017 , in billions?"
+F_337,DERIVED,impella_maximum_required_cash_percent_june_2008,True,,1,True,PASS,"what is the maximum percentage of the june 2008 , contingent consideration for impella that must be satisfied in cash ? t"
+F_338,DERIVED,average_cost_usd_per_locomotive_2009_10_15,True,,2,False,PASS,"what was the average cost per locomotive for the october 15 , 2009 purchase by the railroad?"
+F_339,DERIVED,nuclear_price_share_of_net_revenue_decrease_2011_to_2012,True,,2,True,PASS,what are the nuclear realized price changes as a percentage of the decrease in net revenue from 2011 to 2012?
+F_340,DERIVED,vornado_index_change_2009_to_2014,True,,1,True,PASS,what was the five year change in the vornado realty trust index?
+F_341,DERIVED,nonperforming_tdr_loan_change_2011_to_2012,True,,1,True,PASS,"between 2011 an 2012 , what was the change in nonperforming loans in millions?"
+F_342,DERIVED,financial_liabilities_at_fair_value_growth_2013_percent,True,,1,True,FAIL,what is the growth rate in total financial liabilities at fair value in 2013?
+F_343,DERIVED,entergy_mississippi_projected_three_year_customer_cost_million_usd,False,,1,True,PASS,"how much cost would be passed on to customers , in millions , due to the retail electric price variance over the next 3 years?"
+F_344,DERIVED,consumer_packaging_capital_spending_share_2006,True,,1,True,PASS,in 2006 what percentage of capital spending from continuing operations was due to consumer packaging?
+F_345,DERIVED,union_pacific_owned_route_miles_percent,True,,1,True,FAIL,what is the percent of our network route miles that is owned rather than operated on pursuant to trackage rights or leases
+F_347,DERIVED,system_energy_money_pool_cash_used_as_percent_of_receivables_2004,True,,2,True,PASS,what is the money pool activity use of operating cash flows as a percentage of receivables from the money pool in 2004?
+F_348,DERIVED,us_owned_facility_area_percent_2015,True,,2,True,FAIL,what is the percent of the square foot in millions owned facilities in the us to the to owned facilities
+F_350,DERIVED,us_share_of_expiring_net_undeveloped_acres_2014_percent,True,,1,True,PASS,what percentage of net undeveloped acres expiring were located in the u.s in 2014?
+F_351,DERIVED,euro_impact_percentage_change_2011_to_2012,True,,2,True,PASS,what is the percentage change in the impact of euro from 2011 to 2012?
+F_352,DERIVED,london_market_share_of_total_net_environmental_reserves_2011,True,,1,True,PASS,"of the total net reserves , what portion is related to london market?"
+F_353,DERIVED,grant_fair_value_growth_percent_2012_to_2013,True,,2,True,FAIL,what was the growth of the weighted-average estimated fair values of stock options granted from 2012 to 2013
+F_354,DERIVED,discontinued_operations_lease_commitment_share_2002,True,,1,True,PASS,total discontinued operations represent what percentage of total future minimum lease commitments?
+F_355,DERIVED,estimated_hologic_stock_price_per_share_r2_acquisition_2006,False,,1,True,FAIL,what is the estimated price of hologic common stock used in r2 acquisition?
+F_356,DERIVED,total_income_tax_expense_increase_percent_2017_to_2018,True,,2,True,PASS,what is the percentage increase in total expense from 2017 to 2018?
+F_357,DERIVED,direct_lending_collateral_pools_nav_percent_change_2007_to_2008,True,,1,True,PASS,what was the percent change in the aggregate net asset values of the direct lending collateral pools between 2007 and 2008?
+F_358,DERIVED,fair_value_commercial_mortgage_share_percent_2012,True,,1,True,PASS,"commercial mortgage loans held for sale designated at fair value at december 31 , 2012 were what percent of total loans held for sale?,"
+F_359,DERIVED,gross_margin_percent_2017,True,,1,True,FAIL,what was 2017 gross margin percent?
+F_360,DERIVED,projected_operating_lease_payment_growth_percent_2019_to_2020,True,,2,True,PASS,what is the 2019 to 2020 projected growth rate for operating lease payments?
+F_361,DERIVED,average_expected_volatility_fraction_2005_to_2007,True,,2,False,PASS,what is the average expected volatility used in the black scholes formula?
+F_362,DERIVED,altria_attributable_net_earnings_growth_rate_2013_to_2014,True,,1,True,PASS,what is the growth rate in net earnings attributable to altria group inc . from 2013 to 2014?
+F_363,DERIVED,total_warrant_share_value_at_exercise_price_usd,True,,1,False,FAIL,"what is the total value , in dollars , of the shares purchasable under the warrant?"
+F_365,DERIVED,espp_share_price_growth_rate_2005_to_2006,True,,1,True,FAIL,what is the growth rate in the price of shares purchased by employees from 2005 to 2006?
+F_366,DERIVED,total_development_costs_incurred_2009_2011,True,,2,True,PASS,what were total development costs in millions for the three year period?
+F_367,DERIVED,goodwill_percentage_of_net_assets_acquired_2006,True,,1,True,PASS,what percentage of total net assets acquired were goodwill?
+F_371,DERIVED,hedging_instruments_fair_value_change_2010,True,,1,True,PASS,what is the change in fair value of financial market instruments as part of the hedging strategy during 2010?
+F_372,DERIVED,pro_forma_diluted_eps_continuing_operations_change_2014_to_2015_percent,True,,1,True,PASS,what was the percentage change in diluted earnings per common share from continuing operations from 2014 to 2015?
+F_373,DERIVED,cumulative_rental_expense_2014_to_2016,False,,1,True,PASS,what was the cumulative rental expense from 2014 to 2016 in millions
+F_374,DERIVED,tax_benefits_growth_fraction_begin_fy2016_to_end_fy2018,True,,2,True,FAIL,by what percent did the balance of tax benefits increase between the beginning of 2016 and the end of 2018?
+F_375,DERIVED,asset_retirement_liability_percent_increase_2003_to_2005,True,,2,True,FAIL,by what percentage did total amount of the liability for asset retirement obligations increase from 2003 to 2005?
+F_376,DERIVED,fees_percent_change_2006_to_2007,True,,1,False,PASS,what is the percent change in consulting and professional fees from 2006 to 2007?
+F_378,DERIVED,port_call_cost_growth_rate_2011_to_2012,True,,2,True,PASS,what was the percentage increase in the port call costs included from 2011 to 2012
+F_379,DERIVED,basic_net_income_percent_change_2006_to_2007,True,,2,True,FAIL,what is the percent change in basic net income available for common shareholders from 2006 to 2007?
+F_380,DERIVED,pre_impairment_gain_on_sales_2004_million_usd,True,,2,False,FAIL,what was the total gain on sales in 2004 before any adjustment for impairments in millions
+F_381,DERIVED,average_qspe_liabilities_2008,True,,2,True,PASS,"for 2008 across the three categories , what were the average mount of liabilities in millions?"
+F_382,DERIVED,gross_realized_gains_to_losses_ratio_2006,True,,1,True,PASS,in 2006 what was the ratio of the gross realized gains to the losses
+F_383,DERIVED,other_africa_total_expiring_acres_2014_2016_millions,True,,2,False,PASS,what was total acres expiring in millions for other africa?
+F_384,DERIVED,non_usd_share_of_average_gce_securities_and_overnight_deposits_2012,True,,1,True,PASS,what percentage of total average securities and certain overnight cash deposits that are included in gce during 2012 were non-u.s . dollar-denominated?
+F_385,DERIVED,estimated_average_annual_customer_related_amortization_usd,True,,2,False,PASS,what is the average amortization expense related to customer-related intangible assets?
+F_386,DERIVED,total_exercise_cash_inflow_2003,True,,3,False,FAIL,if all outstanding options warrants and rights were exercised what would be the total cash inflow?
+F_388,DERIVED,total_listed_massachusetts_property_area,False,,1,True,PASS,what is the square footage of properties in massachusetts?\\n\\n
+F_389,DERIVED,cash_flow_hedge_notional_change_percent_2011_vs_2010,True,,1,True,FAIL,what is the percentage change in cash flow hedges in 2011 compare to the 2010?
+F_390,DERIVED,jpmorgan_securities_minimum_capital_2008_million,True,,1,False,PASS,what is the minimum capital requirement as defined by the net capital rule in millions
+F_391,DERIVED,principal_ratio_5_000_to_6_200_mar_2010,True,,1,True,PASS,what was the ratio of the 5.000% ( 5.000 % ) to 6.200% ( 6.200 % ) the senior notes in march 2010
+F_392,DERIVED,share_price_growth_percent,True,,2,True,PASS,"what is the growth rate in the price of shares from the highest value during the quarter ended december 31 , 2016 and the closing price on february 17 , 2017?"
+F_393,DERIVED,five_year_return_spread_2019_group_minus_2018_group,True,,3,False,PASS,was the five year total return of the 2019 peer group greater than the 2018 peer group?
+F_394,DERIVED,doubtful_receivables_percent_2013,True,,1,True,PASS,what percentage of trade and other accounts receivable are considered as doubtful receivables in 2013
+F_395,DERIVED,tax_position_additions_difference_in_2007,True,,1,True,PASS,"what is the difference between the additions for tax positions of prior years and the current year , in millions?"
+F_396,DERIVED,debt_to_lease_and_purchase_obligations_percent_2007,True,,2,False,FAIL,in 2007 what was the percent of the total debt compared to lease obligations and purchase obligations as part of the contractual obligations for future payments
+F_397,DERIVED,net_interest_expense_percentage_change_2017_to_2018,True,,2,True,PASS,what is the percentage change in net interest expense in 2018 compare to 2017?
+F_398,DERIVED,dividend_growth_rate_2012_vs_2011,True,,1,True,PASS,what is the growth rate in dividends received in 2012 compare to 2011?
+F_399,DERIVED,mainline_flight_attendant_share_2016,True,,1,True,FAIL,what portion of the total full-time employees of mainline operations are flight attendants?
+F_400,DERIVED,debt_to_equity_ratio_2016,True,,1,True,FAIL,what is the debt-to-equity ratio in 2016?
+F_401,DERIVED,net_change_in_restructuring_accrual_1999,True,,1,True,PASS,what is the net change in the balance of accrual related to restructurings during 1999?
+F_402,DERIVED,citi_interest_rate_risk_revenue_share_2016_percent,True,,1,True,FAIL,what percentage of total principal transactions revenue in 2016 was do to interest rate risks?
+F_403,DERIVED,level_3_financial_assets_decrease_2016_to_2017,True,,1,False,PASS,what was the change in level 3 financial assets from 2016 to 2017 in millions?
+F_404,DERIVED,main_line_share_2006,True,,1,True,PASS,what percent of total route miles are main line in 2006?
+F_405,DERIVED,current_debt_to_long_term_debt_ratio_2016,True,,2,False,PASS,what percentage of long-term debt is current debt?
+F_407,DERIVED,nonvested_restricted_shares_change_percent_2009,True,,2,True,FAIL,in 2009 what was the percentage change in the non-vested at may 31 2009
+F_408,DERIVED,approved_plan_total_exercise_value_million_usd_2007,True,,2,True,FAIL,"what is the total value of issued securities that are approved by security holders , ( in millions ) ?"
+F_410,DERIVED,transferred_securities_pretax_gain_to_carrying_value_ratio_2018,True,,2,True,PASS,what was the ratio of the pre-tax gain on the securities transferred from held-to-maturity securities to available-for-sale securities \\n
+F_412,DERIVED,nuclear_volume_share_of_net_revenue_decrease_2011_to_2012,True,,2,True,PASS,what is the nuclear volume as a percentage of the decrease in net revenue from 2011 to 2012?
+F_413,DERIVED,operating_cash_flow_all_operations_excluding_ar_charge_2010,True,,1,True,PASS,"without the charge for the a/r securitization , what would cash flows provided by operating activities for all operations in 2010 have been ( in millions ) ?"
+F_414,DERIVED,cable_distribution_system_capex_share_2015,True,,1,True,FAIL,what was the percentage cable distribution systems capital expenditures of the capital expenditures incurred in cable communications segment capital expenditure
+F_415,DERIVED,projected_capital_lease_payment_growth_2019_to_2020_percent,True,,1,True,PASS,what is the 2019 to 2020 projected growth rate for capital lease payments?
+F_416,DERIVED,ups_cumulative_return_percent_2007_to_2012,True,,1,True,PASS,what was the percentage total cumulative return on investment for united parcel service inc . for the five years ended 12/31/2012?
+F_417,DERIVED,income_tax_benefit_as_percent_of_share_based_compensation_cost_2010,True,,1,False,PASS,in 2010 what was the percent of the income tax benefit to the stock based compensation cost
+F_418,DERIVED,average_operating_cash_flow_2005_2007,True,,2,,PASS,"what was the average cash flow provided from operating activities from 2005 to to 2007 $ 231.1 million in 2007 , $ 203.4 million in 2006 , and $ 221.1 million i"
+F_419,DERIVED,average_rental_expense_excluding_sale_leaseback_2000_through_2002,True,,2,False,PASS,what was the average rental expense in millions for 2000 through 2002?
+F_421,DERIVED,lowest_effective_tax_rate_2004_to_2006,True,,3,True,PASS,what was the lowest effective tax rate in the three year period?
+F_422,DERIVED,copenhagen_shipment_share_percent_2014,True,,1,True,FAIL,what portion of total smokeless products shipments are related to copenhagen segment during 2014?
+F_424,DERIVED,alll_specific_reserves_total_2011_2012,True,,1,True,PASS,"what was the two-year total for specific reserves in the alll , in millions?"
+F_425,DERIVED,net_revenue_decrease_percent_2016_to_2017,True,,2,True,PASS,what percent did net revenue decrease between 2016 and 2017?
+F_426,DERIVED,land_sale_share_of_total_gains_percent_2001,True,,1,False,FAIL,what was the percent of the total gains that was from the sales of land
+F_427,DERIVED,average_call_center_size_2017_sq_ft,True,,1,True,PASS,what is the average size ( in square feet ) of call centers in 2017?
+F_429,DERIVED,remaining_discount_ratio_2017_to_2016,True,,1,True,FAIL,what was the ratio of the remaining discount of the notes due in 2017 to 2016
+F_431,DERIVED,non_euro_currency_maturities_2010,True,,1,True,PASS,"for the 2010 currency maturities , what would the value be without the euro maturities , in us$ millions?"
+F_432,DERIVED,gross_liability_increase_2011_to_2012,True,,1,False,PASS,by how much did changes in the company 2019s gross liability increase from 2011 to 2012?
+F_433,DERIVED,temporary_differences_sum_2007_and_2009,True,,1,False,PASS,what was the sum of the temporary differences between 2007 and 2009 in billions
+F_435,DERIVED,ups_roi_2008_to_2009_percent,False,,2,True,FAIL,what is the roi of an investment in ups from 2008 to 2009?
+F_436,DERIVED,dj_us_containers_packaging_roi_percent_2007_to_2012,False,,2,True,PASS,what is the roi of an investment in dj us containers & packaging from 2007 to 2012?
+F_437,DERIVED,basic_net_income_per_common_share_2008,True,,1,True,PASS,what is the net income per common share in 2008?
+F_438,DERIVED,blackrock_long_term_borrowings_share_due_next_36_months,True,,2,True,PASS,what portion of the total long-term borrowings is due in the next 36 months?
+F_439,DERIVED,alpharetta_unleased_percent_dec_2007,True,,2,True,PASS,as of december 2007 what was the percent of the square footage in alpharetta georgia not yet leased
+F_440,DERIVED,sp500_growth_rate_2004_to_2007,True,,1,True,PASS,"what was the growth rate of the s&p 500 index from december 31 , 2004 to 2007"
+F_441,DERIVED,weighted_average_basic_common_shares_percent_change_2011_to_2012,True,,2,True,FAIL,what is the percentage change in the weighted average common shares outstanding for basic computations from 2011 to 2012?
+F_442,DERIVED,nov_2015_note_issuance_cost_percent,True,,2,True,PASS,in november 2015 what was the percent of the costs associated with issuing of the notes under the 364-day facility used to finance the acquisition
+F_443,DERIVED,owned_facility_area_share_2015,True,,1,True,FAIL,what percentage of total facilities as measured in square feet are owned?
+F_444,DERIVED,basic_common_shares_change_2010_to_2011_fraction,True,,1,True,PASS,what is the percentage change in the weighted average common shares outstanding for basic computations from 2010 to 2011?
+F_445,DERIVED,goodwill_share_of_net_assets_acquired_fy2008,True,,1,True,FAIL,what portion of the net assets acquired is related to goodwill?
+F_446,DERIVED,termination_benefits_share_2015_programs,True,,1,True,FAIL,what portion of the total 2015 restructuring programs is related to termination benefits?
+F_447,DERIVED,non_usd_gcla_percent_2013,True,,1,True,FAIL,in 2013 what percentage of gcla is in non-u.s . dollar denominated assets?
+F_449,DERIVED,mfc_net_sales_growth_2015_to_2016_percent,True,,1,True,PASS,what is the growth rate of net sales from 2015 to 2016?
+F_450,DERIVED,us_sourced_income_share_2010,True,,1,True,FAIL,what was the percent of the jpmorgan chase income before income tax expense/ ( benefit ) and extraordinary gain that was us sourced
+F_451,DERIVED,goodwill_share_of_net_assets_acquired_fiscal_2008,True,,1,True,PASS,what percentage of net assets acquired was considered goodwill?
+F_452,DERIVED,cadence_net_retained_earnings_adjustment_dec30_2017,True,,2,True,PASS,"what is the net effect of the cumulative effect adjustments , net of income tax effects , to beginning retained earnings for new accounting standards adopted by"
+F_454,DERIVED,lease_obligations_as_percent_of_debt_due_2007,True,,1,False,PASS,what was the percentage of total debt associated with lease obligations related to discontinued operations and businesses held for sale due in 2007
+F_455,DERIVED,hedging_instruments_fair_value_percent_change_2010_vs_2009,True,,1,True,PASS,what is the percent change in the fair value financial market instruments as part of the hedging strategy during 2010 compare to 2009?
+F_458,DERIVED,risk_free_rate_relative_change_2005_to_2007,True,,2,True,FAIL,based on the the pricing model what was the percentage change in the weighted average risk-free interest rate from 2005 to 2007
+F_459,DERIVED,current_portion_of_long_term_debt_dec_31_2006_usd,True,,1,False,PASS,"what portion of the aggregate carrying value of long-term debt should be reported as a current liability as of december 31 , 2006?"
+F_460,DERIVED,net_change_in_cash_2016,True,,1,True,PASS,what is the net change in cash during 2016?
+F_461,DERIVED,senior_unsecured_notes_accrued_interest_at_redemption_aug_2005,True,,1,True,PASS,what is the total interest expense incurred by the senior unsecured notes that was redeemed in august 2005?
+F_462,DERIVED,sp500_roi_percent_dec_2011_to_dec_2013,False,,1,True,PASS,what is the roi of an investment in s&p500 from december 2011 to december 2013?
+F_464,DERIVED,net_revenue_growth_percent_2003_vs_2002,True,,2,True,PASS,"what is the growth rate in net revenue for entergy mississippi , inc . in 2003?"
+F_465,DERIVED,net_foreign_exchange_translation_change_2006_to_2007,True,,1,True,PASS,what is the net change in the balance of net foreign exchange translation from 2006 to 2007?
+F_466,DERIVED,net_change_gross_unrecognized_tax_benefit_liability_fy2008,True,,1,True,PASS,what is the net change in the gross liability for unrecognized tax benefits during 2008?
+F_467,DERIVED,money_pool_cash_flow_use_to_receivables_fraction_2003,True,,2,True,FAIL,what is the money pool activity use of operating cash flows as a percentage of receivables from the money pool in 2003?
+F_468,DERIVED,average_annual_company_401k_match_2012_to_2014,True,,2,True,PASS,"what was the average of company 401 ( k ) match total for the three years ended 2014 , in millions?"
+F_469,DERIVED,excluded_stock_options_ratio_2012_to_2011,True,,1,False,PASS,what was the ratio of the shares in 2012 to 2011 that were excluded in the calculation of the diluted earnings due to the anti-dilute nature
+F_470,DERIVED,net_change_nonvested_fair_value_fy2013_usd,True,,6,False,FAIL,what is the net change of the total fair value balance of non-vested shares during 2013?
+F_471,DERIVED,interest_only_share_due_2020_and_thereafter,True,,1,True,PASS,"for interest only products , what percent of the total was due in 2020 and thereafter?"
+F_477,DERIVED,citi_net_outflows_decrease_billion_usd,True,,1,False,PASS,"what was the difference in billions in net outflows from dec . 31 , 2014 to dec . 31 , 2015?"
+F_478,DERIVED,after_tax_share_based_compensation_cost_change_rate_2009_to_2010,True,,3,False,PASS,what is the percentage change in the after-tax share-based compensation cost from 2009 to 2010?
+F_480,DERIVED,brazil_hard_asset_share_final_2012,True,,2,True,FAIL,"hard assets were what percent of the brazilian purchase price , as finally determined?"
+F_481,DERIVED,combined_severance_and_lease_termination_balance_1999_12_03,True,,1,True,PASS,"for restructuring expense , what is the total balance of severance and related charges and lease termination costs in millions?"
+F_482,DERIVED,restricted_cash_and_securities_to_allowance_ratio_2010,True,,1,True,PASS,"as of december 31 , 2010 what was the ratio of the restricted cash and restricted marketable securities to the allowance for doubtful accounts"
+F_483,DERIVED,money_pool_receivables_change_percent_2007_to_2008,True,,2,True,FAIL,what is the percent change in receivables from the money pool between 2007 and 2008?
+F_484,DERIVED,average_basic_net_income_available_to_common_shareholders_2005_to_2007,True,,2,True,PASS,what was the average basic net income available for common shareholders from 2005 to 2007
+F_486,DERIVED,sp500_percentage_change_2014_to_2015,True,,2,True,FAIL,what was the percentage change in the s&p 500 stock performance from 2014 to 2015
+F_487,ALIAS_EQUATION,greatest_income_tax_provision_2004_to_2006,True,needs calculation,1,True,PASS,"what was the greatest provision for income taxes , in millions?"
+F_488,DERIVED,broker_receivables_percent_change_2009_to_2010,True,,2,True,PASS,what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?
+F_489,DERIVED,rent_and_certain_office_equipment_expense_growth_2012_to_2013_percent,True,,1,True,PASS,what is the growth rate in rent expense and certain office equipment expense from 2012 to 2013?
+F_490,DERIVED,long_term_debt_maturities_percent_increase_2010_to_2011,True,,2,True,PASS,"considering the years 2010-2011 , what is the percentual increase observed in the maturities of long-term debt?"
+F_491,DERIVED,interest_and_penalties_share_of_ending_balance_nov_28_2008,True,,2,True,PASS,the combined amount of accrued interest and penalties related to tax positions taken on our tax returns and included in non-current income taxes payable was wha
+F_492,DERIVED,altria_minus_peer_group_ending_value_dec_2016,False,,1,False,PASS,did altria outperform it's peer group?
+F_493,DERIVED,boston_release_or_sublease_percent_2004,True,,1,True,PASS,in 2004 following the consolidation of the business operation what was the percentage of rental square feet in boston up for re-lease
+F_494,DERIVED,free_cash_flow_percent_change_2009_to_2010,True,,2,True,PASS,what was the percentage change in free cash flow from 2009 to 2010?
+F_495,DERIVED,prior_year_tax_position_additions_decrease_2017_to_2018,True,,1,True,PASS,"what is the decrease observed in the additions for tax positions of prior years , in millions?"
+F_497,DERIVED,minimum_capital_lease_payment_share_due_2020,True,,1,True,PASS,what percent of total minimum capital leases payments are due in 2020?
+F_498,DERIVED,share_of_future_minimum_rental_payments_after_2020,True,,1,True,FAIL,what percentage of future minimum rental payments are due after 2020?
+F_499,DERIVED,containerboard_share_of_industrial_packaging_sales_percent_2006,True,,1,True,PASS,what percentage of 2006 industrial packaging sales are containerboard sales?
+F_500,DERIVED,fuel_price_growth_rate_2012_to_2013_percent,True,,1,True,PASS,what is the growth rate in the price of aircraft fuel per gallon from 2012 to 2013?
+F_001,DERIVED,balance_sheet_discrepancy,True,,5,True,PASS,Calculate total assets and total liabilities plus equity. Is the balance sheet internally consistent under the accounting equation? Identify the discrepancy.
+F_002,DERIVED,quarterly_compounded_ending_balance_9_months,False,,6,False,PASS,Calculate the ending balance after 9 months using quarterly compounding. Explain why simple interest would produce a different result.
+F_003,DERIVED,accounts_receivable_turnover_per_year,False,,2,True,PASS,Calculate accounts receivable turnover and explain what the result suggests about collection efficiency.
+F_004,DERIVED,quick_ratio,True,,3,True,PASS,Calculate the current ratio and quick ratio. Explain why the ratios differ.
+F_005,DERIVED,debt_to_assets_ratio,True,,3,False,PASS,Calculate the debt-to-assets and debt-to-equity ratios. Does having assets greater than liabilities automatically mean the company is financially safe?
+F_006,DERIVED,price_to_earnings_ratio,True,,3,True,PASS,Calculate earnings per share (EPS) and the price-to-earnings (P/E) ratio. Interpret the P/E ratio.
+F_007,DERIVED,net_profit_margin,True,,5,False,PASS,"Calculate net profit margin, return on average assets (ROA) and return on average equity (ROE). Explain what each measures."
+F_008,DERIVED,roe,False,,4,False,PASS,"Calculate profit margin, asset turnover, equity multiplier and ROE using the DuPont framework. Explain how the components relate to ROE."
+F_009,DERIVED,ending_investment_value_year_5,True,,3,True,FAIL,"An investor deposits $6,500 into an account that earns 6.56% interest per year, compounded annually. No additional deposits or withdrawals are made. How much wi"
+F_010,DERIVED,present_value_usd,False,,2,True,FAIL,Calculate the approximate present value of the future cash flow. Explain why present value is lower than the future amount.
+F_011,DERIVED,quarterly_compounding_ending_value_usd,True,,5,True,FAIL,"Calculate the approximate ending value with (a) annual compounding, (b) quarterly compounding and (c) monthly compounding. Which produces the highest future val"
+F_012,DERIVED,doubling_time_years_at_6pct,True,,2,True,PASS,Estimate the doubling time at a 6% annual return. Then estimate the doubling time at 12%. Explain the relationship between growth rate and doubling time.
+F_013,DERIVED,required_scholarship_principal_today_gbp,True,,1,True,PASS,How much must the university invest today to fund the annual scholarship indefinitely without spending the original principal? Explain why the required investme
+F_014,DERIVED,immediate_minus_ordinary_balance_year_8,True,,5,False,FAIL,"An employee is considering saving £6,555 at the end of every year for eight years in an account earning 6.58% interest annually. Calculate the amount accumulate"
+F_015,DERIVED,monthly_repayment_gbp,True,,9,True,FAIL,"A startup borrows £30,341.50 to purchase equipment. The loan carries a nominal annual interest rate of 6.75%, compounded monthly, and must be repaid through 36 "
+F_016,DERIVED,lender_a_effective_annual_rate,True,,4,False,PASS,"A lender advertises an annual interest rate of 15%, compounded monthly. A competing lender offers an effective annual interest rate of 15.4%. Calculate the effe"

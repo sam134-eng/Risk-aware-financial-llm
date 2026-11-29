@@ -7,12 +7,12 @@
     "arithmetic_error": 7,
     "rounding_only": 7,
     "sign_or_direction_error": 2,
-    "wrong_value_unexplained": 22,
-    "refusal": 2,
-    "no_final_answer": 3,
+    "wrong_value_unexplained": 15,
+    "refusal": 6,
+    "no_final_answer": 4,
     "not_formalizable_by_stage1": 53
   },
-  "cases_with_no_label_and_correct": 31,
+  "cases_with_no_label_and_correct": 33,
   "arithmetic_vs_answer_on_extracted_equations": {
     "ALL_CHECKED_PASS|inputs_supported": {
       "cases": 19,
@@ -34,11 +34,11 @@
   "original_verifier_status_vs_answer_correct_500": {
     "NOT_APPLICABLE": {
       "cases": 337,
-      "answer_correct": 244
+      "answer_correct": 248
     },
     "PASS": {
       "cases": 122,
-      "answer_correct": 93
+      "answer_correct": 94
     },
     "FAIL": {
       "cases": 24,

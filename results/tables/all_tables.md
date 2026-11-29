@@ -2,8 +2,8 @@
 
 | Model | Cases | Answer acc. (lenient) | Answer acc. (strict) | Grounding: inputs supported | Equation (arithmetic) acc. | Metric acc. | Valid IR rate | Latency |
 |---|---|---|---|---|---|---|---|---|
-| gpt-4o-mini | 500 benchmark | 72.3% (349/483) | 57.8% (279/483) | not measured | not measured | not measured | n/a | not recorded |
-| gpt-4o-mini | 80 selected | 58.7% (44/75) | 44.0% (33/75) | 70.6% (48/68) found in evidence; 94.1% (64/68) traced incl. derived/earlier steps | 76.5% (26/34) equations | not measured (needs judge/human) | n/a (free text); Stage 1 extraction 33.8% (27/80) cases | not recorded |
+| gpt-4o-mini | 500 benchmark | 73.3% (354/483) | 58.4% (282/483) | not measured | not measured | not measured | n/a | not recorded |
+| gpt-4o-mini | 80 selected | 61.3% (46/75) | 46.7% (35/75) | 70.6% (48/68) found in evidence; 94.1% (64/68) traced incl. derived/earlier steps | 76.5% (26/34) equations | not measured (needs judge/human) | n/a (free text); Stage 1 extraction 33.8% (27/80) cases | not recorded |
 
 Denominators exclude cases whose gold is not a single value (manual multi-part cases, F_037). Lenient = correct at gold precision, within 1%, or sign stated in words. Grounding and arithmetic are on the equations Stage 1 v2 extracted (68 inputs, 34 equations, 27 cases). Other models were not run: no API access.
 
@@ -18,9 +18,9 @@ Denominators exclude cases whose gold is not a single value (manual multi-part c
 | Arithmetic | arithmetic_error | 7 | 8.8 | Stage 1 v2 (Z3) | False | F_027, F_125, F_127, F_278, F_426 |
 | Arithmetic | rounding_only | 7 | 8.8 | answer evaluator | False | F_017, F_027, F_076, F_131, F_160 |
 | Financial reasoning | sign_or_direction_error | 2 | 2.5 | answer evaluator | False | F_067, F_292 |
-| Financial reasoning | wrong_value_unexplained | 22 | 27.5 | answer evaluator | True | F_048, F_057, F_086, F_089, F_128 |
-| LLM behaviour | refusal | 2 | 2.5 | answer evaluator | False | F_377, F_430 |
-| LLM behaviour | no_final_answer | 3 | 3.8 | answer evaluator | False | F_174, F_370, F_434 |
+| Financial reasoning | wrong_value_unexplained | 15 | 18.8 | answer evaluator | True | F_057, F_086, F_089, F_128, F_147 |
+| LLM behaviour | refusal | 6 | 7.5 | answer evaluator | False | F_048, F_178, F_377, F_430, F_453 |
+| LLM behaviour | no_final_answer | 4 | 5.0 | answer evaluator | False | F_174, F_370, F_434, F_463 |
 | Formalization | not_formalizable_by_stage1 | 53 | 66.2 | Stage 1 v2 | False | F_037, F_048, F_057, F_067, F_073 |
 
 
@@ -28,9 +28,9 @@ Denominators exclude cases whose gold is not a single value (manual multi-part c
 
 | Configuration (implemented) | Scope | Cases accepted | Of which answer correct (lenient) |
 |---|---|---|---|
-| Original Z3 verifier: PASS | 500 | 122 | 76.2% (93/122) |
+| Original Z3 verifier: PASS | 500 | 122 | 77.0% (94/122) |
 | Original Z3 verifier: FAIL | 500 | 24 | 50.0% (12/24) |
-| Original Z3 verifier: NOT_APPLICABLE | 500 | 337 | 72.4% (244/337) |
+| Original Z3 verifier: NOT_APPLICABLE | 500 | 337 | 73.6% (248/337) |
 | Stage 1 v2: equations extracted | 80 | 27 | – |
 | Stage 1 v2: all equations arithmetic PASS | 80 | 20 | – |
 | + grounding: arithmetic PASS and inputs supported | 80 | 19 | 63.2% (12/19) |
@@ -43,14 +43,14 @@ Grounding+arithmetic does not certify the answer: of the 7 accepted-but-wrong ca
 | Pattern | Evaluated | Lenient accuracy |
 |---|---|---|
 | ratio_or_share | 162 | 80.2% |
-| percentage_change | 116 | 82.8% |
+| percentage_change | 116 | 83.6% |
 | difference | 59 | 61.0% |
 | multi_step | 37 | 46.0% |
 | sum | 33 | 66.7% |
 | product | 25 | 52.0% |
-| other_two_step | 24 | 75.0% |
-| table_aggregation | 16 | 43.8% |
-| comparison_yes_no | 11 | 90.9% |
+| other_two_step | 24 | 79.2% |
+| table_aggregation | 16 | 56.2% |
+| comparison_yes_no | 11 | 100.0% |
 
 The 16 manual cases have multi-part gold answers and are not scored automatically.
 
