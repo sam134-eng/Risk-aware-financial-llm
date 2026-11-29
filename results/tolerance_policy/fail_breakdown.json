@@ -1,0 +1,46 @@
+{
+ "fail_breakdown": {
+  "ir_wrong": 24,
+  "drift_lt1": 76,
+  "truncated": 19,
+  "claim_error_ge1": 14,
+  "excluded": 1
+ },
+ "examples": {
+  "ir_wrong": [
+   "F_021",
+   "F_034",
+   "F_037",
+   "F_056"
+  ],
+  "drift_lt1": [
+   "F_022",
+   "F_027",
+   "F_030",
+   "F_039"
+  ],
+  "truncated": [
+   "F_044",
+   "F_083",
+   "F_084",
+   "F_115"
+  ],
+  "claim_error_ge1": [
+   "F_089",
+   "F_092",
+   "F_134",
+   "F_227"
+  ],
+  "excluded": [
+   "F_156"
+  ]
+ },
+ "pass_ir_correct": [
+  244,
+  306
+ ],
+ "fail_ir_correct": [
+  109,
+  132
+ ]
+}
