@@ -53,3 +53,38 @@ def test_gold_audit_real(bench):
     assert gold_consistency(c["gold_answer"], c["gold_reasoning"]) == "CONSISTENT"
     c = bench["F_017"]                       # 57.656% stored as "57.65%" (truncated, not rounded)
     assert gold_consistency(c["gold_answer"], c["gold_reasoning"]) == "ROUNDING_DIFFERENCE"
+
+
+# ---- regressions reported on the 500-case review (F_118, F_182, F_479)
+def test_year_in_bold_sentence_is_not_the_answer():
+    t = "Thus, **approximately 54.1% of total smokeless products shipments in 2013 were related to Copenhagen**."
+    assert evaluate(t, "54.1%").outcome == "CORRECT"
+
+
+def test_bare_year_still_extracted_when_it_is_the_only_number():
+    assert evaluate("The highest year was **2018**.", "2018").outcome == "CORRECT"
+
+
+def test_yes_no_in_opening_sentence():
+    t = ("Yes, the percentage in 2013 was higher than in 2012.\n\nIn 2013 it was **76%**, compared to **63%**.\n\n"
+         "Thus, the increase was **13 percentage points**.")
+    assert evaluate(t, "yes").outcome == "CORRECT"
+
+
+def test_refusal_in_conclusion_overrides_intermediate_value():
+    t = ("The ratio for 2008 is approximately **10.24**.\n\n"
+         "Since we do not have the specific figures for 2009, we cannot provide a definitive ratio for that year.")
+    assert evaluate(t, "10").outcome == "REFUSED"
+
+
+def test_long_bold_conclusion_and_year_labels():
+    t = ("- **Total smokeless products shipment volume in 2013**: 787.5 million\n\n"
+         "Thus, **approximately 54.1% of total smokeless products shipments in 2013 were related to the Copenhagen segment**.")
+    assert evaluate(t, "54.1%").outcome == "CORRECT"
+
+
+def test_dates_are_not_values():
+    t = "Thus, **approximately 40.54% of securities borrowed were at fair value on December 31, 2015**."
+    assert evaluate(t, "40.6%").lenient_correct
+    t2 = "**Balance at December 31, 2015:** see table.\n\nThe net change is -$3,833,000."
+    assert evaluate(t2, "-3833000").outcome == "CORRECT"

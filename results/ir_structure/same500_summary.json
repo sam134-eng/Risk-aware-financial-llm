@@ -1,0 +1,52 @@
+{
+  "irs_checked": 447,
+  "status": {
+    "DERIVED": 441,
+    "DIRECT_INPUT": 4,
+    "ALIAS_EQUATION": 2
+  },
+  "flagged": [
+    {
+      "case_id": "F_167",
+      "status": "DIRECT_INPUT",
+      "review": "needs calculation",
+      "ir_value_correct": "False",
+      "z3_status": "NOT_APPLICABLE"
+    },
+    {
+      "case_id": "F_218",
+      "status": "ALIAS_EQUATION",
+      "review": "needs calculation",
+      "ir_value_correct": "True",
+      "z3_status": "PASS"
+    },
+    {
+      "case_id": "F_224",
+      "status": "DIRECT_INPUT",
+      "review": "needs calculation",
+      "ir_value_correct": "False",
+      "z3_status": "NOT_APPLICABLE"
+    },
+    {
+      "case_id": "F_333",
+      "status": "DIRECT_INPUT",
+      "review": "needs calculation",
+      "ir_value_correct": "False",
+      "z3_status": "NOT_APPLICABLE"
+    },
+    {
+      "case_id": "F_336",
+      "status": "DIRECT_INPUT",
+      "review": "needs calculation",
+      "ir_value_correct": "True",
+      "z3_status": "NOT_APPLICABLE"
+    },
+    {
+      "case_id": "F_487",
+      "status": "ALIAS_EQUATION",
+      "review": "needs calculation",
+      "ir_value_correct": "True",
+      "z3_status": "PASS"
+    }
+  ]
+}

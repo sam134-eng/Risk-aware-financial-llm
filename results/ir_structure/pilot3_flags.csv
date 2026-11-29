@@ -1,0 +1,17 @@
+case_id,status,target,question_needs_calculation,review,n_equations,ir_value_correct,z3_status,question
+F_011,DERIVED,quarterly_compounding_ending_value_year_1,True,,3,True,FAIL,"Calculate the approximate ending value with (a) annual compounding, (b) quarterly compounding and (c) monthly compounding. Which produces the highest future val"
+F_015,DERIVED,monthly_repayment,True,,9,True,FAIL,"A startup borrows £30,341.50 to purchase equipment. The loan carries a nominal annual interest rate of 6.75%, compounded monthly, and must be repaid through 36 "
+F_017,DERIVED,devon_debt_maturity_share_2018_and_thereafter,True,,1,True,PASS,what percentage of total debt maturity occurred in 2018 and thereafter?
+F_027,DERIVED,unearned_incentive_shares_grant_date_fair_value_fy2017_end_thousand_usd,True,,1,True,FAIL,at the average grant date fair value per share what is the value in thousands of the shares outstanding but not yet earned under incentive shares at the end of 
+F_033,DERIVED,employee_shares_purchased_percent_change_2010_to_2011,True,,1,True,PASS,what was the percent change in number of shares purchased by employees between 2010 and 2011
+F_071,DERIVED,masco_cumulative_return_pct_2007_to_2012,True,,1,True,PASS,what was the percentage cumulative return of masco for the five year period ending 2012?
+F_089,DERIVED,amortization_expense_2019_as_percent_of_2017,True,,1,True,FAIL,in 2017 what was the percent of the total amortization expense that was due in 2019
+F_098,DERIVED,international_net_sales_2017_million_usd,False,,1,True,PASS,what was the amount of sales in that went to international markets in millions
+F_106,DERIVED,international_slot_and_route_authorities_decline_fraction_2009_to_2010,True,,2,True,PASS,"what was the percentage decline in recorded international slot and route authorities to $ 708 million from $ 736 million as of december 31 , 2010 and 2009 , res"
+F_127,DERIVED,operating_lease_commitments_due_fiscal_2020_percent,True,,1,True,FAIL,what was the percent of the total noncancelable future lease commitments for operating leases that was due in 2020
+F_151,DERIVED,sp500_ending_investment_value_2011,True,,3,False,PASS,what is the total return if 100000 are invested in s&p500 in 2008 and sold in 2011?
+F_183,DERIVED,cash_dividends_paid_per_common_share_pct_change_2006_to_2007,True,,1,False,PASS,what was the percentage change in the cash dividends paid per common share from 2006 to 2007
+F_189,DERIVED,euro_earnings_impact_pct_change_2011_to_2012,True,,1,True,PASS,what was the percentage change in the impact of the euro on earnings from 2011 to 2012?
+F_278,DERIVED,consumer_related_share_of_corporate_lending_exposure_2013,True,,2,True,FAIL,consumer related loans make up how much of the companies total corporate lending exposure?
+F_332,DERIVED,royalty_fees_in_cogs_pct_change_2011_to_2012,True,,2,True,PASS,what was the percentage change in the royalty fees are reported in cost of goods sold from 2011 to 2012
+F_376,DERIVED,consulting_and_professional_fees_percent_change_2006_to_2007,True,,1,False,PASS,what is the percent change in consulting and professional fees from 2006 to 2007?

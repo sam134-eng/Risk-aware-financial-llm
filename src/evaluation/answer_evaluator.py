@@ -1,8 +1,9 @@
 """Deterministic final-answer evaluation (Stage B: the only stage that sees the gold answer).
 
 1. ``extract_final_answer`` pulls the model's final answer out of free text
-   (last bold value, "answer:" line, or last number of the final paragraph)
-   and detects refusals ("not possible", "insufficient information", ...).
+   (last bold value, "answer:" line, or last number of the final paragraph; a bare year is skipped when the
+   snippet holds another number) and detects refusals ("not possible", "insufficient information", ...). A refusal
+   in the final paragraph overrides any earlier value. Yes/no answers may also be stated in the opening sentence.
 2. ``evaluate`` compares it with the gold answer.
 
 Outcomes
@@ -37,10 +38,24 @@ _REFUSAL = re.compile(
     r"(?:is|are) (?:insufficient|not sufficient)|insufficient (?:information|data|evidence)|"
     r"(?:can ?not|unable to) (?:calculate|determine|answer|compute)|"
     r"does not (?:provide|contain|include) (?:sufficient|enough|the necessary)|"
-    r"impossible to (?:calculate|determine)|not (?:enough|sufficient) (?:information|data)", re.I)
+    r"impossible to (?:calculate|determine)|not (?:enough|sufficient) (?:information|data)|"
+    r"cannot provide (?:a|an|the)? ?(?:definitive|exact|specific)?|unable to calculate", re.I)
 _BOLD = re.compile(r"\*\*(.+?)\*\*", re.S)
 _YESNO = re.compile(r"\b(yes|no)\b", re.I)
 _RATIO = re.compile(r"(-?\d[\d,]*(?:\.\d+)?)\s*:\s*(\d[\d,]*(?:\.\d+)?)")
+_BARE_YEAR = re.compile(r"-?(?:19|20)\d{2}")
+_MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
+_DATE = re.compile(rf"\b{_MONTHS}\s+\d{{1,2}}(?:st|nd|rd|th)?,?\s+(?:19|20)\d{{2}}\b|\b\d{{1,2}}\s+{_MONTHS}\s+(?:19|20)\d{{2}}\b", re.I)
+
+
+def _strip_dates(text: str) -> str:
+    """'December 31, 2015' is a date, not a value: drop it before picking numbers."""
+    return _DATE.sub(" ", text or "")
+
+
+def _has_answer_number(text: str) -> bool:
+    nums = find_numbers(_strip_dates(text))
+    return any(not _BARE_YEAR.fullmatch(n.raw.strip()) for n in nums)
 
 
 @dataclass
@@ -54,6 +69,7 @@ class ExtractedAnswer:
 
 
 def _num_from(text: str):
+    text = _strip_dates(text)
     m = _RATIO.search(text)
     if m and "ratio" not in text.lower()[:0]:
         a, b = to_decimal(m.group(1)), to_decimal(m.group(2))
@@ -62,6 +78,9 @@ def _num_from(text: str):
     nums = [n for n in find_numbers(text)]
     if not nums:
         return None
+    non_year = [n for n in nums if not _BARE_YEAR.fullmatch(n.raw.strip())]
+    if non_year:                    # "54.1% of shipments in 2013": the year is context, not the answer
+        nums = non_year
     n = nums[-1]
     return n.value, n.is_percent, n.raw
 
@@ -86,6 +105,9 @@ def extract_yes_no(text: str) -> ExtractedAnswer:
         return ExtractedAnswer(None, False, "no", False, "yes_no_negated_comparison", last[-120:])
     if _AFF.search(last):
         return ExtractedAnswer(None, False, "yes", False, "yes_no_affirmed_comparison", last[-120:])
+    m0 = re.match(r"\s*\**\s*(yes|no)\b(?!\s+(?:further|additional|calculation))[,.!*\s]", text, re.I)
+    if m0:                          # "Yes, the percentage ... was higher ..." stated only in the opening sentence
+        return ExtractedAnswer(None, False, m0.group(1).lower(), False, "yes_no_opening", text.strip()[:120])
     refused = bool(_REFUSAL.search(text[-600:]))
     return ExtractedAnswer(None, False, None, refused, "none", "")
 
@@ -99,8 +121,11 @@ def extract_final_answer(text: str) -> ExtractedAnswer:
     last = paras[-1] if paras else ""
     tail = text[-600:]
     refused = bool(_REFUSAL.search(tail))
+    if _REFUSAL.search(last):       # the conclusion declines the question: an earlier value is not the answer
+        return ExtractedAnswer(None, False, None, True, "refusal_in_conclusion", last.strip()[-160:])
     def numeric_bolds(t):
-        return [b for b in _BOLD.findall(t) if re.search(r"\d", b) and len(b) < 80 and not _YEAR_ONLY.match(b)]
+        # bold spans holding a value; labels such as "Balance at December 31, 2015:" or "Volume in 2013" are skipped
+        return [b for b in _BOLD.findall(t) if len(b) < 200 and not _YEAR_ONLY.match(b) and _has_answer_number(b)]
     bolds = numeric_bolds(last) or numeric_bolds(text)[-1:]
     if bolds:
         got = _num_from(bolds[-1])

@@ -4,7 +4,7 @@ F_026,CORRECT,True,,,ALL_CHECKED_PASS,ALL_INPUTS_IN_EVIDENCE
 F_027,ROUNDING_ONLY,True,arithmetic_error;rounding_only,,ARITHMETIC_FAIL_PRESENT,ALL_INPUTS_IN_EVIDENCE
 F_033,CORRECT,True,,,ALL_CHECKED_PASS,INPUTS_IN_OR_DERIVED_FROM_EVIDENCE
 F_037,NOT_EVALUATED,False,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_048,INCORRECT,False,gold_reference_issue;wrong_value_unexplained;not_formalizable_by_stage1,gold divides compensation expense by shares (not a share price),NO_EXPRESSION,NO_EXPRESSION
+F_048,REFUSED,False,gold_reference_issue;refusal;not_formalizable_by_stage1,gold divides compensation expense by shares (not a share price),NO_EXPRESSION,NO_EXPRESSION
 F_057,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_067,SIGN_MISMATCH,False,sign_or_direction_error;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_071,CORRECT,True,unsupported_number,,ALL_CHECKED_PASS,SOME_INPUTS_NOT_FOUND
@@ -28,13 +28,13 @@ F_162,INCORRECT,False,gold_reference_issue;wrong_value_unexplained,endpoint conv
 F_173,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_174,NO_ANSWER,False,no_final_answer;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_176,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_178,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
+F_178,REFUSED,False,refusal;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_183,INCORRECT,False,gold_reference_issue;wrong_value_unexplained,program adds instead of subtracting; gold_answer close to correct 2.78%,ALL_CHECKED_PASS,INPUTS_IN_OR_DERIVED_FROM_EVIDENCE
 F_188,ROUNDING_ONLY,True,rounding_only;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_189,CORRECT,True,gold_reference_issue,gold_answer 3% vs computed 2.65%,ALL_CHECKED_PASS,INPUTS_IN_OR_DERIVED_FROM_EVIDENCE
 F_213,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_215,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_218,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
+F_218,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_221,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_223,SIGN_CONVENTION,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_234,SIGN_CONVENTION,True,,,ALL_CHECKED_PASS,INPUTS_IN_OR_DERIVED_FROM_EVIDENCE
@@ -61,18 +61,18 @@ F_376,INCORRECT,False,gold_reference_issue;wrong_value_unexplained,direction rev
 F_377,REFUSED,False,refusal;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_393,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_411,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_421,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
+F_421,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_426,INCORRECT,False,arithmetic_error,,ARITHMETIC_FAIL_PRESENT,ALL_INPUTS_IN_EVIDENCE
 F_428,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_430,REFUSED,False,gold_reference_issue;refusal;not_formalizable_by_stage1,gold_answer 219.35 vs program 21.94; method financially doubtful,NO_EXPRESSION,NO_EXPRESSION
 F_431,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_434,NO_ANSWER,False,no_final_answer;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_453,INCORRECT,False,gold_reference_issue;wrong_value_unexplained;not_formalizable_by_stage1,uses employee purchase price as share price,NO_EXPRESSION,NO_EXPRESSION
+F_453,REFUSED,False,gold_reference_issue;refusal;not_formalizable_by_stage1,uses employee purchase price as share price,NO_EXPRESSION,NO_EXPRESSION
 F_456,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_457,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_463,INCORRECT,False,gold_reference_issue;wrong_value_unexplained;not_formalizable_by_stage1,question asks millions; values appear to be thousands,NO_EXPRESSION,NO_EXPRESSION
+F_463,NO_ANSWER,False,gold_reference_issue;no_final_answer;not_formalizable_by_stage1,question asks millions; values appear to be thousands,NO_EXPRESSION,NO_EXPRESSION
 F_473,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
-F_475,INCORRECT,False,wrong_value_unexplained;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
+F_475,REFUSED,False,refusal;not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_487,CORRECT,True,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION
 F_488,INCORRECT,False,gold_reference_issue;wrong_value_unexplained,gold_answer 29% vs program 27.27%,ALL_CHECKED_PASS,ALL_INPUTS_IN_EVIDENCE
 F_008,NOT_EVALUATED,False,not_formalizable_by_stage1,,NO_EXPRESSION,NO_EXPRESSION

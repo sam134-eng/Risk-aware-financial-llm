@@ -4,7 +4,14 @@ Statuses: PASS (claim entailed within tolerance), FAIL (IR consistent but entail
 value), UNDERDETERMINED (claim possible, not forced), INCONSISTENT_IR (constraints contradict),
 NOT_APPLICABLE (missing/malformed/unsupported IR), UNKNOWN (Z3 unknown/timeout).
 PASS means the claim follows from the IR, not that the IR matches the problem.
-Tolerance is absolute (default 0.01), as in the original script.
+
+Tolerance policy (absolute interval around the claim):
+  "precision" (default): half a unit in the last displayed digit of the claim, read from the literal as written
+                         (0.18 -> 0.005, 13.0 -> 0.05, 251375 -> 0.5, 15% -> 0.005 on the fraction scale);
+                         a correctly rounded claim passes, a truncated one does not.
+  "precision_truncate":  one full unit in the last digit (accepts truncated as well as rounded claims).
+  "ir":                  the tolerance written in the IR by the model (the original behaviour; default 0.01).
+Read IR files with json.loads(..., parse_float=Decimal) so that trailing zeros ("13.00") are kept.
 """
 import ast
 import csv
@@ -17,6 +24,8 @@ from z3 import Not, Or, Real, RealVal, Solver, sat, unsat
 
 STATUSES = ("PASS", "FAIL", "UNDERDETERMINED", "INCONSISTENT_IR", "NOT_APPLICABLE", "UNKNOWN")
 TIMEOUT_MS = 10_000
+TOLERANCE_POLICIES = ("precision", "precision_truncate", "ir")
+DEFAULT_TOLERANCE_POLICY = "precision"
 ADJUDICATION_CSV = "results/gold_audit/gold_adjudication_30.csv"
 # Bad/unsupported IR content -> abstain. Any other exception is a real bug and propagates.
 EXPECTED_ERRORS = (ValueError, SyntaxError, ArithmeticError, RecursionError)
@@ -44,6 +53,30 @@ def clean_numeric_value(value):
     if not dec.is_finite():
         raise ValueError(f"Non-finite numeric value: {value!r}")
     return dec
+
+
+def precision_tolerance(claimed_val, mode="precision"):
+    """Half (or one, for mode='precision_truncate') unit in the last displayed digit of the claim."""
+    if isinstance(claimed_val, bool) or claimed_val is None:
+        raise ValueError(f"Not a numeric claim: {claimed_val!r}")
+    if isinstance(claimed_val, float):
+        literal = Decimal(repr(claimed_val))           # shortest repr; trailing zeros already lost
+    elif isinstance(claimed_val, (int, Decimal)):
+        literal = Decimal(claimed_val)
+    else:
+        s = str(claimed_val).strip()
+        is_percent = s.endswith("%")
+        s = (s[:-1] if is_percent else s).replace(",", "").replace("$", "").strip()
+        if "/" in s:
+            raise ValueError(f"No displayed precision for a fraction claim: {claimed_val!r}")
+        try:
+            literal = Decimal(s)
+        except InvalidOperation as exc:
+            raise ValueError(f"Invalid numeric value: {claimed_val!r}") from exc
+        if is_percent:
+            literal = literal.scaleb(-2)                # 15.5% -> 0.155, one unit = 0.001
+    unit = Decimal(1).scaleb(literal.as_tuple().exponent)
+    return unit if mode == "precision_truncate" else unit / 2
 
 
 def to_z3_real(value):
@@ -146,7 +179,8 @@ def _res(status, reason, **extra):
     return {"status": status, "reason": reason, **extra}
 
 
-def verify_ir_entry(ir_obj, default_tol="0.01", override_claimed_val=None):
+def verify_ir_entry(ir_obj, default_tol="0.01", override_claimed_val=None,
+                    tolerance_policy=DEFAULT_TOLERANCE_POLICY):
     if not isinstance(ir_obj, dict):
         return _res("NOT_APPLICABLE", "Empty or abstained IR")
     try:
@@ -160,12 +194,18 @@ def verify_ir_entry(ir_obj, default_tol="0.01", override_claimed_val=None):
         if not target or target not in z3_vars or claimed_val is None:
             return _res("NOT_APPLICABLE", "Missing target or claimed value")
 
-        raw_tol = default_tol if claimed_info.get("tolerance") is None else claimed_info["tolerance"]
+        if tolerance_policy not in TOLERANCE_POLICIES:
+            raise ValueError(f"Unknown tolerance policy: {tolerance_policy}")
+        if tolerance_policy == "ir":
+            raw_tol = default_tol if claimed_info.get("tolerance") is None else claimed_info["tolerance"]
+        else:
+            raw_tol = precision_tolerance(claimed_val, tolerance_policy)
         tol = clean_numeric_value(raw_tol)  # check the Decimal, not a Z3 expression
         if tol < 0:
             raise ValueError(f"Tolerance cannot be negative: {raw_tol}")
         tol_z3, claim_z3, var = to_z3_real(tol), to_z3_real(claimed_val), z3_vars[target]
-        info = {"target_variable": target, "claimed_value": claimed_val, "tolerance": raw_tol}
+        info = {"target_variable": target, "claimed_value": str(claimed_val), "tolerance": str(raw_tol),
+                "tolerance_policy": tolerance_policy}
 
         base = solver.check()  # Stage 1: are the IR constraints consistent?
         if base == unsat:
@@ -221,7 +261,8 @@ def load_adjudicated_overrides(csv_path=ADJUDICATION_CSV):
 
 
 def run_on_jsonl(jsonl_path, output_path, use_adjudicated_refs=False,
-                 exclude_adjudicated=True, adjudication_csv=ADJUDICATION_CSV):
+                 exclude_adjudicated=True, adjudication_csv=ADJUDICATION_CSV,
+                 tolerance_policy=DEFAULT_TOLERANCE_POLICY):
     excluded, refs = (load_adjudicated_overrides(adjudication_csv)
                       if exclude_adjudicated or use_adjudicated_refs else (set(), {}))
     excluded, refs = (excluded if exclude_adjudicated else set()), (refs if use_adjudicated_refs else {})
@@ -231,22 +272,23 @@ def run_on_jsonl(jsonl_path, output_path, use_adjudicated_refs=False,
         for lineno, line in enumerate(f, start=1):
             if not line.strip():
                 continue
-            record = json.loads(line)
+            record = json.loads(line, parse_float=Decimal)   # keep the claim's displayed digits
             cid = next((str(record[k]) for k in ("case_id", "question_id")
                         if record.get(k) is not None), f"line_{lineno}")  # ids as strings
             if cid in excluded:
                 n_excluded += 1
                 continue
-            verdict = verify_ir_entry(record.get("ir", record), override_claimed_val=refs.get(cid))
+            verdict = verify_ir_entry(record.get("ir", record), override_claimed_val=refs.get(cid),
+                                      tolerance_policy=tolerance_policy)
             ids_by_status[verdict["status"]].append(cid)
             detailed.append({"case_id": cid, "verification": verdict})
 
     summary = {k: len(v) for k, v in ids_by_status.items()}
     out = {"file": str(jsonl_path), "summary": summary, "case_ids": ids_by_status,
-           "config": {"use_adjudicated_refs": use_adjudicated_refs,
+           "config": {"use_adjudicated_refs": use_adjudicated_refs, "tolerance_policy": tolerance_policy,
                       "exclude_adjudicated": exclude_adjudicated, "n_excluded_seen": n_excluded},
            "results": detailed}
-    Path(output_path).write_text(json.dumps(out, indent=2), encoding="utf-8")
+    Path(output_path).write_text(json.dumps(out, indent=2, default=str), encoding="utf-8")
     print(f"\n=== Z3 Verification: {jsonl_path} ===\nCounts:", summary, f"(excluded: {n_excluded})")
     for status in STATUSES[:5]:
         print(f"{status:16}:", ids_by_status[status])

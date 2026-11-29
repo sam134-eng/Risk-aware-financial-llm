@@ -1,0 +1,54 @@
+{
+  "n": 500,
+  "counts": {
+    "ir": {
+      "PASS": 302,
+      "FAIL": 140,
+      "NOT_APPLICABLE": 58
+    },
+    "precision": {
+      "PASS": 308,
+      "FAIL": 134,
+      "NOT_APPLICABLE": 58
+    },
+    "precision_truncate": {
+      "PASS": 346,
+      "FAIL": 96,
+      "NOT_APPLICABLE": 58
+    }
+  },
+  "ir_to_precision": {
+    "FAIL -> PASS": 6
+  },
+  "ir_to_precision_truncate": {
+    "FAIL -> PASS": 44
+  },
+  "matching_verdicts_with_executor": {
+    "ir": 417,
+    "precision": 423,
+    "precision_truncate": 423
+  },
+  "ir_tolerance_values": {
+    "0.005": 124,
+    "0": 9,
+    "0.01": 128,
+    "0.05": 50,
+    "0.00005": 72,
+    "0.0005": 38,
+    "0.5": 6,
+    "": 53,
+    "0.0001": 18,
+    "0.001": 1,
+    "0.000005": 1
+  },
+  "changed_cases": {
+    "FAIL -> PASS": [
+      "F_049",
+      "F_099",
+      "F_107",
+      "F_237",
+      "F_278",
+      "F_379"
+    ]
+  }
+}
