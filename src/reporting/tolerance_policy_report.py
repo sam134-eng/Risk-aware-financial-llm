@@ -23,6 +23,8 @@ def fail_breakdown():
         r = z[cid]
         if r["excluded_by_adjudication"] == "True":
             return "excluded"
+        if r["computed_correct"] == "":
+            return "unscored"          # free-text gold (manual case, e.g. F_037): no correctness verdict
         if r["computed_correct"] != "True":
             return "ir_wrong"
         if r["executor"] == "OK_ROUNDED_CLAIM":
@@ -44,6 +46,8 @@ def fail_breakdown():
 
 def main():
     s = json.loads((TP / "summary.json").read_text())
+    n_tol = len([v for v in s["ir_tolerance_values"] if v != ""])          # numeric values; '' = abstained IRs
+    n_no_tol = s["ir_tolerance_values"].get("", 0)
     b = fail_breakdown()
     c, fb = s["counts"], b["fail_breakdown"]
     n_fail = sum(fb.values())
@@ -69,6 +73,7 @@ def main():
             ("Claim within 1\\% of the IR value (intermediate rounding)", fb.get("drift_lt1", 0), "F\\_027"),
             ("Arithmetic error in the claim, exposed by the IR", fb.get("claim_error_ge1", 0), "F\\_089"),
             ("IR value wrong (formalization error)", fb.get("ir_wrong", 0), "F\\_021"),
+            ("IR value unscored (free-text gold)", fb.get("unscored", 0), "F\\_037"),
             ("Gold unreliable (excluded)", fb.get("excluded", 0), "F\\_156")]
     (TEX / "z3_fail_breakdown.tex").write_text(HDR + "\n".join([
         r"\begin{table}[t]", r"\centering", r"\small", r"\setlength{\tabcolsep}{3pt}", r"\begin{tabular}{p{4.1cm}rrl}", r"\hline",
@@ -86,7 +91,7 @@ def main():
         r"\begingroup\sloppy",
         r"\paragraph{E6. Deterministic tolerance policy and what a FAIL means.}",
         r"\begin{itemize}",
-        f"\\item The model wrote its own tolerance into each IR ({len(s['ir_tolerance_values'])} distinct values, 0 to 0.5), so a verdict "
+        f"\\item The model wrote its own tolerance into each IR ({n_tol} distinct numerical values, 0 to 0.5; {n_no_tol} abstained IRs give none), so a verdict "
         r"depended on the model's choice. We now set it deterministically from the claim's displayed precision: $\pm\frac{1}{2}$ "
         r"unit in its last digit, read from the claim as written (0.18 $\to$ $\pm$0.005; 13.00 $\to$ $\pm$0.005; 15\% $\to$ "
         r"$\pm$0.005 on the fraction scale). A correctly rounded claim passes; a truncated one does not.",
@@ -97,7 +102,8 @@ def main():
         f"\\item A FAIL is a disagreement between the stated answer and the IR, not a wrong IR. Of the {n_fail} FAILs, "
         f"{fb.get('truncated', 0)} are truncated claims, {fb.get('drift_lt1', 0)} are within 1\\% (the model's intermediate rounding), "
         f"{fb.get('claim_error_ge1', 0)} are real arithmetic errors in the model's answer that the IR exposes (e.g.\\ F\\_089: 0.72 vs "
-        f"0.263), and {fb.get('ir_wrong', 0)} have a wrong IR value (Table~\\ref{{tab:z3-fail-breakdown}}), a rate similar to PASS cases "
+        f"0.263), {fb.get('ir_wrong', 0)} have a wrong IR value, {fb.get('unscored', 0)} is unscored (free-text gold) and "
+        f"{fb.get('excluded', 0)} is excluded (Table~\\ref{{tab:z3-fail-breakdown}}); the wrong-IR rate is similar to PASS cases "
         f"({pass_wrong} of {b['pass_ir_correct'][1]} wrong).",
         r"\item Provenance: \texttt{scripts/verify\_ir\_with\_z3 (Updated).py} with policy \texttt{precision} (the new default; "
         r"policy \texttt{ir} reproduces the earlier verdicts); \texttt{src/experiments/run\_tolerance\_policy.py}; the same 500 IRs.",
@@ -110,7 +116,7 @@ def main():
         "**Rule.** The claim's tolerance is half a unit in its last displayed digit, read from the claim as written "
         "(`json.loads(..., parse_float=Decimal)` keeps trailing zeros): 0.18 -> ±0.005, 13.00 -> ±0.005, 251375 -> ±0.5, "
         "15% -> ±0.005 on the fraction scale. A correctly rounded claim passes; a truncated claim does not. It replaces the "
-        f"tolerance the model wrote into the IR ({len(s['ir_tolerance_values'])} distinct values, 0 to 0.5). Implemented in "
+        f"tolerance the model wrote into the IR ({n_tol} distinct numerical values, 0 to 0.5; {n_no_tol} abstained IRs give none). Implemented in "
         "`scripts/verify_ir_with_z3 (Updated).py` as `tolerance_policy=\"precision\"` (the default); `\"ir\"` reproduces the earlier "
         "verdicts, and `\"precision_truncate\"` (±1 unit) also accepts truncation.", "",
         "**Why half a unit.** It is exactly the interval a correctly rounded number guarantees, so it neither rejects valid "
@@ -126,7 +132,8 @@ def main():
     labels = {"truncated": "Claim truncated (presentation)",
               "drift_lt1": "Claim within 1% of the IR value (the model's intermediate rounding)",
               "claim_error_ge1": "Real arithmetic error in the model's answer, exposed by the IR",
-              "ir_wrong": "IR value wrong (formalization error)", "excluded": "Gold unreliable (excluded)"}
+              "ir_wrong": "IR value wrong (formalization error)", "unscored": "IR value unscored (free-text gold)",
+              "excluded": "Gold unreliable (excluded)"}
     md += [f"| {labels[k]} | {fb.get(k, 0)} | {', '.join(b['examples'].get(k, []))} |" for k in labels]
     md += ["", f"IR value correct: PASS {b['pass_ir_correct'][0]}/{b['pass_ir_correct'][1]}, "
            f"FAIL {b['fail_ir_correct'][0]}/{b['fail_ir_correct'][1]}.",

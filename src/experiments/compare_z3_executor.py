@@ -74,6 +74,9 @@ def main():
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     zv = load_verifier(a.z3)
+    # E5 compares the tools under the tolerance the model wrote into each IR; the deterministic policy is
+    # evaluated separately (src/experiments/run_tolerance_policy.py).
+    pol = {"tolerance_policy": "ir"} if "tolerance_policy" in zv.verify_ir_entry.__code__.co_varnames else {}
     irs = {json.loads(l)["case_id"]: json.loads(l)["ir"] for l in open(a.irs, encoding="utf-8") if l.strip()}
     ex = {r["case_id"]: r for r in csv.DictReader(open(a.cases, encoding="utf-8"))}
     bench = {c["case_id"]: c for c in json.loads(Path(a.bench).read_text(encoding="utf-8"))}
@@ -81,7 +84,7 @@ def main():
 
     rows = []
     for cid, ir in irs.items():
-        z = zv.verify_ir_entry(ir)
+        z = zv.verify_ir_entry(ir, **pol)
         e = ex[cid]
         ca = (ir or {}).get("claimed_answer") or {}
         claim, tol = ca.get("predicted_value"), ca.get("tolerance")
@@ -97,7 +100,7 @@ def main():
             ir2 = copy.deepcopy(ir)
             t = Decimal(str(tol if tol is not None else "0.01"))
             ir2["claimed_answer"]["tolerance"] = str(max(t, Decimal(1).scaleb(-d) / 2))
-            z_prec = zv.verify_ir_entry(ir2)["status"]
+            z_prec = zv.verify_ir_entry(ir2, **pol)["status"]
         rows.append({
             "case_id": cid, "z3_status": z["status"], "z3_reason": z.get("reason", "")[:90],
             "executor": e["execution"], "grounding": e["grounding"], "grounding_errors": e["grounding_errors"],
@@ -118,7 +121,7 @@ def main():
     excl, refs = zv.load_adjudicated_overrides(a.adjudication)
     for cid, val in refs.items():
         if cid in irs and irs[cid] and irs[cid].get("equations"):
-            refs_mode[cid] = {"override": val, "status": zv.verify_ir_entry(irs[cid], override_claimed_val=val)["status"],
+            refs_mode[cid] = {"override": val, "status": zv.verify_ir_entry(irs[cid], override_claimed_val=val, **pol)["status"],
                               "computed": ex[cid]["computed"]}
     # (2) IRs with no equations but a target that is an input variable
     no_eq = [r["case_id"] for r in rows if r["n_equations"] == 0 and r["executor"] == "OK"]

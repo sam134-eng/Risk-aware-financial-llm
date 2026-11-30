@@ -213,8 +213,9 @@ def main():
            "entailment, separates PASS / FAIL / UNDERDETERMINED correctly and only reports an expected value when Z3 proves the "
            "target unique. Fractional and variable exponents verify correctly (CAGR, compounding).", "",
            "Issues found (none change the 442 agreeing verdicts):", "",
-           f"1. **Tolerance comes from the IR.** The model sets `claimed_answer.tolerance` itself ({len(s['ir_tolerance_values'])} distinct "
-           "values from 0 to 0.5, absolute). Z3 therefore checks the claim against a tolerance the model chose: 25 FAILs are "
+           f"1. **Tolerance comes from the IR.** The model sets `claimed_answer.tolerance` itself "
+           f"({len([v for v in s['ir_tolerance_values'] if v not in ('', 'None')])} distinct numerical values from 0 to 0.5, absolute; "
+           "abstained IRs give none). Z3 therefore checks the claim against a tolerance the model chose: 25 FAILs are "
            "truncated or correctly rounded claims. Recommendation: set the tolerance from the claim's displayed precision (half a "
            "unit of the last digit; one unit if truncation is accepted), not from the model. This fixes the 6 cases whose tolerance "
            "is tighter than their own rounding. Four PASS cases differ from the IR value by more than 0.5% ("

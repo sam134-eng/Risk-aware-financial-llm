@@ -7,14 +7,14 @@
     "CLAIM_MISMATCH": 113,
     "ABSTAIN": 53,
     "GOLD_DISPUTED": 12,
-    "GROUNDING_ERROR": 12,
+    "GROUNDING_ERROR": 11,
     "LOGIC_ERROR": 1,
-    "NOT_SCORED": 10
+    "NOT_SCORED": 11
   },
   "grounding": {
-    "PASS": 435,
+    "PASS": 436,
     "NOT_APPLICABLE": 53,
-    "FAIL": 12
+    "FAIL": 11
   },
   "execution": {
     "OK": 306,
@@ -25,10 +25,9 @@
   },
   "grounding_error_codes": {
     "NOTHING_TO_GROUND": 53,
-    "VALUE_MISMATCH": 8,
+    "VALUE_MISMATCH": 7,
     "NO_NUMBER_IN_SOURCE": 3,
     "INVALID_EQUATION": 1,
-    "SIGN_MISMATCH": 1,
-    "INVALID_SOURCE": 1
+    "SIGN_MISMATCH": 1
   }
 }
