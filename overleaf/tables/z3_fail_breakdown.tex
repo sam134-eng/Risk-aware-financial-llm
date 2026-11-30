@@ -10,10 +10,11 @@
 Claim truncated (presentation) & 19 & 14\% & F\_044 \\
 Claim within 1\% of the IR value (intermediate rounding) & 76 & 57\% & F\_027 \\
 Arithmetic error in the claim, exposed by the IR & 14 & 10\% & F\_089 \\
-IR value wrong (formalization error) & 24 & 18\% & F\_021 \\
+IR value wrong (formalization error) & 23 & 17\% & F\_021 \\
+IR value unscored (free-text gold) & 1 & 1\% & F\_037 \\
 Gold unreliable (excluded) & 1 & 1\% & F\_156 \\
 \hline
 \end{tabular}
-\caption{The 134 Z3 FAILs under the precision-based tolerance, checked against the adjudicated reference. A FAIL means the model's stated answer disagrees with what its own IR computes; in only 24 cases is the IR value itself wrong, a rate similar to PASS cases (62 of 306).}
+\caption{The 134 Z3 FAILs under the precision-based tolerance, checked against the adjudicated reference. A FAIL means the model's stated answer disagrees with what its own IR computes; in only 23 cases is the IR value itself wrong, a rate similar to PASS cases (62 of 306).}
 \label{tab:z3-fail-breakdown}
 \end{table}
