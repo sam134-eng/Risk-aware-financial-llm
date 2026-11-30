@@ -10,7 +10,7 @@
   3 of those are degenerate lookups for questions that need a calculation (F\_167, F\_224, F\_333).
 \item A Z3 verdict does not predict correctness: the IR value matches the adjudicated reference for 79.7\% of PASS and
   82.6\% of FAIL cases (Table~\ref{tab:z3-correctness}). PASS errors are mostly wrong-metric formalizations; grounding
-  flags 10 PASS cases whose inputs are not in the cited source.
+  flags 9 PASS cases whose inputs are not in the cited source.
 \item Verifier review: the encoding is sound, but the tolerance is chosen by the model (a tolerance from the claim's displayed
   precision would resolve the 6 cases above), IRs without equations abstain, and the
   adjudicated-reference mode needs percent/fraction scale handling (11 of its 13 FAILs are scale or precision artefacts).

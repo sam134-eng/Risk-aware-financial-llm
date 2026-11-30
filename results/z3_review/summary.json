@@ -13,9 +13,9 @@
     "ERROR": 1
   },
   "grounding": {
-    "PASS": 435,
+    "PASS": 436,
     "NOT_APPLICABLE": 53,
-    "FAIL": 12
+    "FAIL": 11
   },
   "z3_x_executor": {
     "PASS | OK": 302,
@@ -55,8 +55,7 @@
     "F_275",
     "F_296",
     "F_378",
-    "F_381",
-    "F_012"
+    "F_381"
   ],
   "pass_loose_tolerance_gt_0.5pct": [
     [

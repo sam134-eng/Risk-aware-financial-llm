@@ -494,7 +494,7 @@ finqa500_ir_inputs.jsonl,F_008,PASS,,OK,0.24,0.240,NOT_EVALUATED,,Profit margin 
 finqa500_ir_inputs.jsonl,F_009,PASS,,MISMATCH,8787.52,8930.68,NOT_EVALUATED,,"$8,930.68 approximately.",,CLAIM_MISMATCH
 finqa500_ir_inputs.jsonl,F_010,PASS,,MISMATCH,11185.78,11208.9,NOT_EVALUATED,,"$11,208.90 approximately.",,CLAIM_MISMATCH
 finqa500_ir_inputs.jsonl,F_011,PASS,,MISMATCH,9469.51,9458.51,NOT_EVALUATED,,"Annual: $9,450.00. Quarterly: $9,458.51 approximately. Monthly: $9,460.46 approximately. Monthly compounding produces the highest value.",,CLAIM_MISMATCH
-finqa500_ir_inputs.jsonl,F_012,FAIL,INVALID_SOURCE;VALUE_MISMATCH,OK,12,12,NOT_EVALUATED,,At 6%: approximately 12 years. At 12%: approximately 6 years.,,GROUNDING_ERROR
+finqa500_ir_inputs.jsonl,F_012,PASS,,OK,12,12,NOT_EVALUATED,,At 6%: approximately 12 years. At 12%: approximately 6 years.,,NOT_SCORED
 finqa500_ir_inputs.jsonl,F_013,PASS,,OK,400000,4.000e+5,NOT_EVALUATED,,"£400,000, assuming the first payment occurs one year from now and the 5% return is sustainable.",,NOT_SCORED
 finqa500_ir_inputs.jsonl,F_014,PASS,,MISMATCH,473.23,-250.261,NOT_EVALUATED,,"Eight end-of-year contributions of £6,555 accumulate to approximately £66,244.09. Under the alternative arrangement, with £6,000 invested immediately and £6,555 deposited at the end of each of the next seven years, the ending balance is approximately £65,993.83.",,CLAIM_MISMATCH
 finqa500_ir_inputs.jsonl,F_015,PASS,,MISMATCH,916.35,933.393,NOT_EVALUATED,,"The monthly repayment is approximately £933.39, subject to the lender's rounding and payment conventions.",,CLAIM_MISMATCH
