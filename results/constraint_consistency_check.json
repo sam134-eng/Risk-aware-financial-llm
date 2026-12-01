@@ -1,0 +1,52 @@
+{
+  "experiment": "contradictory_constraint_comparison",
+  "case_type": "synthetic_diagnostic",
+  "repository_commit": "8f091a5a2658841cac23c6637d252cabdbc9ed4a",
+  "z3_version": "4.15.4",
+  "input_ir": {
+    "variables": [
+      {
+        "name": "x",
+        "value": 10
+      }
+    ],
+    "equations": [
+      {
+        "id": "eq_1",
+        "lhs": "y",
+        "rhs": "x + 5"
+      },
+      {
+        "id": "eq_2",
+        "lhs": "y",
+        "rhs": "x + 10"
+      }
+    ],
+    "claimed_answer": {
+      "target_variable": "y",
+      "predicted_value": 20,
+      "tolerance": 0.01
+    }
+  },
+  "z3_verifier": {
+    "status": "INCONSISTENT_IR",
+    "reason": "Constraints contradict.",
+    "target_variable": "y",
+    "claimed_value": "20",
+    "tolerance": "0.5",
+    "tolerance_policy": "precision"
+  },
+  "python_executor": {
+    "status": "OK",
+    "computed": "20"
+  },
+  "tracked_solver": {
+    "status": "unsat",
+    "unsat_core": [
+      "eq:1:eq_1:y",
+      "eq:2:eq_2:y"
+    ]
+  },
+  "core_extraction": "Separate tracked solver invocation",
+  "validation_passed": true
+}
