@@ -1,0 +1,793 @@
+{
+  "experiment": "constraint_consistency_suite",
+  "case_type": "synthetic_diagnostic",
+  "repository_commit": "a791698e355f805c82cc5de8ac6fc4b3722894a8",
+  "z3_version": "4.15.4",
+  "total_cases": 15,
+  "category_counts": {
+    "contradictory": 6,
+    "consistent": 4,
+    "invalid_arithmetic": 1,
+    "incorrect_claim": 1,
+    "equation_order": 1,
+    "underdetermined": 2
+  },
+  "z3_status_counts": {
+    "INCONSISTENT_IR": 7,
+    "PASS": 5,
+    "FAIL": 1,
+    "UNDERDETERMINED": 2
+  },
+  "python_status_counts": {
+    "OK": 10,
+    "ERROR": 4,
+    "MISMATCH": 1
+  },
+  "sufficient_cores": 7,
+  "passed_checks": 15,
+  "validation_passed": true,
+  "core_extraction": "Separate tracked solver invocation",
+  "case_results": [
+    {
+      "case_id": "C01_duplicate_assignment",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 5"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "x + 10"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 20,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "20",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "20"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:y",
+          "eq:2:eq_2:y"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C02_reversed_assignment",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 10"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "x + 5"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 15,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "15",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "15"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:y",
+          "eq:2:eq_2:y"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C03_input_equation_conflict",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          },
+          {
+            "name": "y",
+            "value": 15
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 10"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 20,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "20",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "20"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:y",
+          "var:x",
+          "var:y"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C04_multistep_conflict",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "a",
+            "rhs": "x * 2"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "a + 5"
+          },
+          {
+            "id": "eq_3",
+            "lhs": "y",
+            "rhs": "x + 10"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 20,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "20",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "20"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:a",
+          "eq:2:eq_2:y",
+          "eq:3:eq_3:y",
+          "var:x"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C05_off_target_conflict",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "a",
+            "rhs": "x + 1"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "a",
+            "rhs": "x + 2"
+          },
+          {
+            "id": "eq_3",
+            "lhs": "y",
+            "rhs": "x * 2"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 20,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "20",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "20"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:a",
+          "eq:2:eq_2:a"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C06_revenue_cost_conflict",
+      "category": "contradictory",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "revenue",
+            "value": 100
+          },
+          {
+            "name": "cost",
+            "value": 60
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "revenue - cost"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "revenue - cost + 10"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 50,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "50",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "50"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "eq:1:eq_1:y",
+          "eq:2:eq_2:y"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C07_simple_control",
+      "category": "consistent",
+      "expected_z3": "PASS",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 5"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 15,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "PASS",
+        "reason": "Z3 proved the claim within tolerance.",
+        "target_variable": "y",
+        "claimed_value": "15",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "15"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C08_redundant_control",
+      "category": "consistent",
+      "expected_z3": "PASS",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 5"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "x * 1.5"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 15,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "PASS",
+        "reason": "Z3 proved the claim within tolerance.",
+        "target_variable": "y",
+        "claimed_value": "15",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "15.0"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C09_multistep_control",
+      "category": "consistent",
+      "expected_z3": "PASS",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "a",
+            "rhs": "x * 2"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "y",
+            "rhs": "a + 5"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 25,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "PASS",
+        "reason": "Z3 proved the claim within tolerance.",
+        "target_variable": "y",
+        "claimed_value": "25",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "25"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C10_ratio_control",
+      "category": "consistent",
+      "expected_z3": "PASS",
+      "expected_python": "OK",
+      "ir": {
+        "variables": [
+          {
+            "name": "revenue",
+            "value": 100
+          },
+          {
+            "name": "cost",
+            "value": 50
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "revenue / cost"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 2,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "PASS",
+        "reason": "Z3 proved the claim within tolerance.",
+        "target_variable": "y",
+        "claimed_value": "2",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "OK",
+        "computed": "2"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C11_division_by_zero",
+      "category": "invalid_arithmetic",
+      "expected_z3": "INCONSISTENT_IR",
+      "expected_python": "ERROR",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          },
+          {
+            "name": "d",
+            "value": 0
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x / d"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 0,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "INCONSISTENT_IR",
+        "reason": "Constraints contradict.",
+        "target_variable": "y",
+        "claimed_value": "0",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "ERROR",
+        "message": "division by zero"
+      },
+      "tracked_solver": {
+        "status": "unsat",
+        "unsat_core": [
+          "guard:1:eq_1:y:0",
+          "var:d"
+        ],
+        "core_sufficient": true
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C12_incorrect_claim",
+      "category": "incorrect_claim",
+      "expected_z3": "FAIL",
+      "expected_python": "MISMATCH",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "x + 5"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 20,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "FAIL",
+        "reason": "No feasible target value lies within tolerance of claim 20.",
+        "z3_example_value": 15.0,
+        "target_uniqueness": "unique",
+        "z3_expected_value": 15.0,
+        "target_variable": "y",
+        "claimed_value": "20",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision",
+        "unsat_core": [
+          "claimed_answer",
+          "eq:1:eq_1:y",
+          "var:x"
+        ]
+      },
+      "python_executor": {
+        "status": "MISMATCH",
+        "computed": "15",
+        "message": "claimed 20 but equations give 15"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C13_reversed_dependency_order",
+      "category": "equation_order",
+      "expected_z3": "PASS",
+      "expected_python": "ERROR",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "a + 5"
+          },
+          {
+            "id": "eq_2",
+            "lhs": "a",
+            "rhs": "x * 2"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 25,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "PASS",
+        "reason": "Z3 proved the claim within tolerance.",
+        "target_variable": "y",
+        "claimed_value": "25",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "ERROR",
+        "message": "undefined variable a"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C14_unconstrained_target",
+      "category": "underdetermined",
+      "expected_z3": "UNDERDETERMINED",
+      "expected_python": "ERROR",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "y"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 15,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "UNDERDETERMINED",
+        "reason": "Claim consistent with the IR but not forced.",
+        "z3_example_value": 0.0,
+        "target_variable": "y",
+        "claimed_value": "15",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "ERROR",
+        "message": "undefined variable y"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    },
+    {
+      "case_id": "C15_multiple_feasible_values",
+      "category": "underdetermined",
+      "expected_z3": "UNDERDETERMINED",
+      "expected_python": "ERROR",
+      "ir": {
+        "variables": [
+          {
+            "name": "x",
+            "value": 10
+          }
+        ],
+        "equations": [
+          {
+            "id": "eq_1",
+            "lhs": "y",
+            "rhs": "4 / y"
+          }
+        ],
+        "claimed_answer": {
+          "target_variable": "y",
+          "predicted_value": 2,
+          "tolerance": 0.01
+        }
+      },
+      "z3_verifier": {
+        "status": "UNDERDETERMINED",
+        "reason": "Claim consistent with the IR but not forced.",
+        "z3_example_value": -2.0,
+        "target_variable": "y",
+        "claimed_value": "2",
+        "tolerance": "0.5",
+        "tolerance_policy": "precision"
+      },
+      "python_executor": {
+        "status": "ERROR",
+        "message": "undefined variable y"
+      },
+      "tracked_solver": {
+        "status": "sat",
+        "unsat_core": [],
+        "core_sufficient": null
+      },
+      "validation_passed": true
+    }
+  ]
+}
